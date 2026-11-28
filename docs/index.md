@@ -115,7 +115,7 @@ nav_links:
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 99%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Launching <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> on two platforms</span><span>60%</span></div>
+          <div class="dkh-goal__label"><span>Launching <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> 2x</span><span>60%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
         </div>
         <div class="dkh-goal">
