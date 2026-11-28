@@ -34,9 +34,9 @@
 
     A hide_nav page can still show a hand-picked short nav instead of the site's full one, by
     listing `nav_links` (title + url pairs) in its front matter — used on the hiatus page to surface
-    just EPILOGUE without re-exposing the other subpages. These render at every width, with no
-    hamburger/drawer: a one- or two-item list doesn't need a collapsing menu, and the drawer would
-    pull in the full mkdocs.yml nav anyway, which is exactly what hide_nav is suppressing. -#}
+    just EPILOGUE without re-exposing the other subpages. It behaves exactly like the normal nav:
+    the condensed pill on desktop, the hamburger/drawer below 960px — overrides/partials/nav.html
+    reads the same `nav_links` so the drawer lists those entries instead of mkdocs.yml's nav. -#}
 {% set hide_nav = page.meta and page.meta.hide_nav %}
 {% set nav_links = page.meta.nav_links if page.meta else none %}
 <header class="{{ class }}" data-md-component="header">
@@ -44,7 +44,7 @@
     <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="{{ config.site_name | e }}" class="md-header__button md-logo" aria-label="{{ config.site_name }}" data-md-component="logo">
       {% include "partials/logo.html" %}
     </a>
-    {% if not hide_nav %}
+    {% if not hide_nav or nav_links %}
       <label class="md-header__button md-icon" for="__drawer">
         {% set icon = config.theme.icon.menu or "material/menu" %}
         {% include ".icons/" ~ icon ~ ".svg" %}
@@ -52,21 +52,21 @@
 
       <!-- Condensed, centered nav (desktop only; see extra.css for the breakpoint) -->
       <ul class="dkh-nav">
-        {% for nav_item in nav.items %}
-          {% if not nav_item.is_homepage %}
-            <li class="dkh-nav__item{{ ' dkh-nav__item--active' if nav_item.active else '' }}">
-              <a href="{{ nav_item.url | url }}" class="dkh-nav__link">{{ nav_item.title }}</a>
+        {% if nav_links %}
+          {% for link in nav_links %}
+            <li class="dkh-nav__item">
+              <a href="{{ link.url }}"{% if '//' in link.url %} target="_blank" rel="noopener noreferrer"{% endif %} class="dkh-nav__link">{{ link.title }}</a>
             </li>
-          {% endif %}
-        {% endfor %}
-      </ul>
-    {% elif nav_links %}
-      <ul class="dkh-nav dkh-nav--always">
-        {% for link in nav_links %}
-          <li class="dkh-nav__item">
-            <a href="{{ link.url }}"{% if '//' in link.url %} target="_blank" rel="noopener noreferrer"{% endif %} class="dkh-nav__link">{{ link.title }}</a>
-          </li>
-        {% endfor %}
+          {% endfor %}
+        {% else %}
+          {% for nav_item in nav.items %}
+            {% if not nav_item.is_homepage %}
+              <li class="dkh-nav__item{{ ' dkh-nav__item--active' if nav_item.active else '' }}">
+                <a href="{{ nav_item.url | url }}" class="dkh-nav__link">{{ nav_item.title }}</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
       </ul>
     {% endif %}
 

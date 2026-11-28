@@ -717,12 +717,6 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
     display: flex;
   }
 }
-/* A hand-picked short nav (front-matter `nav_links`, see overrides/partials/header.html) shows at
-   every width rather than collapsing into the hamburger below 960px — with only an item or two
-   there's nothing to collapse, and those pages deliberately have no drawer. */
-.dkh-nav--always {
-  display: flex;
-}
 .dkh-nav__link {
   position: relative;
   display: inline-block;

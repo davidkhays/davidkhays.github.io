@@ -29,12 +29,29 @@
   {% endif %}
   <div class="dkh-drawer-pill-wrap">
     <ul class="md-nav__list" data-md-scrollfix>
-      {% for nav_item in nav.items %}
-        {% if not nav_item.is_homepage %}
-          {% set path = "__nav_" ~ loop.index %}
-          {{ item.render(nav_item, path, 1) }}
-        {% endif %}
-      {% endfor %}
+      {#- A page can replace the site nav with a hand-picked short list via `nav_links` in its front
+          matter (see overrides/partials/header.html) — the hiatus page uses it to offer only
+          EPILOGUE without re-exposing the other subpages. Rendered as plain markup rather than
+          through nav-item.html, which expects real mkdocs nav objects, but matching what that macro
+          emits for a simple link so the drawer's styling/animations apply identically. -#}
+      {% if page.meta and page.meta.nav_links %}
+        {% for link in page.meta.nav_links %}
+          <li class="md-nav__item">
+            <a href="{{ link.url }}"{% if '//' in link.url %} target="_blank" rel="noopener noreferrer"{% endif %} class="md-nav__link">
+              <span class="md-ellipsis">
+                {{ link.title }}
+              </span>
+            </a>
+          </li>
+        {% endfor %}
+      {% else %}
+        {% for nav_item in nav.items %}
+          {% if not nav_item.is_homepage %}
+            {% set path = "__nav_" ~ loop.index %}
+            {{ item.render(nav_item, path, 1) }}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
     </ul>
     <label class="dkh-drawer-close" for="__drawer" aria-label="Close menu">
       <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
