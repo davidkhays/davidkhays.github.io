@@ -60,9 +60,4 @@
   <meta property="og:url" content="{{ page.canonical_url }}">
   <meta property="og:image" content="{{ config.site_url }}assets/images/social-preview.png">
   <meta name="twitter:card" content="summary_large_image">
-  {#- Lora, used only for the inline "Epilogue" wordmark (see .dkh-epilogue-wordmark in extra.css).
-      mkdocs.yml sets theme.font:false, which switches off Material's own Google Fonts loading, so
-      this is the one font request the site makes — limited to the two weights actually used. -#}
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&display=swap">
 {% endblock %}

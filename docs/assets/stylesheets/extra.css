@@ -892,9 +892,24 @@ body[data-md-color-scheme="slate"] .dkh-hero__sub {
 .dkh-hero__sub a.dkh-box__list-icon-link {
   text-decoration: none;
 }
-/* "Epilogue" set as a small wordmark where it's named inline — Lora (loaded in overrides/main.html)
-   in its own brown, medium weight, no underline, so it reads as a title rather than a plain link.
-   Selector carries the ancestor class to out-specificity `.dkh-hero__sub a`'s underline above. */
+/* Lora, self-hosted rather than pulled from Google Fonts: privacy extensions and strict tracking
+   protection routinely block fonts.googleapis.com/fonts.gstatic.com, which silently dropped this
+   to the Georgia fallback. Serving it ourselves also keeps the site free of third-party requests,
+   matching mkdocs.yml's theme.font:false. One file covers both weights used — it's Lora's variable
+   font (weight axis 400-700), latin subset, straight from Google's own CDN (SIL OFL licensed). */
+@font-face {
+  font-family: "Lora";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/lora-latin-variable.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF,
+    U+FFFD;
+}
+/* "Epilogue" set as a small wordmark where it's named inline — Lora in its own brown, medium
+   weight, no underline, so it reads as a title rather than a plain link. Selector carries the
+   ancestor class to out-specificity `.dkh-hero__sub a`'s underline above. */
 .dkh-hero__sub a.dkh-epilogue-wordmark {
   font-family: "Lora", Georgia, "Times New Roman", serif;
   font-weight: 600;
