@@ -1,3 +1,10 @@
+/* iPhone photos with an embedded HDR gain map (bright skies, white highlights, etc.) get boosted
+   past normal brightness on HDR-capable displays/browsers — this caps rendering at standard
+   dynamic range site-wide, so no photo (this one or any future upload) blows out like that. */
+img {
+  dynamic-range-limit: standard;
+}
+
 /* --- Monochrome palette --------------------------------------------------------------------
    Material's link/accent color (hover, active nav item, focus rings) defaults to indigo/blue
    from its built-in primary/accent palette and doesn't have a clean "just make it black" named
@@ -710,6 +717,12 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
     display: flex;
   }
 }
+/* A hand-picked short nav (front-matter `nav_links`, see overrides/partials/header.html) shows at
+   every width rather than collapsing into the hamburger below 960px — with only an item or two
+   there's nothing to collapse, and those pages deliberately have no drawer. */
+.dkh-nav--always {
+  display: flex;
+}
 .dkh-nav__link {
   position: relative;
   display: inline-block;
@@ -879,6 +892,21 @@ body[data-md-color-scheme="slate"] .dkh-hero__sub {
 .dkh-hero__sub a.dkh-box__list-icon-link {
   text-decoration: none;
 }
+/* "Epilogue" set as a small wordmark where it's named inline — Lora (loaded in overrides/main.html)
+   in its own brown, medium weight, no underline, so it reads as a title rather than a plain link.
+   Selector carries the ancestor class to out-specificity `.dkh-hero__sub a`'s underline above. */
+.dkh-hero__sub a.dkh-epilogue-wordmark {
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 1.06em;
+  color: #341e11;
+  text-decoration: none;
+}
+/* Same hue, lifted into readable range on the dark aurora — the light-mode brown is far too dark
+   to read against it. */
+body[data-md-color-scheme="slate"] .dkh-hero__sub a.dkh-epilogue-wordmark {
+  color: #d5a990;
+}
 
 /* --- Three-column boxes -------------------------------------------------------------------- */
 .dkh-columns {
@@ -895,7 +923,7 @@ body[data-md-color-scheme="slate"] .dkh-hero__sub {
 .dkh-box {
   flex: 1 1 280px;
   border: 1.2px solid var(--md-default-fg-color--lighter);
-  border-radius: 20px;
+  border-radius: 14px;
   background: var(--md-default-bg-color);
   padding: 1.5rem 1.75rem 2rem;
 }
@@ -1020,11 +1048,13 @@ body[data-md-color-scheme="slate"] .dkh-box .dkh-box__list {
   text-align: left;
   width: 100%;
 }
-.dkh-box .dkh-box__photo img {
+.dkh-box .dkh-box__photo img,
+.dkh-box .dkh-box__photo video {
   display: block;
   width: 100%;
   height: auto;
   object-fit: cover;
+  cursor: zoom-in;
 }
 .dkh-box .dkh-box__photo figcaption {
   width: 90%;
@@ -1038,6 +1068,139 @@ body[data-md-color-scheme="slate"] .dkh-box .dkh-box__list {
 }
 body[data-md-color-scheme="slate"] .dkh-box .dkh-box__photo figcaption {
   opacity: 0.97;
+}
+/* Camera Roll lightbox (see extra.js) — a single full-screen overlay shared by every camera roll
+   on the page, showing an enlarged copy of whichever photo/video was clicked. */
+.dkh-lightbox {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 100;
+  padding: 2rem;
+}
+.dkh-lightbox.dkh-lightbox--open {
+  display: flex;
+}
+/* Sized by its own content (the img/video), not stretched to fill the overlay — that's what lets
+   the caption below, positioned absolutely against this wrapper, line up with the actual visible
+   edges of the enlarged photo instead of the full screen width. */
+.dkh-lightbox__media {
+  position: relative;
+  /* Narrower than the full available width so the prev/next buttons (see .dkh-lightbox__nav)
+     always land in the dark margin beside the photo, not overlapping its edge. Halved again on
+     top of that (the lightbox only ever opens on desktop — see the isDesktop check in extra.js —
+     so this isn't scoped with a media query), per request for a smaller enlarged viewer. */
+  max-width: calc((100% - 8rem) * 0.625);
+  max-height: 62.5%;
+  display: flex;
+}
+.dkh-lightbox__media img,
+.dkh-lightbox__media video {
+  max-width: 100%;
+  max-height: calc((100vh - 4rem) * 0.625);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  cursor: default;
+  display: block;
+}
+.dkh-lightbox__caption {
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: left;
+  pointer-events: none;
+}
+/* The banner itself ignores clicks (so it doesn't block clicking/swiping the image behind it),
+   but a link inside it should still be clickable. */
+.dkh-lightbox__caption a {
+  pointer-events: auto;
+}
+/* Word links (e.g. "SCN") should read as links here, same as the site's other text links — but
+   not the paperclip-emoji "source" links, which never get an underline anywhere on the site (see
+   .dkh-box__list a.dkh-box__list-icon-link above). This caption is a clone appended outside any
+   .dkh-box (see extra.js), so the normal `.dkh-box a.dkh-box__plain-link` underline rule doesn't
+   reach it — this re-applies it specifically within the lightbox. */
+.dkh-lightbox__caption a:not(.dkh-box__list-icon-link) {
+  text-decoration: underline;
+}
+.dkh-lightbox__caption:empty {
+  display: none;
+}
+.dkh-lightbox__close {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 1;
+}
+/* Same CSS-drawn chevron technique as .dkh-box__cameraroll-nav (a rotated bordered corner) rather
+   than a "‹"/"›" text glyph — glyphs have font-dependent vertical metrics that don't reliably
+   center inside a circle; this centers exactly regardless of font. */
+.dkh-lightbox__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0.85;
+  font-size: 1.15rem;
+  transition: opacity 0.15s ease, background 0.15s ease;
+  z-index: 1;
+}
+.dkh-lightbox__nav::before {
+  content: "";
+  width: 0.6em;
+  height: 0.6em;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+}
+.dkh-lightbox__nav--prev {
+  left: 2.5rem;
+}
+.dkh-lightbox__nav--prev::before {
+  transform: rotate(-135deg);
+  margin-left: 0.25em;
+}
+.dkh-lightbox__nav--next {
+  right: 2.5rem;
+}
+.dkh-lightbox__nav--next::before {
+  transform: rotate(45deg);
+  margin-right: 0.25em;
+}
+.dkh-lightbox__nav:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.22);
+  opacity: 1;
+}
+.dkh-lightbox__nav:disabled {
+  opacity: 0.25;
+  cursor: default;
 }
 .dkh-box a.dkh-box__plain-link {
   color: inherit;
@@ -1072,7 +1235,7 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   display: block;
   padding: 0.85em 1em;
   border: 1px solid var(--md-default-fg-color--lighter);
-  border-radius: 14px;
+  border-radius: 10px;
   color: inherit;
   text-decoration: none !important;
   background: linear-gradient(

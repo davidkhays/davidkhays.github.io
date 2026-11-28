@@ -48,14 +48,7 @@
     <link rel="alternate" type="application/rss+xml" title="{{ lang.t('rss.created') }}" href="{{ 'feed_rss_created.xml' | url }}">
     <link rel="alternate" type="application/rss+xml" title="{{ lang.t('rss.updated') }}" href="{{ 'feed_rss_updated.xml' | url }}">
   {% endif %}
-  {#- hide_nav currently only marks the hiatus page (docs/index.md — see overrides/partials/header.html)
-      reused here rather than a second near-duplicate front-matter flag, since both just mean "this
-      is the hiatus page" right now. 🔧 there, 🚀 everywhere else. -#}
-  {% if page.meta and page.meta.hide_nav %}
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A7%3C/text%3E%3C/svg%3E">
-  {% else %}
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
-  {% endif %}
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%8F%EF%B8%8F%3C/text%3E%3C/svg%3E">
   <meta name="generator" content="mkdocs-{{ mkdocs_version }}, mkdocs-material-9.7.7">
 {% endblock %}
 
@@ -67,4 +60,9 @@
   <meta property="og:url" content="{{ page.canonical_url }}">
   <meta property="og:image" content="{{ config.site_url }}assets/images/social-preview.png">
   <meta name="twitter:card" content="summary_large_image">
+  {#- Lora, used only for the inline "Epilogue" wordmark (see .dkh-epilogue-wordmark in extra.css).
+      mkdocs.yml sets theme.font:false, which switches off Material's own Google Fonts loading, so
+      this is the one font request the site makes — limited to the two weights actually used. -#}
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&display=swap">
 {% endblock %}

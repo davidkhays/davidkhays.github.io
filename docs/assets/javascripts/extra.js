@@ -544,6 +544,121 @@
 // same convention as the Epilogue list). Prev/next just clamp at the ends rather than wrapping.
 (function () {
   var containers = document.querySelectorAll("[data-dkh-cameraroll]");
+  if (!containers.length) return;
+
+  // Desktop (real mouse/trackpad) only — on mobile, tapping a photo in the carousel is already
+  // how you browse it, so a second "tap to enlarge" step would just be awkward/redundant there.
+  var isDesktop = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  // Lightbox: clicking the currently shown photo/video opens an enlarged copy in a full-screen
+  // overlay, for a closer look, with its own prev/next (buttons, arrow keys, swipe) so you can
+  // browse the whole camera roll without closing and reopening — one shared overlay element for
+  // every camera roll on the page (there's normally just one), built once rather than
+  // per-container. A clone (not the original element) is what's shown, so the inline carousel
+  // version keeps its own autoplay/loop state untouched by whatever happens in the enlarged view.
+  var lightbox = document.createElement("div");
+  lightbox.className = "dkh-lightbox";
+  lightbox.innerHTML =
+    '<button type="button" class="dkh-lightbox__close" aria-label="Close">&times;</button>' +
+    '<button type="button" class="dkh-lightbox__nav dkh-lightbox__nav--prev" aria-label="Previous"></button>' +
+    '<button type="button" class="dkh-lightbox__nav dkh-lightbox__nav--next" aria-label="Next"></button>' +
+    '<div class="dkh-lightbox__media"><div class="dkh-lightbox__caption"></div></div>';
+  document.body.appendChild(lightbox);
+  var mediaWrap = lightbox.querySelector(".dkh-lightbox__media");
+  var captionEl = lightbox.querySelector(".dkh-lightbox__caption");
+  var lbPrevBtn = lightbox.querySelector(".dkh-lightbox__nav--prev");
+  var lbNextBtn = lightbox.querySelector(".dkh-lightbox__nav--next");
+
+  // Set whenever the lightbox opens, to whichever container's own goPrev/goNext/figures it's
+  // currently showing — lets the lightbox's nav reuse that container's existing navigation
+  // (and stay in sync with it) instead of duplicating index-tracking of its own.
+  var active = null; // { figures, goPrev, goNext }
+
+  function closeLightbox() {
+    lightbox.classList.remove("dkh-lightbox--open");
+    document.body.style.overflow = "";
+    var media = mediaWrap.querySelector("video");
+    if (media) media.pause();
+    media = mediaWrap.querySelector("img, video");
+    if (media) media.remove();
+    active = null;
+  }
+  function showInLightbox(figure) {
+    var source = figure.querySelector("img, video");
+    var caption = figure.querySelector("figcaption");
+    var existing = mediaWrap.querySelector("img, video");
+    if (existing) existing.remove();
+    if (!source) return;
+    var clone;
+    if (source.tagName === "VIDEO") {
+      clone = document.createElement("video");
+      clone.src = source.currentSrc || source.src;
+      clone.muted = true;
+      clone.loop = true;
+      clone.autoplay = true;
+      clone.playsInline = true; // no controls — same silent autoplay loop as the inline version
+    } else {
+      clone = document.createElement("img");
+      clone.src = source.currentSrc || source.src;
+      clone.alt = source.alt || "";
+    }
+    mediaWrap.insertBefore(clone, captionEl);
+    captionEl.innerHTML = caption ? caption.innerHTML : "";
+  }
+  function updateLightboxNav(index) {
+    lbPrevBtn.disabled = index === 0;
+    lbNextBtn.disabled = index === active.figures.length - 1;
+  }
+  function openLightbox(figures, index, goPrev, goNext) {
+    active = { figures: figures, goPrev: goPrev, goNext: goNext };
+    showInLightbox(figures[index]);
+    updateLightboxNav(index);
+    lightbox.classList.add("dkh-lightbox--open");
+    document.body.style.overflow = "hidden"; // no background scroll while the overlay is open
+  }
+  lightbox.addEventListener("click", function (e) {
+    if (e.target === lightbox) closeLightbox();
+  });
+  lightbox.querySelector(".dkh-lightbox__close").addEventListener("click", closeLightbox);
+  lbPrevBtn.addEventListener("click", function () {
+    if (active) active.goPrev();
+  });
+  lbNextBtn.addEventListener("click", function () {
+    if (active) active.goNext();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!lightbox.classList.contains("dkh-lightbox--open")) return;
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft" && active) active.goPrev();
+    else if (e.key === "ArrowRight" && active) active.goNext();
+  });
+  // Swipe within the lightbox itself — same horizontal-intent threshold as the inline carousel.
+  (function () {
+    var startX = null;
+    var startY = null;
+    lightbox.addEventListener(
+      "touchstart",
+      function (e) {
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    lightbox.addEventListener(
+      "touchend",
+      function (e) {
+        if (startX === null || !active) return;
+        var dx = e.changedTouches[0].clientX - startX;
+        var dy = e.changedTouches[0].clientY - startY;
+        startX = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+          if (dx < 0) active.goNext();
+          else active.goPrev();
+        }
+      },
+      { passive: true }
+    );
+  })();
 
   containers.forEach(function (container) {
     var figures = Array.prototype.slice.call(container.querySelectorAll(".dkh-box__photo"));
@@ -571,6 +686,24 @@
       }
       prevBtn.disabled = current === 0;
       nextBtn.disabled = current === figures.length - 1;
+      // Keep the lightbox showing the same photo as the inline carousel, if it's open on this
+      // container right now (e.g. the user navigated via the lightbox's own nav/swipe/arrow keys,
+      // which call goPrev/goNext below — the same functions the inline buttons use).
+      if (active && active.figures === figures) {
+        showInLightbox(figures[current]);
+        updateLightboxNav(current);
+      }
+    }
+
+    if (isDesktop) {
+      figures.forEach(function (figure, index) {
+        var media = figure.querySelector("img, video");
+        if (media) {
+          media.addEventListener("click", function () {
+            openLightbox(figures, index, goPrev, goNext);
+          });
+        }
+      });
     }
 
     function goPrev() {

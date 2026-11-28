@@ -6,8 +6,8 @@ description: Why (and how) I built this site.
 <article class="dkh-post">
   <a href="../" class="dkh-post__back">&larr; Home</a>
 
-  <h1 class="dkh-post__title">A long time coming: Why (and how) I built this site</h1>
-  <p class="dkh-post__subtitle">Featuring serendipity, Thiel fellows, and the Personal Panopticon.</p>
+  <h1 class="dkh-post__title">My Favorite Things (Media You <i>Should</i> Consume)</h1>
+  <p class="dkh-post__subtitle">With a brief backstory to this site, featuring serendipity, Thiel fellows, and the Personal Panopticon.</p>
 
   <div class="dkh-post__meta">
     <span>© David K. Hays</span>

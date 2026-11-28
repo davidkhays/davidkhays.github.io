@@ -30,8 +30,15 @@
     see docs/home-real.md for the real homepage content it's standing in for) to drop just the
     navigation links (desktop condensed list + the mobile hamburger/drawer trigger) from the
     header, while keeping everything else — logo, spacing, palette toggle — exactly as normal. To
-    swap back: remove `hide_nav: true` from whichever page has it (or move it to a different page). -#}
+    swap back: remove `hide_nav: true` from whichever page has it (or move it to a different page).
+
+    A hide_nav page can still show a hand-picked short nav instead of the site's full one, by
+    listing `nav_links` (title + url pairs) in its front matter — used on the hiatus page to surface
+    just EPILOGUE without re-exposing the other subpages. These render at every width, with no
+    hamburger/drawer: a one- or two-item list doesn't need a collapsing menu, and the drawer would
+    pull in the full mkdocs.yml nav anyway, which is exactly what hide_nav is suppressing. -#}
 {% set hide_nav = page.meta and page.meta.hide_nav %}
+{% set nav_links = page.meta.nav_links if page.meta else none %}
 <header class="{{ class }}" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="{{ lang.t('header') }}">
     <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="{{ config.site_name | e }}" class="md-header__button md-logo" aria-label="{{ config.site_name }}" data-md-component="logo">
@@ -51,6 +58,14 @@
               <a href="{{ nav_item.url | url }}" class="dkh-nav__link">{{ nav_item.title }}</a>
             </li>
           {% endif %}
+        {% endfor %}
+      </ul>
+    {% elif nav_links %}
+      <ul class="dkh-nav dkh-nav--always">
+        {% for link in nav_links %}
+          <li class="dkh-nav__item">
+            <a href="{{ link.url }}"{% if '//' in link.url %} target="_blank" rel="noopener noreferrer"{% endif %} class="dkh-nav__link">{{ link.title }}</a>
+          </li>
         {% endfor %}
       </ul>
     {% endif %}
