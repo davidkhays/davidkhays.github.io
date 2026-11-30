@@ -111,7 +111,7 @@ nav_links:
       <div class="dkh-box__subheading">Working Memory</div>
       <div class="dkh-goals">
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Applying to a DPhil</span><span>99%</span></div>
+          <div class="dkh-goal__label"><span>DPhil application package</span><span>99%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 99%;"></div></div>
         </div>
         <div class="dkh-goal">
