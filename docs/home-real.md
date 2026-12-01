@@ -107,19 +107,19 @@ description: David K. Hays
       <div class="dkh-box__subheading">Working Memory</div>
       <div class="dkh-goals">
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>DPhil application package</span><span>99%</span></div>
-          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 99%;"></div></div>
+          <div class="dkh-goal__label"><span>DPhil application package</span><span>100%</span></div>
+          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 100%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Launching <a href="../epilogue/" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> on two platforms</span><span>60%</span></div>
+          <div class="dkh-goal__label"><span><a href="../epilogue/" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> launch 2x</span><span>60%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Packing and moving out</span><span>10%</span></div>
+          <div class="dkh-goal__label"><span>Packing and move-out</span><span>10%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 10%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Building this website</span><span>30%</span></div>
+          <div class="dkh-goal__label"><span>davidkhays.com</span><span>30%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 30%;"></div></div>
         </div>
       </div>
