@@ -6,7 +6,7 @@ description: David K. Hays
   <h1 class="dkh-hero__heading">Hi! I'm David, a <span id="dkh-typed" class="dkh-hero__typed"></span></h1>
   <p class="dkh-hero__sub">
     I spent my formative years in Tokyo, navigated adolescence in Hawai'i, then moved to the UK to study the brain and behavior. I'm interested in all aspects of the human condition, but especially the neurobiology of reward and how it can be usurped—by disease and by design.<br><br>
-    I built this site so you can learn more <a href="../about/">about me</a> and check out some of <a href="../gallery/">my stuff</a>. I'm also trying to create things more consistently (and conscientiously!) <a href="../epilogue/">here</a>.
+    I built this site so you can learn more <a href="../about/">about me</a> and check out some of <a href="../gallery/">my stuff</a>. I'm also trying to create things more consistently (and conscientiously!) <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">here</a>.
   </p>
 </section>
 
@@ -22,61 +22,73 @@ description: David K. Hays
         <div class="dkh-box__cameraroll-track">
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-10.jpg" alt="">
+              <img src="../assets/images/cameraroll/12.jpg" alt="">
+            </div>
+            <figcaption><strong>Late Nov '26:</strong> Wrapping things up in the home stretch. <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></figcaption>
+          </figure>
+          <figure class="dkh-box__photo">
+            <div class="dkh-box__photo-frame">
+              <img src="../assets/images/cameraroll/11.jpg" alt="">
+            </div>
+            <figcaption><strong>Late Nov '26:</strong> Rare focus on a quiet holiday.</figcaption>
+          </figure>
+          <figure class="dkh-box__photo">
+            <div class="dkh-box__photo-frame">
+              <img src="../assets/images/cameraroll/10.jpg" alt="">
             </div>
             <figcaption><strong>Mid Nov '26:</strong> Transformative serendipity and rainy days.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-9.jpg" alt="">
+              <img src="../assets/images/cameraroll/9.jpg" alt="">
             </div>
             <figcaption><strong>Early Nov '26:</strong> Late, frigid nights, steady progress, and decisions.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <video src="../assets/images/cameraroll-8.mov" muted loop autoplay playsinline></video>
+              <video src="../assets/images/cameraroll/8.mov" muted loop autoplay playsinline></video>
             </div>
             <figcaption><strong>Late Oct '26:</strong> More walkabouts for my <a href="https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link">SCN</a> and my mind.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-7.jpg" alt="">
+              <img src="../assets/images/cameraroll/7.jpg" alt="">
             </div>
             <figcaption><strong>Late Oct '26:</strong> A fruitful first fossil hunt despite the conditions...</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-6.jpg" alt="">
+              <img src="../assets/images/cameraroll/6.jpg" alt="">
             </div>
             <figcaption><strong>Mid Oct '26:</strong> Rejuvenating walks and talks for the heart and soul.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-5.jpeg" alt="">
+              <img src="../assets/images/cameraroll/5.jpeg" alt="">
             </div>
             <figcaption><strong>Early Oct '26:</strong> Figuring it out, one day and one step at a time.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-4.jpg" alt="">
+              <img src="../assets/images/cameraroll/4.jpg" alt="">
             </div>
             <figcaption><strong>Late Sep '26:</strong> Back to Albion for 22, graduation, and more...</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-3.jpg" alt="">
+              <img src="../assets/images/cameraroll/3.jpg" alt="">
             </div>
             <figcaption><strong>Mid Sep '26:</strong> Promising (and inspiring?) growth in the nursery.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-2.jpg" alt="">
+              <img src="../assets/images/cameraroll/2.jpg" alt="">
             </div>
             <figcaption><strong>Mid Aug '26:</strong> Family time at Winston's beck and <del>ball</del> call...</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
-              <img src="../assets/images/cameraroll-1.jpg" alt="">
+              <img src="../assets/images/cameraroll/1.jpg" alt="">
             </div>
             <figcaption><strong>Early Aug '26:</strong> <a class="dkh-box__plain-link" href="https://manoachocolate.com/pages/farm-tours" target="_blank" rel="noopener noreferrer">Toured</a> a cacao farm, then started one. <a href="../cacaofarm/" class="dkh-box__list-icon-link">📎</a></figcaption>
           </figure>
@@ -111,7 +123,7 @@ description: David K. Hays
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 100%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span><a href="../epilogue/" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> launch 2x</span><span>60%</span></div>
+          <div class="dkh-goal__label"><span><a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> launch 2x</span><span>60%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
         </div>
         <div class="dkh-goal">
@@ -148,7 +160,7 @@ description: David K. Hays
       <p class="dkh-box__mind" data-dkh-year-progress data-year="2026">2026 is <strong><span class="dkh-box__year-progress-value">—</span>%</strong> over. By 2027, I will:</p>
       <ol class="dkh-box__list">
         <li>Submit a beautiful, competitive DPhil package with ≥1 pre-print.</li>
-        <li>Launch <a href="../epilogue/" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> on two platforms.</li>
+        <li>Launch <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> on two platforms.</li>
         <li>Visit and document ≥1 new country!</li>
       </ol>
     </div>
