@@ -22,6 +22,13 @@ body {
   --md-accent-fg-color--transparent: var(--md-default-fg-color--lightest) !important;
   --md-typeset-a-color: var(--md-default-fg-color) !important;
 }
+/* Warm off-white instead of Material's pure white, light mode only (slate has its own palette and
+   paints the aurora behind a transparent body — see below). Overriding the variable rather than
+   `background-color` means everything built on it shifts together: the page, the .dkh-box cards,
+   the header's translucent tints, the mobile drawer pill. */
+body[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f2f0eb;
+}
 
 /* --- Dark mode: aurora background -----------------------------------------------------------
    iMessage's "Aurora" dark theme: a night-sky base, individually-twinkling stars, and slow
