@@ -37,7 +37,7 @@
       {% if page.meta and page.meta.nav_links %}
         {% for link in page.meta.nav_links %}
           <li class="md-nav__item">
-            <a href="{{ link.url }}"{% if '//' in link.url %} target="_blank" rel="noopener noreferrer"{% endif %} class="md-nav__link">
+            <a href="{{ link.url }}"{% if '//' in link.url or link.url.startswith('mailto:') %} target="_blank" rel="noopener noreferrer"{% endif %} class="md-nav__link">
               <span class="md-ellipsis">
                 {{ link.title }}
               </span>
@@ -47,8 +47,22 @@
       {% else %}
         {% for nav_item in nav.items %}
           {% if not nav_item.is_homepage %}
-            {% set path = "__nav_" ~ loop.index %}
-            {{ item.render(nav_item, path, 1) }}
+            {% set href = nav_item.url | url %}
+            {#- Off-site entries (external URLs, mailto:) are rendered directly rather than through
+                nav-item.html, which has no way to set target/rel — matching the markup that macro
+                emits for a simple link so the drawer styling is identical either way. -#}
+            {% if '//' in href or href.startswith('mailto:') %}
+              <li class="md-nav__item">
+                <a href="{{ href }}" target="_blank" rel="noopener noreferrer" class="md-nav__link">
+                  <span class="md-ellipsis">
+                    {{ nav_item.title }}
+                  </span>
+                </a>
+              </li>
+            {% else %}
+              {% set path = "__nav_" ~ loop.index %}
+              {{ item.render(nav_item, path, 1) }}
+            {% endif %}
           {% endif %}
         {% endfor %}
       {% endif %}

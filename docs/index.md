@@ -2,8 +2,12 @@
 description: David K. Hays
 hide_nav: true
 nav_links:
-  - title: EPILOGUE
+  - title: Blog
     url: https://davidkhays.substack.com/
+  - title: Library
+    url: library/
+  - title: Contact
+    url: mailto:hello@davidkhays.com
 ---
 
 <section class="dkh-hero">
@@ -34,7 +38,7 @@ nav_links:
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/11.jpg" alt="">
             </div>
-            <figcaption><strong>Late Nov '26:</strong> Rare focus through a cold, quiet Thanksgiving.</figcaption>
+            <figcaption><strong>Late Nov '26:</strong> Rare focus through a quiet, chilly Thanksgiving.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
@@ -173,8 +177,8 @@ nav_links:
   <div class="dkh-box">
     <h2 class="dkh-box__title">Some Things I Believe</h2>
     <ul class="dkh-box__list">
-      <li>The human condition is unfathomably terrifying, but equally beautiful. <a href="https://music.apple.com/gb/album/the-human-condition/1440842928" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">🎵</a></li>
-      <li>We are all equal as impostors, living for the first time, making it up as we go. <a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></li>
+      <li>The human condition is unfathomably terrifying, but equally beautiful. <a href="https://music.apple.com/us/album/the-human-condition/1440846987" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="Apple Music"><img src="assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/2jJReDZqTuAxr4R0ItimZc" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="Spotify"><img src="assets/icons/spotify.svg" alt="Spotify"></a></li>
+      <li>We are all equal as impostors, living for the first time, making it up as we go. <a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a></li>
       <li>Gratitude, forgiveness, and radical acceptance are healthier than trying to reason with an unfair universe.</li>
       <li>Fear of the event is worse than the event. (–Ray D. Thrower <a href="https://www.aderholdfh.com/obituaries/ray-d-thrower" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>)</li>
       <li>Time, comedy, and company are the best medicines for the heart.</li>
@@ -183,10 +187,10 @@ nav_links:
       <li>Dichotomies are cognitively convenient but usually false and harmful.</li>
       <li>Complaining is rarely more effective than acting or adapting.</li>
       <li>Smiling at strangers makes the world a better place. :)</li>
-      <li>Ultimately, it’s all about love. <a href="https://youtu.be/TJ4K5WFWIuw?si=jMNcLz2mvUaTSfGk&t=343" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></li>
-      <li>No love, however brief, is wasted. <a href="https://x.com/louisethebaker/status/1379961867922239497" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></li>
+      <li>Ultimately, it’s all about love. <a href="https://youtu.be/TJ4K5WFWIuw?si=jMNcLz2mvUaTSfGk&t=343" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a></li>
+      <li>No love, however brief, is wasted. <a href="https://x.com/louisethebaker/status/1379961867922239497" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="X"><img src="assets/icons/x.svg" alt="X"></a></li>
       <li>Time is the universal currency.</li>
-      <li>Everything works out in the end. <a href="https://www.youtube.com/live/vwM9dv01SYw?si=wBaY2-ceYwhzLHlx&t=1060" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></li>
+      <li>Everything works out in the end. <a href="https://www.youtube.com/live/vwM9dv01SYw?si=wBaY2-ceYwhzLHlx&t=1060" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a></li>
     </ul>
   </div>
 </section>

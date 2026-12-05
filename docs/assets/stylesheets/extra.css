@@ -915,13 +915,8 @@ body[data-md-color-scheme="slate"] .dkh-hero__sub {
   font-family: "Lora", Georgia, "Times New Roman", serif;
   font-weight: 600;
   font-size: 1.06em;
-  color: #341e11;
+  color: #b55824;
   text-decoration: none;
-}
-/* Same hue, lifted into readable range on the dark aurora — the light-mode brown is far too dark
-   to read against it. */
-body[data-md-color-scheme="slate"] .dkh-hero__sub a.dkh-epilogue-wordmark {
-  color: #d5a990;
 }
 
 /* --- Three-column boxes -------------------------------------------------------------------- */
@@ -1473,21 +1468,19 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
    for this. Container is the site's usual 1200px width so there's genuine room for a right margin
    — the text column itself stays narrow (see max-width below) for readability, with the leftover
    width on the right being exactly where footnotes float out to. */
+/* Top padding deliberately mirrors .dkh-hero's, including its 960px step, so the title here
+   starts at the same height as the homepage's "Hi! I'm David" heading. (The two h1s have
+   different font sizes, so their half-leading differs by well under a pixel — close enough
+   that the box tops matching is what the eye reads.) */
 .dkh-post {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 1.5rem 1.75rem 4rem;
+  padding: 1rem 1.75rem 4rem;
 }
-.dkh-post__back {
-  display: inline-block;
-  font-size: 0.9em;
-  opacity: 0.6;
-  text-decoration: none !important;
-  margin-bottom: 2rem;
-  transition: opacity 0.2s ease;
-}
-.dkh-post__back:hover {
-  opacity: 1;
+@media screen and (min-width: 960px) {
+  .dkh-post {
+    padding-top: 0.25rem;
+  }
 }
 /* .dkh-post .dkh-post__title (not just the class alone): same Material .md-typeset h1
    specificity fight as .dkh-hero__heading / .dkh-epilogue__title elsewhere in this file. */
@@ -1504,7 +1497,6 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   max-width: 46rem;
   font-size: 1.15em;
   opacity: 0.65;
-  font-style: italic;
   margin: 0 0 1.3em;
 }
 .dkh-post__meta {
@@ -1554,4 +1546,297 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
     margin-right: -340px;
     margin-top: 0.1em;
   }
+}
+
+/* --- Library ---------------------------------------------------------------------------------
+   A "favorite things" page: collapsible top-level sections (Reading, Watching, …), each holding
+   sub-lists of entries. Built on native <details>/<summary> rather than JS — it's keyboard- and
+   screen-reader-accessible for free, works with JS off, and needs no state tracking.
+   Narrower than .dkh-post's 1200px: this is a reading column of short lines, not a photo page. */
+.dkh-library {
+  max-width: 46rem;
+}
+/* Material styles EVERY <details> inside .md-typeset (which wraps all page content) as a
+   collapsible admonition: blue border on all four sides, rounded corners, tinted background,
+   drop shadow, 0.64rem text, its own margins and padding. That rule is `.md-typeset details`
+   — specificity (0,1,1), which beats a bare `.dkh-library__group` (0,1,0). So these sections
+   need an explicit reset, and every selector here carries the `.dkh-library` ancestor to
+   outrank it. (Without the reset, a single-side override like border-top just swapped one blue
+   edge for a near-invisible grey one, which read as that edge being missing.) */
+.dkh-library .dkh-library__group {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0;
+  box-shadow: none;
+  color: inherit;
+  font-size: inherit;
+  margin: 0;
+  padding: 0;
+}
+.dkh-library .dkh-library__group:first-of-type {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+/* Clicking a section left a blue glow around the whole box until you clicked elsewhere: Material
+   rings focused admonitions via `.md-typeset details:focus-within` (0,2,1), which outranks the
+   `box-shadow: none` in the reset above at (0,2,0). Repeating it with the pseudo-class attached
+   gets to (0,3,0) and wins. The summary's own focus ring is dropped for pointer clicks only —
+   :focus-visible keeps it for keyboard users, who need to see where they are. */
+.dkh-library .dkh-library__group:focus-within {
+  box-shadow: none;
+}
+.dkh-library .dkh-library__group > .dkh-library__summary:focus:not(:focus-visible) {
+  outline: none;
+}
+/* Same fight as the section reset above, but worse: Material's admonition-title styling for
+   <summary> is `[dir=ltr] .md-typeset summary` (0,2,1) — a tinted background, 2rem left padding
+   for its icon, bold text, negative margins, border widths and corner radii. Three classes here
+   (0,3,0) clears that, and everything it imposes is reset explicitly.
+   list-style:none + ::-webkit-details-marker also kills the browser's own disclosure triangle,
+   replaced by the chevron below so it matches the carousel/lightbox arrows. */
+.dkh-library .dkh-library__group > .dkh-library__summary {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  padding: 0.95em 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 1.15em;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.dkh-library .dkh-library__group > .dkh-library__summary::-webkit-details-marker {
+  display: none;
+}
+.dkh-library .dkh-library__group > .dkh-library__summary:hover {
+  opacity: 0.6;
+}
+/* Material draws a blue note icon here via a masked ::before at (0,1,2) — hence the matching
+   specificity and the mask/background/position resets, not just the chevron's own properties. */
+.dkh-library .dkh-library__group > .dkh-library__summary::before {
+  content: "";
+  flex: none;
+  position: static;
+  width: 0.42em;
+  height: 0.42em;
+  background: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+.dkh-library .dkh-library__group[open] > .dkh-library__summary::before {
+  transform: rotate(45deg);
+}
+/* Material draws its own disclosure chevron as a masked ::after pinned to the right edge — the
+   second arrow. Suppressed entirely; the ::before chevron above is this page's only marker. */
+.dkh-library .dkh-library__group > .dkh-library__summary::after {
+  display: none;
+}
+/* `.md-typeset details > :last-child { margin-bottom: .6rem }` would otherwise add a stray gap
+   under the last open section's content, so the margin is zeroed here too. */
+.dkh-library .dkh-library__body {
+  margin: 0;
+  padding: 0 0 1.4em 1.5em;
+}
+/* .dkh-library .dkh-library__sub: Material's .md-typeset h3 sets its own size/weight/margins —
+   same class+type specificity fight as the box titles and post titles elsewhere in this file. */
+.dkh-library .dkh-library__sub {
+  font-size: 0.78em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.5;
+  margin: 1.6em 0 0.6em;
+}
+.dkh-library .dkh-library__sub:first-child {
+  margin-top: 0.2em;
+}
+/* Written and Music hold far more entries than the other sections, so their subsections are
+   collapsible too (.dkh-library__subgroup/.dkh-library__subsummary instead of a plain h3 +
+   ul). Same fight as the outer section: everything Material imposes on a nested <details> and
+   its <summary> — admonition border, tinted background, shadow, bold text, negative margins,
+   masked note icon, right-hand chevron, focus-within glow — has to be undone again, at matching
+   specificity. The label is styled to look exactly like the .dkh-library__sub heading it
+   replaces, so only the chevron marks it as newly clickable. */
+.dkh-library .dkh-library__subgroup {
+  display: block;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: inherit;
+  font-size: inherit;
+  margin: 0;
+  padding: 0;
+}
+.dkh-library .dkh-library__subgroup:focus-within {
+  box-shadow: none;
+}
+.dkh-library .dkh-library__subgroup > .dkh-library__subsummary {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  margin: 1.6em 0 0;
+  padding: 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.78em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.5;
+  transition: opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.dkh-library .dkh-library__subgroup:first-child > .dkh-library__subsummary {
+  margin-top: 0.2em;
+}
+/* The outer sections dim on hover from full strength; these sit at 0.5 already, so they
+   brighten instead. */
+.dkh-library .dkh-library__subgroup > .dkh-library__subsummary:hover {
+  opacity: 0.85;
+}
+.dkh-library .dkh-library__subgroup > .dkh-library__subsummary:focus:not(:focus-visible) {
+  outline: none;
+}
+.dkh-library .dkh-library__subgroup > .dkh-library__subsummary::-webkit-details-marker {
+  display: none;
+}
+.dkh-library .dkh-library__subgroup > .dkh-library__subsummary::before {
+  content: "";
+  flex: none;
+  position: static;
+  width: 0.36em;
+  height: 0.36em;
+  background: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+.dkh-library .dkh-library__subgroup[open] > .dkh-library__subsummary::before {
+  transform: rotate(45deg);
+}
+.dkh-library .dkh-library__subgroup > .dkh-library__subsummary::after {
+  display: none;
+}
+/* Picks up the gap the h3's bottom margin used to provide, and cancels Material's
+   `.md-typeset details > :last-child { margin-bottom: .6rem }`. */
+.dkh-library .dkh-library__subgroup > .dkh-library__list {
+  margin: 0.9em 0 0;
+}
+.dkh-library .dkh-library__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  /* Matches the homepage's "Some Things I Believe" bullets (.dkh-box__list) — same 0.92em off the
+     same .md-typeset base, so entries here read at exactly the size those do. */
+  font-size: 0.92em;
+}
+.dkh-library .dkh-library__list > li {
+  margin: 0 0 0.75em;
+  line-height: 1.5;
+}
+.dkh-library .dkh-library__list > li:last-child {
+  margin-bottom: 0;
+}
+/* Creator sits after the title on the same line, quieter than it — joannepeng's "Author — Title"
+   read, inverted so the thing itself leads and the attribution trails. */
+.dkh-library__by {
+  opacity: 0.55;
+  font-size: 0.92em;
+  margin-left: 0.3em; /* breathing room before the dash, on top of the markup's single space */
+}
+/* Weights just the referenced section's name inside a cross-reference ("See: Some Things I
+   Believe"), leaving the "See:" lead-in at normal weight. The whole phrase stays clickable. */
+.dkh-library__xref {
+  font-weight: 500;
+}
+/* How an attribution is introduced depends on what it is, set per section by a modifier on the
+   <details> (so entries added later inherit it without any per-entry class):
+     default — written things, where the dash reads as "quote, attributed to": "Title –Author"
+     --plain — a creator's name standing on its own: "Payphone  Maroon 5"
+     --paren — a year or date range: "Severance (2022–)"
+   The space before each comes from the newline between the two elements in the markup. */
+.dkh-library__by::before {
+  content: "–";
+}
+.dkh-library__group--plain .dkh-library__by::before {
+  content: none;
+}
+/* Same --plain idea one level down, for a single sub-list inside a section that otherwise uses the
+   dash (Poems and Articles inside Written, where the attribution is a byline, not a quote source). */
+.dkh-library__list--plain .dkh-library__by::before {
+  content: none;
+}
+.dkh-library__group--paren .dkh-library__by::before {
+  content: "(";
+}
+.dkh-library__group--paren .dkh-library__by::after {
+  content: ")";
+}
+/* Streaming-service links: the official Apple Music and Spotify marks (public-domain SVGs in
+   docs/assets/icons/), sized off the surrounding text so they track the entry's font size rather
+   than sitting at a fixed pixel height. Kept in full colour — they read as service badges, not
+   as part of the prose. */
+.dkh-library__svc {
+  text-decoration: none !important;
+  margin-left: 0.32em;
+  white-space: nowrap;
+}
+/* Also covers the same marks used on the homepage, where the service link reuses the existing
+   .dkh-box__list-icon-link class that previously held a paperclip/note emoji. YouTube's mark is
+   not square (28.57 x 20), so height is what's set and width:auto keeps it undistorted. */
+.dkh-library__svc img,
+.dkh-box__list-icon-link img,
+.dkh-hero__sub a.dkh-box__list-icon-link img {
+  height: 0.92em;
+  width: auto;
+  display: inline-block;
+  vertical-align: -0.11em;
+}
+/* The YouTube mark is wide rather than square, so matching the others on height makes it read as
+   the biggest of the three. Trimmed down to even out its visual weight. */
+.dkh-library__svc img[src$="youtube.svg"],
+.dkh-box__list-icon-link img[src$="youtube.svg"] {
+  height: 0.78em;
+  vertical-align: -0.05em;
+}
+/* X's mark is a bare glyph with no built-in padding, unlike the Apple Music and Spotify badges,
+   so the same height would make it the heaviest of the set. */
+.dkh-box__list-icon-link img[src$="/x.svg"],
+.dkh-library__svc img[src$="/x.svg"] {
+  height: 0.76em;
+  vertical-align: -0.03em;
+}
+/* The optional one-sentence note drops to its own line as a muted aside, so a list stays scannable
+   by title whether or not a given entry has commentary. */
+.dkh-library__note {
+  display: block;
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--md-default-fg-color--light);
+  margin-top: 0.1em;
+}
+/* Links inside the note (the album titles) take their color from Material's .md-typeset a
+   rather than inheriting, which left them at full strength next to muted plain text like the
+   year. Three classes to outrank that rule regardless of stylesheet order. The service badges
+   are images, so the muted color never touched them — which is the point of dimming by color
+   here instead of by opacity. */
+.dkh-library .dkh-library__group .dkh-library__note a {
+  color: inherit;
 }
