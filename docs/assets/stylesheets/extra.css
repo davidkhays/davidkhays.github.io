@@ -1832,6 +1832,12 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   color: var(--md-default-fg-color--light);
   margin-top: 0.1em;
 }
+/* On the Albums rows the note isn't commentary, it's a list of album titles and years, so the
+   italic that suits a one-sentence aside is dropped here. (Revert by deleting this rule and the
+   --albums class on that <ul> in library.md.) */
+.dkh-library__list--albums .dkh-library__note {
+  font-style: normal;
+}
 /* Links inside the note (the album titles) take their color from Material's .md-typeset a
    rather than inheriting, which left them at full strength next to muted plain text like the
    year. Three classes to outrank that rule regardless of stylesheet order. The service badges
