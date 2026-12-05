@@ -333,7 +333,7 @@ nav_links:
 
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Albums</summary>
-        <ul class="dkh-library__list">
+        <ul class="dkh-library__list dkh-library__list--albums">
           <li>
             Josh Groban
             <span class="dkh-library__note"><a href="https://open.spotify.com/album/6xlaLEAd4CnX6TZnlqPaeB" target="_blank" rel="noopener noreferrer">Josh Groban</a> (2001) <a href="https://music.apple.com/us/album/josh-groban-20th-anniversary-deluxe-edition/1594206494" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/6xlaLEAd4CnX6TZnlqPaeB" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/7sk4S102aE3764zpDh3oKF" target="_blank" rel="noopener noreferrer">Closer</a> (2003) <a href="https://music.apple.com/us/album/closer-20th-anniversary-deluxe-edition/1709742949" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/7sk4S102aE3764zpDh3oKF" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/6E6fumzB50Dwmzc7MUkXuC" target="_blank" rel="noopener noreferrer">Awake</a> (2005) <a href="https://music.apple.com/us/album/awake-special-edition/988224116" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/6E6fumzB50Dwmzc7MUkXuC" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/27Ovu2vEYcN7dcd27yRkGg" target="_blank" rel="noopener noreferrer">Noël</a> (2007) <a href="https://music.apple.com/us/album/no%C3%ABl-deluxe-edition/1293259210" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/27Ovu2vEYcN7dcd27yRkGg" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/6dSUIwXQmk3pM1y3Drxtcu" target="_blank" rel="noopener noreferrer">All That Echoes</a> (2013) <a href="https://music.apple.com/us/album/all-that-echoes-deluxe-version/867950095" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/6dSUIwXQmk3pM1y3Drxtcu" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
@@ -419,6 +419,10 @@ nav_links:
       <h3 class="dkh-library__sub">TV Shows</h3>
       <ul class="dkh-library__list">
         <li>
+          あんぱんまん (Anpanman)
+          <span class="dkh-library__by">1988–</span>
+        </li>
+        <li>
           Bill Nye the Science Guy
           <span class="dkh-library__by">1993–1999</span>
         </li>
@@ -498,7 +502,7 @@ nav_links:
       <ul class="dkh-library__list">
         <li>
           The Swing
-          <span class="dkh-library__by">Jean-Honoré Fragonard</span>
+          <span class="dkh-library__by">Jean-Honoré Fragonard (c. 1767–1768)</span>
         </li>
         <li>
           Callum
@@ -739,12 +743,10 @@ nav_links:
 
       <h3 class="dkh-library__sub">Museums</h3>
       <ul class="dkh-library__list">
-        <!-- Entries go here, same shape as Trips above:
         <li>
-          Museum name
-          <span class="dkh-library__by">City</span>
+          National Museum of Nature and Science
+          <span class="dkh-library__by">Ueno Park, Japan</span>
         </li>
-        -->
       </ul>
     </div>
   </details>
