@@ -583,14 +583,20 @@
     if (media) media.remove();
     active = null;
   }
+  // Bumped on every showInLightbox() call, so a slow entry's load event can't un-hide the caption
+  // after the user has already paged past it to a different one.
+  var showToken = 0;
+
   function showInLightbox(figure) {
+    var token = ++showToken;
     var source = figure.querySelector("img, video");
     var caption = figure.querySelector("figcaption");
     var existing = mediaWrap.querySelector("img, video");
     if (existing) existing.remove();
     if (!source) return;
+    var isVideo = source.tagName === "VIDEO";
     var clone;
-    if (source.tagName === "VIDEO") {
+    if (isVideo) {
       clone = document.createElement("video");
       clone.src = source.currentSrc || source.src;
       clone.muted = true;
@@ -602,8 +608,28 @@
       clone.src = source.currentSrc || source.src;
       clone.alt = source.alt || "";
     }
+
     mediaWrap.insertBefore(clone, captionEl);
     captionEl.innerHTML = caption ? caption.innerHTML : "";
+
+    // The caption is positioned against .dkh-lightbox__media, and that wrapper is sized by the
+    // media inside it — so until the media reports its dimensions there is no correct place to
+    // put the caption, and painting it early is what produced the flash (a <video> is only its
+    // default 300x150 before metadata arrives, so the caption appeared as a narrow block of
+    // wrapped lines mid-screen). Keep it hidden until the media can actually be measured; an
+    // already-cached image fires load almost immediately, so there's no perceptible delay there.
+    captionEl.hidden = true;
+    var reveal = function () {
+      if (token === showToken) captionEl.hidden = false; // ignore a stale entry's late load
+    };
+    if (isVideo) {
+      if (clone.readyState >= 1) reveal(); // metadata already available (e.g. a revisited entry)
+      else clone.addEventListener("loadedmetadata", reveal, { once: true });
+    } else {
+      if (clone.complete && clone.naturalWidth) reveal();
+      else clone.addEventListener("load", reveal, { once: true });
+    }
+    clone.addEventListener("error", reveal, { once: true }); // don't strand it if the file 404s
   }
   function updateLightboxNav(index) {
     lbPrevBtn.disabled = index === 0;

@@ -26,5 +26,7 @@ nav:
   - Home: index.md
   - About: about.md
   - Gallery: gallery.md
-  - EPILOGUE: https://davidkhays.substack.com/
+  - Blog: https://davidkhays.substack.com/
+  - Library: library.md
   - Store: store.md
+  - Contact: mailto:hello@davidkhays.com
