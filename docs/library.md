@@ -31,7 +31,7 @@ nav_links:
 -->
 
 <article class="dkh-post dkh-library">
-  <h1 class="dkh-post__title">Library (Under Construction Dec 2026)</h1>
+  <h1 class="dkh-post__title">Library (🚧🔧 Dec 2026)</h1>
   <p class="dkh-post__subtitle">A collection of some of my favorite things. Inclusion &ne; endorsement of personal views or other works.</p>
 
   <details class="dkh-library__group">
