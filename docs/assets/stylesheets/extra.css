@@ -1739,6 +1739,28 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
 .dkh-library .dkh-library__subgroup > .dkh-library__list {
   margin: 0.9em 0 0;
 }
+/* A section-level aside at the top of a .dkh-library__body, above the subsections. Reads like
+   the per-entry .dkh-library__note, but it's a <p> so it needs its own margins (Material's
+   .md-typeset p sets its own). */
+.dkh-library .dkh-library__bodynote {
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--md-default-fg-color--light);
+  /* Negative top margin: the summary above already contributes 0.95em of its own bottom
+     padding, which read as a gap too big for an aside that belongs to that heading. */
+  margin: -0.4em 0 0;
+}
+/* With the note present the first subsection is no longer :first-child, so it would fall back to
+   the full 1.6em top margin meant for separating one subsection from the previous one's entries.
+   Four classes to outrank both that rule and the :first-child exception. */
+.dkh-library .dkh-library__bodynote + .dkh-library__subgroup > .dkh-library__subsummary {
+  margin-top: 1.7em;
+}
+/* Same again for the sections whose subsections are still plain headings rather than nested
+   dropdowns (TV & Movies), so the gap under the note matches either way. */
+.dkh-library .dkh-library__bodynote + .dkh-library__sub {
+  margin-top: 1.7em;
+}
 .dkh-library .dkh-library__list {
   list-style: none;
   margin: 0;
@@ -1845,4 +1867,12 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
    here instead of by opacity. */
 .dkh-library .dkh-library__group .dkh-library__note a {
   color: inherit;
+}
+/* An inline link inside a note's prose needs an underline to read as clickable, since the rule
+   above strips the link color. Scoped to its own class rather than every `.dkh-library__note a`,
+   because the Albums rows put album titles in a note too and those shouldn't be underlined.
+   Same underline treatment as the homepage's in-paragraph links. */
+.dkh-library .dkh-library__group .dkh-library__note a.dkh-library__note-link {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }

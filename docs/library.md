@@ -32,7 +32,7 @@ nav_links:
 
 <article class="dkh-post dkh-library">
   <h1 class="dkh-post__title">Library (🚧🔧 Dec 2026)</h1>
-  <p class="dkh-post__subtitle">A collection of some of my favorite things. Inclusion &ne; endorsement of personal views or other works.</p>
+  <p class="dkh-post__subtitle">A collection of some things I appreciate. Inclusion &ne; endorsement of personal views or other works.</p>
 
   <details class="dkh-library__group">
     <summary class="dkh-library__summary">Written</summary>
@@ -152,6 +152,10 @@ nav_links:
             <span class="dkh-library__by">Sam Altman</span>
           </li>
           <li>
+            <a href="https://engineeringx.substack.com/p/engineering-serendipity" target="_blank" rel="noopener noreferrer">Engineering Serendipity</a> <a href="https://engineeringx.substack.com/p/engineering-serendipity" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Ed Boyden</span>
+          </li>
+          <li>
             <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer">Fancy Guinea Pig Wins Big Dog Show, Teaching You Anything Is Possible</a> <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Rebecca Alter for <i>Vulture</i></span>
           </li>
@@ -163,32 +167,38 @@ nav_links:
   <details class="dkh-library__group dkh-library__group--plain">
     <summary class="dkh-library__summary">Music &amp; Podcasts</summary>
     <div class="dkh-library__body">
+      <p class="dkh-library__bodynote">A selection of standouts from throughout my life, mostly in autobiographical order.</p>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">YouTube Exclusives</summary>
         <ul class="dkh-library__list">
           <li>
             <a href="https://youtu.be/P0CMm9QccZg" target="_blank" rel="noopener noreferrer">King of Everything (Live | Vevo DSCVR)</a> <a href="https://youtu.be/P0CMm9QccZg" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Dominic Fike</span>
+            <span class="dkh-library__note">The loop pedal is really cool, but I especially love the guitar riff at <a href="https://youtu.be/P0CMm9QccZg&amp;t=109" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">1:49</a>.</span>
           </li>
           <li>
             <a href="https://youtu.be/8MPbR6Cbwi4" target="_blank" rel="noopener noreferrer">Say Something (Official Video) feat. Chris Stapleton</a> <a href="https://youtu.be/8MPbR6Cbwi4" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Justin Timberlake</span>
+            <span class="dkh-library__note">Live, one shot, one take.</span>
           </li>
           <li>
             <a href="https://youtu.be/x34en59iSWc" target="_blank" rel="noopener noreferrer">Live @ Cove City (Full Concert)</a> <a href="https://youtu.be/x34en59iSWc" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Jon Bellion</span>
+            <span class="dkh-library__note">I've watched this video probably over a dozen times...</span>
           </li>
           <li>
             <a href="https://youtu.be/yzInC0lHIMM" target="_blank" rel="noopener noreferrer">One Night in Rome, Italy (Full Concert)</a> <a href="https://youtu.be/yzInC0lHIMM" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Post Malone</span>
+            <span class="dkh-library__note">Favorite song: Reputation, from <a href="https://youtu.be/yzInC0lHIMM&amp;t=1621" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">27:01</a>.</span>
           </li>
           <li>
             <a href="https://youtu.be/l_dGqLzOnhA" target="_blank" rel="noopener noreferrer">I Am the Antichrist to You</a> <a href="https://youtu.be/l_dGqLzOnhA" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Nu Deco Ensemble &amp; Kishi Bashi</span>
           </li>
           <li>
-            <a href="https://www.youtube.com/watch?v=wi0yoM_POY4&amp;amp;list=PLrZ7g3yCcEDGmI903VRdhkQkNlQeyZ8FY" target="_blank" rel="noopener noreferrer">Acoustic @ Royal Albert Hall, Nov 14, 2021</a> <a href="https://www.youtube.com/watch?v=wi0yoM_POY4&amp;amp;list=PLrZ7g3yCcEDGmI903VRdhkQkNlQeyZ8FY" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
+            <a href="https://youtube.com/playlist?list=PLrZ7g3yCcEDGmI903VRdhkQkNlQeyZ8FY" target="_blank" rel="noopener noreferrer">Acoustic @ Royal Albert Hall, Nov 14, 2021</a> <a href="https://youtube.com/playlist?list=PLrZ7g3yCcEDGmI903VRdhkQkNlQeyZ8FY" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">James Arthur</span>
+            <span class="dkh-library__note">Playlist of 11 "stripped back" performances.</span>
           </li>
           <li>
             <a href="https://youtu.be/cIMvpS5O2hM" target="_blank" rel="noopener noreferrer">Need You Now</a> <a href="https://youtu.be/cIMvpS5O2hM" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
@@ -199,7 +209,7 @@ nav_links:
             <span class="dkh-library__by">Luke Combs</span>
           </li>
           <li>
-            <a href="https://youtu.be/fAdjC3HH5VE" target="_blank" rel="noopener noreferrer">Duet Medley (Live on <i>The Kelly Clarkson Show</i>)</a> <a href="https://youtu.be/fAdjC3HH5VE" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
+            <a href="https://youtu.be/fAdjC3HH5VE" target="_blank" rel="noopener noreferrer">Duet Medley (Live on The Kelly Clarkson Show)</a> <a href="https://youtu.be/fAdjC3HH5VE" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">P!nk &amp; Kelly Clarkson</span>
           </li>
           <li>
@@ -209,14 +219,17 @@ nav_links:
           <li>
             <a href="https://youtu.be/6ur4BqswTvs" target="_blank" rel="noopener noreferrer">LIVE FROM FOREST HILLS STADIUM</a> <a href="https://youtu.be/6ur4BqswTvs" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Jon Bellion</span>
+            <span class="dkh-library__note">Just a beautiful gift.</span>
           </li>
           <li>
             <a href="https://youtu.be/CC6xtGWVXq0" target="_blank" rel="noopener noreferrer">Unknown / Nth (Hozier Cover)</a> <a href="https://youtu.be/CC6xtGWVXq0" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">The Harvard Opportunes</span>
+            <span class="dkh-library__note">The crescendo to the verse at <a href="https://youtu.be/CC6xtGWVXq0&amp;t=135" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">2:15</a> is an a capella masterclass.</span>
           </li>
           <li>
             <a href="https://youtu.be/jHy3dTA4S_g" target="_blank" rel="noopener noreferrer">SNL Closing Theme (Waltz in A)</a> <a href="https://youtu.be/jHy3dTA4S_g" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">SNL Band feat. Lenny Pickett</span>
+            <span class="dkh-library__note">Play this at the end of my celebration of life :)</span>
           </li>
         </ul>
       </details>
@@ -332,7 +345,7 @@ nav_links:
       </details>
 
       <details class="dkh-library__subgroup">
-        <summary class="dkh-library__subsummary">Albums</summary>
+        <summary class="dkh-library__subsummary">Artists/Albums</summary>
         <ul class="dkh-library__list dkh-library__list--albums">
           <li>
             Josh Groban
@@ -349,6 +362,10 @@ nav_links:
           <li>
             Kelly Clarkson
             <span class="dkh-library__note"><a href="https://open.spotify.com/album/2puALR81qCmKmbOyuHAI94" target="_blank" rel="noopener noreferrer">Piece By Piece</a> (2015) <a href="https://music.apple.com/us/album/piece-by-piece-deluxe-version/1090087707" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/2puALR81qCmKmbOyuHAI94" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
+          </li>
+          <li>
+            Pentatonix
+            <span class="dkh-library__note"><a href="https://open.spotify.com/album/082VlX7cBth0o8xqDGclNn" target="_blank" rel="noopener noreferrer">That’s Christmas To Me</a> (2014) <a href="https://music.apple.com/us/album/thats-christmas-to-me-deluxe-edition/1049042966" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/082VlX7cBth0o8xqDGclNn" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/3sId8sOH47yqOWopzbEtJn" target="_blank" rel="noopener noreferrer">A Pentatonix Christmas</a> (2016) <a href="https://music.apple.com/us/album/a-pentatonix-christmas-deluxe/1296454740" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/3sId8sOH47yqOWopzbEtJn" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/6thZNGX8hUVSjUrqJgPB9b" target="_blank" rel="noopener noreferrer">Christmas Is Here!</a> (2018) <a href="https://music.apple.com/us/album/christmas-is-here/1438662939" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/6thZNGX8hUVSjUrqJgPB9b" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
           </li>
           <li>
             Blake Shelton
@@ -383,10 +400,6 @@ nav_links:
             <span class="dkh-library__note"><a href="https://open.spotify.com/album/7DjqzdD8MYtzgiJDGHltsp" target="_blank" rel="noopener noreferrer">Justice</a> (2021) <a href="https://music.apple.com/us/album/justice-triple-chucks-deluxe/1560255066" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/7DjqzdD8MYtzgiJDGHltsp" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
           </li>
           <li>
-            Pentatonix
-            <span class="dkh-library__note"><a href="https://open.spotify.com/album/082VlX7cBth0o8xqDGclNn" target="_blank" rel="noopener noreferrer">That’s Christmas To Me</a> (2014) <a href="https://music.apple.com/us/album/thats-christmas-to-me-deluxe-edition/1049042966" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/082VlX7cBth0o8xqDGclNn" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/3sId8sOH47yqOWopzbEtJn" target="_blank" rel="noopener noreferrer">A Pentatonix Christmas</a> (2016) <a href="https://music.apple.com/us/album/a-pentatonix-christmas-deluxe/1296454740" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/3sId8sOH47yqOWopzbEtJn" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, <a href="https://open.spotify.com/album/6thZNGX8hUVSjUrqJgPB9b" target="_blank" rel="noopener noreferrer">Christmas Is Here!</a> (2018) <a href="https://music.apple.com/us/album/christmas-is-here/1438662939" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/6thZNGX8hUVSjUrqJgPB9b" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
-          </li>
-          <li>
             Michael Bublé
             <span class="dkh-library__note"><a href="https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt" target="_blank" rel="noopener noreferrer">Christmas</a> (2021) <a href="https://music.apple.com/us/album/christmas-deluxe-10th-anniversary-edition/1831874210" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
           </li>
@@ -416,10 +429,11 @@ nav_links:
   <details class="dkh-library__group dkh-library__group--paren">
     <summary class="dkh-library__summary">TV &amp; Movies</summary>
     <div class="dkh-library__body">
+      <p class="dkh-library__bodynote">In autobiographical order.</p>
       <h3 class="dkh-library__sub">TV Shows</h3>
       <ul class="dkh-library__list">
         <li>
-          あんぱんまん (Anpanman)
+          アンパンマン (Anpanman)
           <span class="dkh-library__by">1988–</span>
         </li>
         <li>
@@ -447,8 +461,12 @@ nav_links:
           <span class="dkh-library__by">2012–</span>
         </li>
         <li>
-          Suits S1–S3
-          <span class="dkh-library__by">2011–2013</span>
+          Ted Lasso
+          <span class="dkh-library__by">2020–</span>
+        </li>
+        <li>
+          Suits
+          <span class="dkh-library__by">2011–2019</span>
         </li>
         <li>
           Severance
@@ -473,7 +491,7 @@ nav_links:
         <li>
           The Kung Fu Panda trilogy
           <span class="dkh-library__by">2008, 2011, 2016</span>
-          <span class="dkh-library__note">Especially Kung Fu Panda 2</span>
+          <span class="dkh-library__note">Especially Kung Fu Panda 2.</span>
         </li>
         <li>
           Charlie and the Chocolate Factory
