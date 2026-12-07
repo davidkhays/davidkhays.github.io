@@ -31,7 +31,7 @@ nav_links:
 -->
 
 <article class="dkh-post dkh-library">
-  <h1 class="dkh-post__title">Library (🚧🔧 Dec 2026)</h1>
+  <h1 class="dkh-post__title">Library (🚧 Dec 2026)</h1>
   <p class="dkh-post__subtitle">A collection of some things I appreciate. Inclusion &ne; endorsement of personal views or other works.</p>
 
   <details class="dkh-library__group">
@@ -41,7 +41,7 @@ nav_links:
         <summary class="dkh-library__subsummary">Quotes &amp; Phrases</summary>
         <ul class="dkh-library__list">
           <li>
-            <a href="../">See: <span class="dkh-library__xref">Some Things I Believe</span></a>
+            <a href="../#some-things-i-believe">See: <span class="dkh-library__xref">Some Things I Believe</span></a> <a href="../#some-things-i-believe" class="dkh-box__list-icon-link">📎</a>
           </li>
           <li>
             “I apologize for such a long letter; I didn’t have time to write a short one.”
@@ -81,15 +81,19 @@ nav_links:
           </li>
           <li>
             “It is possible to commit no mistakes and still lose. That is not a weakness. That is life.”
-            <span class="dkh-library__by">Jean-Luc Picard in <i>Star Trek: The Next Generation</i></span>
+            <span class="dkh-library__by">Jean-Luc Picard</span>
           </li>
           <li>
             “It is often in the darkest skies that we see the brightest stars.”
             <span class="dkh-library__by">Richard Paul Evans</span>
           </li>
           <li>
+            “You will never be completely at home again, because part of your heart always will be elsewhere. That is the price you pay for the richness of loving and knowing people in more than one place.”
+            <span class="dkh-library__by">Miriam Adeney</span>
+          </li>
+          <li>
             “Everything is more beautiful because we are doomed. You will never be lovelier than you are now. We will never be here again.”
-            <span class="dkh-library__by">Achilles in <i>Troy</i></span>
+            <span class="dkh-library__by">Achilles</span>
           </li>
           <li>
             “How lucky I am to have something that makes saying goodbye so hard.”
@@ -554,18 +558,18 @@ nav_links:
       <h3 class="dkh-library__sub">Architecture</h3>
       <ul class="dkh-library__list">
         <li>
-          The Liljestrand House
+          <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer">The Liljestrand House</a> <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
           <span class="dkh-library__by">Vladimir Ossipoff / Hawaii</span>
         </li>
         <li>
-          Fallingwater
+          <a href="https://fallingwater.org/" target="_blank" rel="noopener noreferrer">Fallingwater</a> <a href="https://fallingwater.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
           <span class="dkh-library__by">Frank Lloyd Wright / Pennsylvania</span>
         </li>
         <li>
-          <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer">49 Encina Dr</a>
+          <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer">49 Encina Dr</a> <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
         </li>
         <li>
-          <a href="https://timallenproperties.com/properties/2-la-pradera-lane" target="_blank" rel="noopener noreferrer">2 La Pradera Ln</a>
+          <a href="https://timallenproperties.com/properties/2-la-pradera-lane" target="_blank" rel="noopener noreferrer">2 La Pradera Ln</a> <a href="https://timallenproperties.com/properties/2-la-pradera-lane" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
         </li>
       </ul>
     </div>
@@ -605,7 +609,19 @@ nav_links:
           Moist banana bread
         </li>
         <li>
-          My mom’s meat sauce pasta
+          My mom’s meat sauce on rice
+        </li>
+        <li>
+          Warm cinnamon roll
+        </li>
+        <li>
+          Japanese strawberry shortcake
+        </li>
+        <li>
+          Sushi
+        </li>
+        <li>
+          Poke
         </li>
       </ul>
 
@@ -742,6 +758,14 @@ nav_links:
           <span class="dkh-library__by">2022</span>
         </li>
         <li>
+          Budapest
+          <span class="dkh-library__by">2023</span>
+        </li>
+        <li>
+          Iceland
+          <span class="dkh-library__by">2023</span>
+        </li>
+        <li>
           Tromsø
           <span class="dkh-library__by">2024</span>
         </li>
@@ -754,7 +778,7 @@ nav_links:
           <span class="dkh-library__by">2025</span>
         </li>
         <li>
-          Buenos Aires & Antarctica
+          Argentina &amp; Antarctica
           <span class="dkh-library__by">2025</span>
         </li>
       </ul>

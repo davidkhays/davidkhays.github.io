@@ -32,7 +32,7 @@ nav_links:
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/12.jpg" alt="">
             </div>
-            <figcaption><strong>Late Nov '26:</strong> Wrapping things up in the home stretch. <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></figcaption>
+            <figcaption><strong>Late Nov '26:</strong> Moonwalking toward the final approach. <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
@@ -131,16 +131,16 @@ nav_links:
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 100%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span><a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> launch 2x</span><span>60%</span></div>
+          <div class="dkh-goal__label"><span>Blog and YouTube launch</span><span>60%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Packing and move-out</span><span>10%</span></div>
-          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 10%;"></div></div>
+          <div class="dkh-goal__label"><span>Packing and move-out</span><span>20%</span></div>
+          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 20%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>davidkhays.com</span><span>30%</span></div>
-          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 30%;"></div></div>
+          <div class="dkh-goal__label"><span>davidkhays.com</span><span>40%</span></div>
+          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 40%;"></div></div>
         </div>
       </div>
     </div>
@@ -175,7 +175,7 @@ nav_links:
   </div>
 
   <div class="dkh-box">
-    <h2 class="dkh-box__title">Some Things I Believe</h2>
+    <h2 class="dkh-box__title" id="some-things-i-believe">Some Things I Believe</h2>
     <ul class="dkh-box__list">
       <li>The human condition is unfathomably terrifying, but equally beautiful. <a href="https://music.apple.com/us/album/the-human-condition/1440846987" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="Apple Music"><img src="assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/2jJReDZqTuAxr4R0ItimZc" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="Spotify"><img src="assets/icons/spotify.svg" alt="Spotify"></a></li>
       <li>We are all equal as impostors, living for the first time, making it up as we go. <a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a></li>
