@@ -1876,3 +1876,67 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+/* --- Artwork hover previews (Library) ------------------------------------------------------
+   Each artwork title in the Artwork subsection carries data-img (and data-caption where the
+   photograph is CC-licensed rather than public domain). extra.js builds ONE floating panel and
+   moves it around, rather than putting eleven hidden <img> tags in the page: the image file is
+   only ever requested when a title is actually hovered, and the browser caches it after that.
+   Desktop only — gated in JS on (hover: hover) and (pointer: fine), the same test the camera-roll
+   lightbox uses, since a hover preview has no meaning on a touchscreen. */
+.dkh-artpreview {
+  /* zoom-in rather than the help cursor's question mark: what appears is the artwork itself,
+     not an explanation of the entry. */
+  cursor: zoom-in;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: var(--md-default-fg-color--lighter);
+}
+/* position: fixed and coordinates set from JS against the row's bounding rect. That keeps the
+   panel clear of any ancestor's clipping and lets it be clamped to the viewport, which an
+   absolutely positioned panel inside the list could not be. */
+.dkh-artpreview-panel {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  display: none;
+  padding: 0.4rem;
+  border-radius: 10px;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 10px 30px color-mix(in srgb, black 18%, transparent);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.14s ease;
+}
+.dkh-artpreview-panel--visible {
+  display: block;
+  opacity: 1;
+}
+.dkh-artpreview-panel img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 260px;
+  max-height: 260px;
+  border-radius: 6px;
+}
+/* Optional line under the image: a photo credit where a licence requires one, or a note about
+   what the picture shows. Hidden on entries that set neither. */
+.dkh-artpreview-panel__caption {
+  display: block;
+  margin: 0.35rem 0.1rem 0.05rem;
+  max-width: 260px;
+  font-size: 0.6rem;
+  line-height: 1.35;
+  opacity: 0.6;
+}
+/* The display:block above is an author rule, so it beats the browser's own
+   `[hidden] { display: none }` — which meant that on the nine public-domain artworks, where JS
+   sets caption.hidden, the empty span still occupied a line and read as a too-deep bottom border.
+   Restated here so `hidden` actually hides it. */
+.dkh-artpreview-panel__caption[hidden] {
+  display: none;
+}

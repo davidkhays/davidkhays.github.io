@@ -434,7 +434,7 @@ nav_links:
   <details class="dkh-library__group dkh-library__group--paren">
     <summary class="dkh-library__summary">TV &amp; Movies</summary>
     <div class="dkh-library__body">
-      <p class="dkh-library__bodynote">In autobiographical order.</p>
+      <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">TV Shows</summary>
         <ul class="dkh-library__list">
@@ -463,16 +463,17 @@ nav_links:
             <span class="dkh-library__by">2009–2020</span>
           </li>
           <li>
+            Ted Lasso
+            <span class="dkh-library__by">2020–</span>
+          </li>
+          <li>
             Would I Lie to You?
             <span class="dkh-library__by">2009–</span>
+            <span class="dkh-library__note">Watching YouTube clips of this show (plus the below) during the pandemic was the impetus for me considering the UK for college.</span>
           </li>
           <li>
             8 Out of 10 Cats Does Countdown
             <span class="dkh-library__by">2012–</span>
-          </li>
-          <li>
-            Ted Lasso
-            <span class="dkh-library__by">2020–</span>
           </li>
           <li>
             Squid Game
@@ -489,6 +490,10 @@ nav_links:
           <li>
             Shōgun
             <span class="dkh-library__by">2024</span>
+          </li>
+          <li>
+            The Office (US)
+            <span class="dkh-library__by">2005–2013</span>
           </li>
           <li>
             Succession
@@ -530,6 +535,10 @@ nav_links:
             <span class="dkh-library__by">2014</span>
           </li>
           <li>
+            MCU Phases 1–3
+            <span class="dkh-library__by">2008–2019</span>
+          </li>
+          <li>
             The Gentlemen
             <span class="dkh-library__by">2019</span>
           </li>
@@ -546,12 +555,12 @@ nav_links:
             <span class="dkh-library__by">2023</span>
           </li>
           <li>
-            Another Round
-            <span class="dkh-library__by">2020</span>
-          </li>
-          <li>
             The Odyssey
             <span class="dkh-library__by">2026</span>
+          </li>
+          <li>
+            Another Round
+            <span class="dkh-library__by">2020</span>
           </li>
         </ul>
       </details>
@@ -561,48 +570,75 @@ nav_links:
   <details class="dkh-library__group dkh-library__group--plain">
     <summary class="dkh-library__summary">Art &amp; Architecture</summary>
     <div class="dkh-library__body">
-      <p class="dkh-library__bodynote">In autobiographical order.</p>
+      <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
+      <!-- Artwork hover previews: each title below carries data-img, pointing at a 480px WebP in
+           docs/assets/images/artwork/ (295 KB for all eleven). extra.js shows them on hover,
+           desktop only; extra.css styles the panel.
+
+           The nine paintings are public-domain scans from Wikimedia Commons (the painters are
+           long out of copyright, and a faithful photograph of a 2D public-domain work carries no
+           new copyright in the US), lifted slightly in brightness and saturation on import. The
+           two sculptures are David's own photographs, so neither needs attribution; the boar
+           carries data-caption to say which casting it shows, since the entry's grey text
+           describes Tacca's original rather than the Ashmolean replica in the picture.
+
+             sunflowers          Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg   PD
+             starry-rhone        Starry Night Over the Rhone.jpg                                     PD
+             school-of-athens    "The School of Athens" by Raffaello Sanzio da Urbino.jpg            PD
+             callum              Callum - John Emms - National Galleries of Scotland.jpg             PD
+             david               David's own photograph, Galleria dell'Accademia              no attribution needed
+             porcellino          David's own photograph of the Ashmolean's cast             no attribution needed
+             wandering-shadows   Peter Graham - Wandering Shadows - Google Art Project.jpg           PD
+             thames              Claude Monet - The Thames below Westminster.jpg                     PD
+             the-swing           Fragonard, The Swing.jpg                                            PD
+             wheatfield          Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg   PD
+             impression-sunrise  Claude Monet, Impression, soleil levant.jpg                         PD
+      -->
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Artwork</summary>
         <ul class="dkh-library__list">
           <li>
-            Sunflowers
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/sunflowers.webp">Sunflowers</span>
             <span class="dkh-library__by">Vincent van Gogh (1888) / The National Gallery (London)</span>
           </li>
           <li>
-            Starry Night Over the Rhône
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/starry-rhone.webp">Starry Night Over the Rhône</span>
             <span class="dkh-library__by">Vincent van Gogh (1888) / Musée d’Orsay (Paris)</span>
           </li>
           <li>
-            Callum
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/school-of-athens.webp">The School of Athens</span>
+            <span class="dkh-library__by">Raphael (1509–1511) / Vatican Museums (Vatican City)</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/callum.webp">Callum</span>
             <span class="dkh-library__by">John Emms (1895) / National Galleries of Scotland (Edinburgh)</span>
           </li>
           <li>
-            David
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/david.webp">David</span>
             <span class="dkh-library__by">Michelangelo (1501–1504) / Galleria dell’Accademia (Florence)</span>
           </li>
           <li>
-            Wandering Shadows
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/wandering-shadows.webp">Wandering Shadows</span>
             <span class="dkh-library__by">Peter Graham (1878) / National Galleries of Scotland (Edinburgh)</span>
           </li>
           <li>
-            Il Porcellino
-            <span class="dkh-library__by">Pietro Tacca (1633) / Mercato Nuovo (Florence)</span>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/porcellino.webp" data-caption="Ashmolean Museum (Oxford)">Il Porcellino</span>
+            <span class="dkh-library__by">Pietro Tacca (1633) / Museo Stefano Bardini (Florence)</span>
           </li>
           <li>
-            The Thames below Westminster
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/thames.webp">The Thames below Westminster</span>
             <span class="dkh-library__by">Claude Monet (c. 1871) / The National Gallery (London)</span>
           </li>
           <li>
-            The Swing
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/the-swing.webp">The Swing</span>
             <span class="dkh-library__by">Jean-Honoré Fragonard (c. 1767–1768) / The Wallace Collection (London)</span>
           </li>
           <li>
-            Wheatfield with Crows
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/wheatfield.webp">Wheatfield with Crows</span>
             <span class="dkh-library__by">Vincent van Gogh (1890) / Van Gogh Museum (Amsterdam)</span>
           </li>
           <li>
-            Impression, Sunrise
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/impression-sunrise.webp">Impression, Sunrise</span>
             <span class="dkh-library__by">Claude Monet (1872) / Musée Marmottan Monet (Paris)</span>
           </li>
         </ul>
@@ -612,19 +648,29 @@ nav_links:
         <summary class="dkh-library__subsummary">Artists</summary>
         <ul class="dkh-library__list">
           <li>
-            Amaan Jahangir
-          </li>
-          <li>
-            Anna Laura
-          </li>
-          <li>
-            Paul Ferney
-          </li>
-          <li>
-            Claude Monet
+            <a href="https://www.instagram.com/niimikli/?hl=en" target="_blank" rel="noopener noreferrer">niinii</a> <a href="https://www.instagram.com/niimikli/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__note">My late uncle, who always encouraged my photo-taking when I was little—and whose photos decorate my grandma’s house.</span>
           </li>
           <li>
             Vincent van Gogh
+          </li>
+          <li>
+            <a href="https://www.instagram.com/paulnicklen/?hl=en" target="_blank" rel="noopener noreferrer">Paul Nicklen</a> <a href="https://www.instagram.com/paulnicklen/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/paul_milinski/?hl=en" target="_blank" rel="noopener noreferrer">Paul Milinski</a> <a href="https://www.instagram.com/paul_milinski/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/annalauraart/?hl=en" target="_blank" rel="noopener noreferrer">Anna-Laura Sullivan</a> <a href="https://www.instagram.com/annalauraart/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/paulferney/?hl=en" target="_blank" rel="noopener noreferrer">Paul Ferney</a> <a href="https://www.instagram.com/paulferney/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/amaanjahangir/?hl=en" target="_blank" rel="noopener noreferrer">Amaan Jahangir</a> <a href="https://www.instagram.com/amaanjahangir/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+          </li>
+          <li>
+            Claude Monet
           </li>
         </ul>
       </details>
@@ -634,14 +680,15 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer">The Liljestrand House</a> <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Vladimir Ossipoff / Hawaii, USA</span>
+            <span class="dkh-library__by">Vladimir Ossipoff / Hawai'i, USA</span>
+            <span class="dkh-library__note">The Liljestrand Foundation kindly allowed me to film my valedictorian speech here.</span>
           </li>
           <li>
             <a href="https://fallingwater.org/" target="_blank" rel="noopener noreferrer">Fallingwater</a> <a href="https://fallingwater.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Frank Lloyd Wright / Pennsylvania, USA</span>
           </li>
           <li>
-            Great Quad, Magdalen College, Oxford
+            <a href="https://www.magd.ox.ac.uk/visiting-magdalen-college/" target="_blank" rel="noopener noreferrer">Magdalen College, Oxford</a> <a href="https://www.magd.ox.ac.uk/visiting-magdalen-college/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Medieval / Oxfordshire, UK</span>
           </li>
           <li>
@@ -655,13 +702,19 @@ nav_links:
           <li>
             <a href="https://www.sheldonian.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Sheldonian Theatre</a> <a href="https://www.sheldonian.ox.ac.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Christopher Wren / Oxfordshire, UK</span>
+            <span class="dkh-library__note">Not-so-hidden gem: the view of the city’s “dreaming spires,” from the cupola.</span>
           </li>
           <li>
             <a href="https://www.bodleian.ox.ac.uk/libraries/radcliffe-camera" target="_blank" rel="noopener noreferrer">Radcliffe Camera</a> <a href="https://www.bodleian.ox.ac.uk/libraries/radcliffe-camera" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">James Gibbs / Oxfordshire, UK</span>
+            <span class="dkh-library__note">Especially the brighter upper levels.</span>
           </li>
           <li>
-            Duke Humfrey’s Library
+            <a href="https://www.asc.ox.ac.uk/visit-the-college" target="_blank" rel="noopener noreferrer">All Souls College, Oxford</a> <a href="https://www.asc.ox.ac.uk/visit-the-college" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Medieval / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <a href="https://en.wikipedia.org/wiki/Duke_Humfrey%27s_Library" target="_blank" rel="noopener noreferrer">Duke Humfrey’s Library</a> <a href="https://en.wikipedia.org/wiki/Duke_Humfrey%27s_Library" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Medieval / Oxfordshire, UK</span>
           </li>
           <li>
@@ -669,7 +722,7 @@ nav_links:
             <span class="dkh-library__by">John Vanbrugh / Oxfordshire, UK</span>
           </li>
           <li>
-            Divinity School, Oxford
+            <a href="https://en.wikipedia.org/wiki/Divinity_School,_Oxford" target="_blank" rel="noopener noreferrer">Divinity School, Oxford</a> <a href="https://en.wikipedia.org/wiki/Divinity_School,_Oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Medieval / Oxfordshire, UK</span>
           </li>
           <li>
@@ -680,6 +733,10 @@ nav_links:
             <a href="https://www.nts.org.uk/visit/places/fyvie-castle" target="_blank" rel="noopener noreferrer">Fyvie Castle</a> <a href="https://www.nts.org.uk/visit/places/fyvie-castle" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Medieval / Aberdeenshire, UK</span>
           </li>
+          <li>
+            <a href="https://www.rct.uk/visit/palace-of-holyroodhouse" target="_blank" rel="noopener noreferrer">Palace of Holyroodhouse</a> <a href="https://www.rct.uk/visit/palace-of-holyroodhouse" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">William Bruce / Edinburgh, UK</span>
+          </li>
         </ul>
       </details>
     </div>
@@ -688,64 +745,75 @@ nav_links:
   <details class="dkh-library__group">
     <summary class="dkh-library__summary">Food &amp; Drink</summary>
     <div class="dkh-library__body">
-      <p class="dkh-library__bodynote">In autobiographical order.</p>
+      <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Foods</summary>
         <ul class="dkh-library__list">
           <li>
-            Canele at Bigot Tokyo
-          </li>
-          <li>
-            Steak
-          </li>
-          <li>
-            Pizza
-          </li>
-          <li>
-            Fruits and veggies in Japan
-            <span class="dkh-library__note">strawberry, peach, banana, pear, apple, grapes, persimmon, tomato, broccoli</span>
-          </li>
-          <li>
-            Strawberry Häagen-Dazs
-          </li>
-          <li>
-            Strawberry shaved ice
-          </li>
-          <li>
-            Moist banana bread
-          </li>
-          <li>
             My mom’s meat sauce on rice
           </li>
           <li>
-            Warm cinnamon roll
+            My grandma’s fried eggs
+            <span class="dkh-library__note">Proxime accessit: The scrambled eggs my friend Joanne To made for me in Budapest in March 2023.</span>
           </li>
           <li>
-            Japanese strawberry shortcake
+            All things strawberry
+            <span class="dkh-library__note">Especially in Japan; fresh strawberries, strawberry-banana smoothies, strawberry shortcake, shave ice, Häagen-Dazs…</span>
           </li>
           <li>
-            Sushi
+            Other Japanese fruits and vegetables
+            <span class="dkh-library__note">Top of mind: peaches, grapes, apples, pears, persimmons, tomatoes, and broccoli. Also their derivatives, like  sorbets and jellies.</span>
           </li>
           <li>
-            Poke
+            Rice
+            <span class="dkh-library__note">With every meal (plain, or topped with furikake or umeboshi) and in almost every form, including onigiri. Also, rice products like mochi and dango (although my favorite, warabi mochi, isn't rice-based).</span>
           </li>
           <li>
-            Fresh M&amp;S cookies
+            Canelé
+            <span class="dkh-library__note">And other fresh, French/Japanese baked goods (e.g., anpan, cream pan, and melon pan).</span>
+          </li>
+          <li>
+            Wagashi
+            <span class="dkh-library__note">Traditional Japanese sweets like taiyaki.</span>
+          </li>
+          <li>
+            Soba, udon, and somen
+            <span class="dkh-library__note">Served with real wasabi, iwanori, and a side of mixed vegetable and shrimp tempura.</span>
+          </li>
+          <li>
+            Sushi and poké
+            <span class="dkh-library__note">Poké in Hawai'i, not the slop they call poké in the UK…</span>
+          </li>
+          <li>
+            Pizza
+            <span class="dkh-library__note">Especially stone-baked Neapolitan—but even just Pizza Hut!</span>
+          </li>
+          <li>
+            Hot cinnamon roll
+            <span class="dkh-library__note">My original favorite was from <a href="https://cinnamons808.com/" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Cinnamon's Restaurant</a> in Kailua, but I’ve since found that microwaving Whole Foods’ cinnamon rolls—or even baking my own (with some help)—can be as good or better.</span>
+          </li>
+          <li>
+            Baked mac and cheese
+            <span class="dkh-library__note">Ideally with panko on top, or even some Nando’s PERi-Salt.</span>
+          </li>
+          <li>
+            Salmon teriyaki
           </li>
           <li>
             Crème brûlée
+            <span class="dkh-library__note">Without any weird twist or local/seasonal additive.</span>
           </li>
           <li>
-            Japanese fruit jelly
+            Steak
+            <span class="dkh-library__note">Seasoned simply but liberally, and cooked medium rare with a sear.</span>
           </li>
           <li>
-            Taiyaki
+            Honey butter toast
+            <span class="dkh-library__note">Discovered via <a href="https://www.aromebakery.co.uk/" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Arôme Bakery</a> in London, in fall 2025.</span>
           </li>
           <li>
-            Japanese dango
-          </li>
-          <li>
-            Onigiri
+            Freshly baked cookies
+            <span class="dkh-library__note">Current favorite: “Belgian” chocolate chunk cookie dough from <a href="https://www.marksandspencer.com/food/belgian-chocolate-chunk-cookie-dough/p/fdp60605488" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">M&amp;S</a>.</span>
           </li>
         </ul>
       </details>
@@ -753,6 +821,9 @@ nav_links:
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Drinks</summary>
         <ul class="dkh-library__list">
+          <li>
+            Water
+          </li>
           <li>
             1日分の野菜 (Veggie Juice)
           </li>
@@ -800,7 +871,7 @@ nav_links:
             <span class="dkh-library__by">World Cuisine (Tokyo)</span>
           </li>
           <li>
-            MAR-DE NAPOLI (マルデナポリ)
+            <a href="http://www.mar-denapoli.com/" target="_blank" rel="noopener noreferrer">MAR-DE NAPOLI</a> <a href="http://www.mar-denapoli.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Pizza (Tokyo)</span>
           </li>
           <li>
@@ -818,10 +889,12 @@ nav_links:
           <li>
             Shake Shack
             <span class="dkh-library__by">Fast Food (Washington, DC)</span>
+            <span class="dkh-library__note">Worth mentioning that I’ve been disappointed at every other location I’ve been to since. :(</span>
           </li>
           <li>
-            Fogo de Chão
-            <span class="dkh-library__by">Steakhouse (Washington, DC)</span>
+            <a href="https://fogodechao.com/location/washington-dc/" target="_blank" rel="noopener noreferrer">Fogo de Chão</a> <a href="https://fogodechao.com/location/washington-dc/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Brazilian Steakhouse (Washington, DC)</span>
+            <span class="dkh-library__note">Where I first discovered guaraná in January 2020!</span>
           </li>
           <li>
             <a href="https://www.thewolseley.com/" target="_blank" rel="noopener noreferrer">The Wolseley</a> <a href="https://www.thewolseley.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -836,16 +909,16 @@ nav_links:
             <span class="dkh-library__by">Japanese (Oxford)</span>
           </li>
           <li>
+            <a href="https://www.bbuona.co.uk/" target="_blank" rel="noopener noreferrer">Bbuona</a> <a href="https://www.bbuona.co.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Pinsa (Oxford)</span>
+          </li>
+          <li>
             <a href="https://www.ichikahawaii.com/" target="_blank" rel="noopener noreferrer">Tempura Ichika</a> <a href="https://www.ichikahawaii.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Tempura (Honolulu)</span>
           </li>
           <li>
-            <a href="https://www.aromebakery.co.uk/" target="_blank" rel="noopener noreferrer">Arôme Bakery</a> <a href="https://www.aromebakery.co.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Bakery (London)</span>
-          </li>
-          <li>
             <a href="https://fogonasado.com/" target="_blank" rel="noopener noreferrer">Fogón Asado (Gorriti)</a> <a href="https://fogonasado.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Steakhouse (Buenos Aires)</span>
+            <span class="dkh-library__by">Argentine Steakhouse (Buenos Aires)</span>
           </li>
           <li>
             <a href="https://kibou.co.uk/locations/kibou-oxford" target="_blank" rel="noopener noreferrer">KIBOU</a> <a href="https://kibou.co.uk/locations/kibou-oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -854,6 +927,10 @@ nav_links:
           <li>
             <a href="https://emiliaspasta.com/" target="_blank" rel="noopener noreferrer">Emilia’s Crafted Pasta</a> <a href="https://emiliaspasta.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Italian (London Victoria)</span>
+          </li>
+          <li>
+            <a href="https://sanpaolopizzeria.com/" target="_blank" rel="noopener noreferrer">San Paolo Pizzeria</a> <a href="https://sanpaolopizzeria.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Brazilian Pizza (Honolulu)</span>
           </li>
           <li>
             E Pellicci
@@ -871,23 +948,24 @@ nav_links:
   <details class="dkh-library__group">
     <summary class="dkh-library__summary">Games</summary>
     <div class="dkh-library__body">
+      <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Board Games</summary>
         <ul class="dkh-library__list">
           <li>
-            LIFE
+            アイスクリームタワー (Ice Cream Tower)
+          </li>
+          <li>
+            すしパニック！ (Sushi Panic!)
           </li>
           <li>
             UNO
           </li>
           <li>
-            アイスクリームタワー
+            LIFE
           </li>
           <li>
-            すしパニック！
-          </li>
-          <li>
-            パンダだらけ
+            パンダだらけ (Panda Darake)
           </li>
           <li>
             Lost Cities
@@ -958,82 +1036,49 @@ nav_links:
     <summary class="dkh-library__summary">Travel</summary>
     <div class="dkh-library__body">
       <p class="dkh-library__bodynote">In autobiographical order.</p>
-      <details class="dkh-library__subgroup">
-        <summary class="dkh-library__subsummary">Trips</summary>
-        <ul class="dkh-library__list">
-          <li>
-            New York City
-            <span class="dkh-library__by">2013</span>
-          </li>
-          <li>
-            California / PCT
-            <span class="dkh-library__by">2016</span>
-          </li>
-          <li>
-            Australian East Coast
-            <span class="dkh-library__by">2017</span>
-          </li>
-          <li>
-            Knight Inlet, BC, Canada
-            <span class="dkh-library__by">2018</span>
-          </li>
-          <li>
-            Alaska
-            <span class="dkh-library__by">2022</span>
-          </li>
-          <li>
-            Montana
-            <span class="dkh-library__by">2022</span>
-          </li>
-          <li>
-            Budapest
-            <span class="dkh-library__by">2023</span>
-          </li>
-          <li>
-            Iceland
-            <span class="dkh-library__by">2023</span>
-          </li>
-          <li>
-            Tromsø
-            <span class="dkh-library__by">2024</span>
-          </li>
-          <li>
-            Florence
-            <span class="dkh-library__by">2024</span>
-          </li>
-          <li>
-            UK &amp; Ireland
-            <span class="dkh-library__by">2025</span>
-          </li>
-          <li>
-            Argentina &amp; Antarctica
-            <span class="dkh-library__by">2025</span>
-          </li>
-        </ul>
-      </details>
 
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Museums</summary>
         <ul class="dkh-library__list">
           <li>
-            National Museum of Nature and Science
+            <a href="https://www.kahaku.go.jp/english/" target="_blank" rel="noopener noreferrer">National Museum of Nature and Science</a> <a href="https://www.kahaku.go.jp/english/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Ueno Park, Japan</span>
           </li>
           <li>
-            箱根ガラスの森美術館 (Hakone Venetian Glass Forest)
+            <a href="https://www.amnh.org/" target="_blank" rel="noopener noreferrer">American Museum of Natural History</a> <a href="https://www.amnh.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">New York, USA</span>
+          </li>
+          <li>
+            <a href="https://www.metmuseum.org/" target="_blank" rel="noopener noreferrer">The Metropolitan Museum of Art</a> <a href="https://www.metmuseum.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">New York, USA</span>
+          </li>
+          <li>
+            <a href="https://www.bishopmuseum.org/" target="_blank" rel="noopener noreferrer">Bishop Museum</a> <a href="https://www.bishopmuseum.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Hawai'i, USA</span>
+          </li>
+          <li>
+            <a href="https://www.ashmolean.org/" target="_blank" rel="noopener noreferrer">Ashmolean Museum</a> <a href="https://www.ashmolean.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Oxfordshire, UK</span>
+          </li>
+          <li>
+            <a href="https://www.prm.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Pitt Rivers Museum</a> <a href="https://www.prm.ox.ac.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Oxfordshire, UK</span>
+          </li>
+          <li>
+            <a href="https://www.hakone-garasunomori.jp/" target="_blank" rel="noopener noreferrer">箱根ガラスの森美術館 (Hakone Venetian Glass Forest)</a> <a href="https://www.hakone-garasunomori.jp/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Kanagawa, Japan</span>
           </li>
           <li>
-            Ashmolean Museum
-            <span class="dkh-library__by">Oxfordshire, UK</span>
-          </li>
-          <li>
-            Pitt Rivers Museum
-            <span class="dkh-library__by">Oxfordshire, UK</span>
-          </li>
-          <li>
-            The Wallace Collection
+            <a href="https://www.wallacecollection.org/" target="_blank" rel="noopener noreferrer">The Wallace Collection</a> <a href="https://www.wallacecollection.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
+          </li>
+          <li>
+            <a href="https://hunterianmuseum.org/" target="_blank" rel="noopener noreferrer">Hunterian Museum</a> <a href="https://hunterianmuseum.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">London, UK</span>
+          </li>
+          <li>
+            <a href="https://shangrilahawaii.org/" target="_blank" rel="noopener noreferrer">Shangri La Museum of Islamic Art, Culture &amp; Design</a> <a href="https://shangrilahawaii.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Hawai'i, USA</span>
           </li>
         </ul>
       </details>
@@ -1042,55 +1087,67 @@ nav_links:
         <summary class="dkh-library__subsummary">Parks &amp; Zoos</summary>
         <ul class="dkh-library__list">
           <li>
-            熱川バナナワニ園
+            <a href="https://bananawani.jp/" target="_blank" rel="noopener noreferrer">熱川バナナワニ園</a> <a href="https://bananawani.jp/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Shizuoka, Japan</span>
           </li>
           <li>
-            Ueno Zoo
+            <a href="https://www.tokyo-zoo.net/zoo/ueno/" target="_blank" rel="noopener noreferrer">Ueno Zoo</a> <a href="https://www.tokyo-zoo.net/zoo/ueno/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Tokyo, Japan</span>
           </li>
           <li>
-            アドベンチャーワールド
+            <a href="https://www.aws-s.com/" target="_blank" rel="noopener noreferrer">アドベンチャーワールド (Adventure World)</a> <a href="https://www.aws-s.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Wakayama, Japan</span>
           </li>
           <li>
-            Australia Zoo
+            <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer">Ho'omaluhia Botanical Gardens</a> <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Hawai'i, USA</span>
+          </li>
+          <li>
+            <a href="https://www.nps.gov/yose/index.htm" target="_blank" rel="noopener noreferrer">Yosemite National Park</a> <a href="https://www.nps.gov/yose/index.htm" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">California, USA</span>
+          </li>
+          <li>
+            <a href="https://www.australiazoo.com.au/" target="_blank" rel="noopener noreferrer">Australia Zoo</a> <a href="https://www.australiazoo.com.au/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Queensland, Australia</span>
           </li>
           <li>
-            Taronga Zoo
+            <a href="https://taronga.org.au/sydney-zoo" target="_blank" rel="noopener noreferrer">Taronga Zoo Sydney</a> <a href="https://taronga.org.au/sydney-zoo" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">New South Wales, Australia</span>
           </li>
           <li>
-            Dallas World Aquarium
+            <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer">Dallas World Aquarium</a> <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Texas, USA</span>
           </li>
           <li>
-            Port Meadow
+            <a href="https://en.wikipedia.org/wiki/Port_Meadow,_Oxford" target="_blank" rel="noopener noreferrer">Port Meadow</a> <a href="https://en.wikipedia.org/wiki/Port_Meadow,_Oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
           </li>
           <li>
-            Wytham Woods
+            <a href="https://www.wythamwoods.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Wytham Woods</a> <a href="https://www.wythamwoods.ox.ac.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
           </li>
           <li>
-            St. James’s Park
+            <a href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener noreferrer">St. James’s Park</a> <a href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
           </li>
           <li>
-            Headington Hill Park
+            <a href="https://en.wikipedia.org/wiki/Headington_Hill_Park" target="_blank" rel="noopener noreferrer">Headington Hill Park</a> <a href="https://en.wikipedia.org/wiki/Headington_Hill_Park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
           </li>
           <li>
-            South Park
+            <a href="https://en.wikipedia.org/wiki/South_Park,_Oxford" target="_blank" rel="noopener noreferrer">South Park</a> <a href="https://en.wikipedia.org/wiki/South_Park,_Oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
           </li>
           <li>
-            Greenwich Park
+            <a href="https://www.parks.ca.gov/?page_id=546" target="_blank" rel="noopener noreferrer">Henry Cowell Redwoods State Park</a> <a href="https://www.parks.ca.gov/?page_id=546" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">California, USA</span>
+          </li>
+          <li>
+            <a href="https://www.royalparks.org.uk/visit/parks/greenwich-park" target="_blank" rel="noopener noreferrer">Greenwich Park</a> <a href="https://www.royalparks.org.uk/visit/parks/greenwich-park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
           </li>
           <li>
-            Harcourt Arboretum
+            <a href="https://www.obga.ox.ac.uk/harcourt-arboretum" target="_blank" rel="noopener noreferrer">Harcourt Arboretum</a> <a href="https://www.obga.ox.ac.uk/harcourt-arboretum" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
           </li>
         </ul>
@@ -1099,34 +1156,54 @@ nav_links:
   </details>
 
   <details class="dkh-library__group">
-    <summary class="dkh-library__summary">Animals</summary>
+    <summary class="dkh-library__summary">Nature</summary>
     <div class="dkh-library__body">
-      <ul class="dkh-library__list">
-        <li>
-          Cephalopods
-        </li>
-        <li>
-          Giant Panda
-        </li>
-        <li>
-          Quokka
-        </li>
-        <li>
-          Koala
-        </li>
-        <li>
-          Red Panda
-        </li>
-        <li>
-          Dog
-        </li>
-        <li>
-          Sloth
-        </li>
-        <li>
-          Great Apes
-        </li>
-      </ul>
+      <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
+      <details class="dkh-library__subgroup">
+        <summary class="dkh-library__subsummary">Animals</summary>
+        <ul class="dkh-library__list">
+          <li>
+            Cephalopods
+          </li>
+          <li>
+            Giant Panda
+          </li>
+          <li>
+            Quokka
+          </li>
+          <li>
+            Koala
+          </li>
+          <li>
+            Red Panda
+          </li>
+          <li>
+            Dog
+          </li>
+          <li>
+            Sloth
+          </li>
+          <li>
+            Great Apes
+          </li>
+        </ul>
+      </details>
+      <details class="dkh-library__subgroup">
+        <summary class="dkh-library__subsummary">Plants</summary>
+        <ul class="dkh-library__list">
+        </ul>
+      </details>
+      <details class="dkh-library__subgroup">
+        <summary class="dkh-library__subsummary">Minerals</summary>
+        <ul class="dkh-library__list">
+        </ul>
+      </details>
+      <details class="dkh-library__subgroup">
+        <summary class="dkh-library__subsummary">Skies</summary>
+        <ul class="dkh-library__list">
+        </ul>
+      </details>
     </div>
   </details>
+
 </article>

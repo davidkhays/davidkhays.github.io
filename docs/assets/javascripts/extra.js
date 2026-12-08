@@ -800,3 +800,113 @@
     render();
   });
 })();
+
+// Artwork hover previews (docs/library.md, Artwork subsection). Each title is a
+// <span class="dkh-artpreview" data-img="..."> and optionally carries data-caption for a photo
+// credit or a note about what the picture shows.
+//
+// One panel is built and reused for every title, rather than shipping eleven hidden <img> tags:
+// the file is requested on first hover and cached by the browser from then on, so an unopened
+// Artwork dropdown costs nothing. Positioned with position:fixed from the row's bounding rect
+// (see .dkh-artpreview-panel in extra.css) so no ancestor can clip it and so it can be clamped
+// to the viewport — neither of which an absolutely positioned panel inside the list could do.
+//
+// Desktop only, gated on the same (hover: hover) and (pointer: fine) test as the camera-roll
+// lightbox: a hover preview has nothing to trigger it on a touchscreen, and attaching one to tap
+// would fight the links in the surrounding list.
+(function () {
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+  var targets = document.querySelectorAll(".dkh-artpreview[data-img]");
+  if (!targets.length) return;
+
+  var GAP = 14; // between the row and the panel
+  var MARGIN = 10; // smallest distance kept from any viewport edge
+
+  var panel = document.createElement("div");
+  panel.className = "dkh-artpreview-panel";
+  var img = document.createElement("img");
+  img.alt = "";
+  img.decoding = "async";
+  var caption = document.createElement("span");
+  caption.className = "dkh-artpreview-panel__caption";
+  panel.appendChild(img);
+  panel.appendChild(caption);
+  document.body.appendChild(panel);
+
+  var current = null;
+
+  function place(target) {
+    var rect = target.getBoundingClientRect();
+    var w = panel.offsetWidth;
+    var h = panel.offsetHeight;
+
+    // Prefer the empty space to the right of the entry; fall back to the left if the panel
+    // would run past the right edge (narrow window, or a long title).
+    var left = rect.right + GAP;
+    if (left + w + MARGIN > window.innerWidth) {
+      left = rect.left - GAP - w;
+      if (left < MARGIN) left = Math.max(MARGIN, window.innerWidth - w - MARGIN);
+    }
+
+    // Vertically centered on the row, then clamped so rows near the top or bottom of a long
+    // open dropdown still show the whole panel.
+    var top = rect.top + rect.height / 2 - h / 2;
+    if (top + h + MARGIN > window.innerHeight) top = window.innerHeight - h - MARGIN;
+    if (top < MARGIN) top = MARGIN;
+
+    panel.style.left = Math.round(left) + "px";
+    panel.style.top = Math.round(top) + "px";
+  }
+
+  function show(target) {
+    current = target;
+    var src = target.getAttribute("data-img");
+    var cap = target.getAttribute("data-caption") || "";
+    caption.textContent = cap;
+    caption.hidden = !cap;
+
+    // The panel can only be measured once the image has real dimensions, so placement waits
+    // for load on the first hover of each artwork and runs immediately on later ones.
+    var reveal = function () {
+      if (current !== target) return;
+      panel.classList.add("dkh-artpreview-panel--visible");
+      place(target);
+    };
+    if (img.getAttribute("src") === src && img.complete && img.naturalWidth) {
+      reveal();
+    } else {
+      panel.classList.remove("dkh-artpreview-panel--visible");
+      img.onload = reveal;
+      img.onerror = function () {
+        panel.classList.remove("dkh-artpreview-panel--visible");
+      };
+      img.setAttribute("src", src);
+    }
+  }
+
+  function hide() {
+    current = null;
+    panel.classList.remove("dkh-artpreview-panel--visible");
+  }
+
+  for (var i = 0; i < targets.length; i++) {
+    targets[i].addEventListener("mouseenter", function () {
+      show(this);
+    });
+    targets[i].addEventListener("mouseleave", hide);
+  }
+
+  // The panel is fixed to coordinates derived from a rect that scrolling invalidates, so it
+  // follows the row rather than hanging in place.
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (current) place(current);
+    },
+    { passive: true }
+  );
+  window.addEventListener("resize", function () {
+    if (current) place(current);
+  });
+})();
