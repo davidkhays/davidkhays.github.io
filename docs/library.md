@@ -32,7 +32,7 @@ nav_links:
 
 <article class="dkh-post dkh-library">
   <h1 class="dkh-post__title">Library (🚧 Dec 2026)</h1>
-  <p class="dkh-post__subtitle">A collection of some things I've enjoyed. Inclusion &ne; blanket endorsement (e.g., of personal views).</p>
+  <p class="dkh-post__subtitle">A collection of some things I've enjoyed, from my early years to now. Inclusion &ne; blanket endorsement.</p>
 
   <details class="dkh-library__group">
     <summary class="dkh-library__summary">Written</summary>
@@ -568,7 +568,7 @@ nav_links:
   </details>
 
   <details class="dkh-library__group dkh-library__group--plain">
-    <summary class="dkh-library__summary">Art &amp; Architecture</summary>
+    <summary class="dkh-library__summary">Visual Art &amp; Architecture</summary>
     <div class="dkh-library__body">
       <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
       <!-- Artwork hover previews: each title below carries data-img, pointing at a 480px WebP in
@@ -835,6 +835,7 @@ nav_links:
           </li>
           <li>
             お〜いお茶 (Oi Ocha)
+            <span class="dkh-library__note">I’m also partial to oolong tea, as well as mugicha and hojicha and most other Japanese teas, I guess. No coffee, though, outside once-a-year emergencies when a bottled vanilla frappuccino might make an appearance.</span>
           </li>
           <li>
             Yakult
@@ -877,6 +878,7 @@ nav_links:
           <li>
             Rainbow Café &amp; Café Med, Tokyo American Club
             <span class="dkh-library__by">World Cuisine (Tokyo)</span>
+            <span class="dkh-library__note">Rainbow Café was lunch on Sunday for most of my spoiled expat childhood in Tokyo.</span>
           </li>
           <li>
             <a href="http://www.mar-denapoli.com/" target="_blank" rel="noopener noreferrer">MAR-DE NAPOLI</a> <a href="http://www.mar-denapoli.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -893,6 +895,7 @@ nav_links:
           <li>
             <a href="https://www.teddysbb.com/" target="_blank" rel="noopener noreferrer">Teddy’s Bigger Burgers</a> <a href="https://www.teddysbb.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Burgers (Kailua)</span>
+            <span class="dkh-library__note">My go-to burger has canonically been a pretty simple cheeseburger, but I’ve recently become more adventurous. No pickles ever, though. Cajun fries if they have them. Vanilla shake if I’m feeling lucky.</span>
           </li>
           <li>
             Shake Shack
@@ -1007,7 +1010,7 @@ nav_links:
           </li>
           <li>
             Hero Academy
-            <span class="dkh-library__note">A long-time favorite to play against my dad, in parallel with Disc Drivin’.</span>
+            <span class="dkh-library__note">A longtime favorite to play against my dad, in parallel with Disc Drivin’.</span>
           </li>
           <li>
             Disc Drivin’
@@ -1141,18 +1144,22 @@ nav_links:
           <li>
             <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer">Dallas World Aquarium</a> <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Texas, USA</span>
+            <span class="dkh-library__note">A mandatory stop en route to see family. A fantastic facility with lots of unique habitats and animals.</span>
           </li>
           <li>
             <a href="https://www.tokyo-zoo.net/zoo/ueno/" target="_blank" rel="noopener noreferrer">Ueno Zoo</a> <a href="https://www.tokyo-zoo.net/zoo/ueno/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Tokyo, Japan</span>
+            <span class="dkh-library__note">Where I saw my first giant pandas!</span>
           </li>
           <li>
             <a href="https://www.aws-s.com/" target="_blank" rel="noopener noreferrer">アドベンチャーワールド (Adventure World)</a> <a href="https://www.aws-s.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Wakayama, Japan</span>
+            <span class="dkh-library__note">Our first trip here (I think in 2014?) became some of the best days of my life. Now without pandas, I’m not sure if it’ll survive—but I really loved this place.</span>
           </li>
           <li>
             <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer">Ho'omaluhia Botanical Gardens</a> <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Hawai'i, USA</span>
+            <span class="dkh-library__note">I’ve enjoyed many a family walkabout, catch-and-release fish, hike, and Boy Scout camping trip here.</span>
           </li>
           <li>
             <a href="https://www.nps.gov/yose/index.htm" target="_blank" rel="noopener noreferrer">Yosemite National Park</a> <a href="https://www.nps.gov/yose/index.htm" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1161,6 +1168,7 @@ nav_links:
           <li>
             <a href="https://www.australiazoo.com.au/" target="_blank" rel="noopener noreferrer">Australia Zoo</a> <a href="https://www.australiazoo.com.au/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Queensland, Australia</span>
+            <span class="dkh-library__note">Steve Irwin’s home and an incredible place to experience and learn about Australian wildlife. 10/10, no notes.</span>
           </li>
           <li>
             <a href="https://taronga.org.au/sydney-zoo" target="_blank" rel="noopener noreferrer">Taronga Zoo Sydney</a> <a href="https://taronga.org.au/sydney-zoo" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1169,14 +1177,17 @@ nav_links:
           <li>
             <a href="https://en.wikipedia.org/wiki/Port_Meadow,_Oxford" target="_blank" rel="noopener noreferrer">Port Meadow</a> <a href="https://en.wikipedia.org/wiki/Port_Meadow,_Oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
+            <span class="dkh-library__note">Classic Oxford walk around sunset or even after dark.</span>
           </li>
           <li>
             <a href="https://www.wythamwoods.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Wytham Woods</a> <a href="https://www.wythamwoods.ox.ac.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
+            <span class="dkh-library__note">On a search for now-elusive badgers in Oxford, I ended up dragging my then-partner and another friend here in May 2023 to stake out a den at dusk. The mission was a success.</span>
           </li>
           <li>
             <a href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener noreferrer">St. James’s Park</a> <a href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
+            <span class="dkh-library__note">Great for birding, including sightings of the (Hawaiian) <a href="https://www.wwt.org.uk/wetland-centres/slimbridge/news/scott-house-spotlight-the-first-slimbridge-nenes" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">nēnē geese</a>. When my dad and I first saw one here in July 2023, we thought our eyes were deceiving us. My latest visit in November 2026 confirmed they're still around!</span>
           </li>
           <li>
             <a href="https://en.wikipedia.org/wiki/Headington_Hill_Park" target="_blank" rel="noopener noreferrer">Headington Hill Park</a> <a href="https://en.wikipedia.org/wiki/Headington_Hill_Park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1193,10 +1204,12 @@ nav_links:
           <li>
             <a href="https://www.royalparks.org.uk/visit/parks/greenwich-park" target="_blank" rel="noopener noreferrer">Greenwich Park</a> <a href="https://www.royalparks.org.uk/visit/parks/greenwich-park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
+            <span class="dkh-library__note">Nostalgic area with historic pathways and surprisingly diverse wildlife. Plus, the Royal Observatory and the Prime Meridian.</span>
           </li>
           <li>
             <a href="https://www.obga.ox.ac.uk/harcourt-arboretum" target="_blank" rel="noopener noreferrer">Harcourt Arboretum</a> <a href="https://www.obga.ox.ac.uk/harcourt-arboretum" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
+            <span class="dkh-library__note">A really beautiful walk, especially if you’re blessed with some iridescent feathered friends along the way. Don’t forget to look up!</span>
           </li>
         </ul>
       </details>
@@ -1214,25 +1227,21 @@ nav_links:
             Cephalopods
           </li>
           <li>
-            Giant Panda
+            Giant Panda &amp; Red Pandas
+            <span class="dkh-library__note">They're not at all taxonomically related, but they're both adorable longtime favorites.</span>
           </li>
           <li>
-            Quokka
+            Marsupials
+            <span class="dkh-library__note">Particularly koalas, common (bare-nosed) wombats, and quokkas.</span>
           </li>
           <li>
-            Koala
-          </li>
-          <li>
-            Red Panda
-          </li>
-          <li>
-            Dog
-          </li>
-          <li>
-            Sloth
+            Dogs
           </li>
           <li>
             Great Apes
+          </li>
+          <li>
+            Sloths
           </li>
         </ul>
       </details>
