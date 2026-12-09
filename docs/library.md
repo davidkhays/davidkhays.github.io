@@ -32,7 +32,7 @@ nav_links:
 
 <article class="dkh-post dkh-library">
   <h1 class="dkh-post__title">Library (🚧 Dec 2026)</h1>
-  <p class="dkh-post__subtitle">A collection of some things I appreciate. Inclusion &ne; endorsement of personal views or other works.</p>
+  <p class="dkh-post__subtitle">A collection of some things I've enjoyed. Inclusion &ne; blanket endorsement (e.g., of personal views).</p>
 
   <details class="dkh-library__group">
     <summary class="dkh-library__summary">Written</summary>
@@ -171,7 +171,7 @@ nav_links:
   <details class="dkh-library__group dkh-library__group--plain">
     <summary class="dkh-library__summary">Music &amp; Podcasts</summary>
     <div class="dkh-library__body">
-      <p class="dkh-library__bodynote">A selection of standouts from throughout my life, mostly in autobiographical order.</p>
+      <p class="dkh-library__bodynote">A selection of standouts from throughout my life; mostly in autobiographical order.</p>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">YouTube Exclusives</summary>
         <ul class="dkh-library__list">
@@ -681,7 +681,7 @@ nav_links:
           <li>
             <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer">The Liljestrand House</a> <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Vladimir Ossipoff / Hawai'i, USA</span>
-            <span class="dkh-library__note">The Liljestrand Foundation kindly allowed me to film my valedictorian speech here.</span>
+            <span class="dkh-library__note">The Liljestrand Foundation kindly allowed me to film my valedictorian speech at this property.</span>
           </li>
           <li>
             <a href="https://fallingwater.org/" target="_blank" rel="noopener noreferrer">Fallingwater</a> <a href="https://fallingwater.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -690,6 +690,7 @@ nav_links:
           <li>
             <a href="https://www.magd.ox.ac.uk/visiting-magdalen-college/" target="_blank" rel="noopener noreferrer">Magdalen College, Oxford</a> <a href="https://www.magd.ox.ac.uk/visiting-magdalen-college/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Medieval / Oxfordshire, UK</span>
+            <span class="dkh-library__note">The quads, the deer park, and the fellows’ garden are my favorite private stroll in Oxford.</span>
           </li>
           <li>
             <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer">49 Encina Dr</a> <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -823,9 +824,11 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             Water
+            <span class="dkh-library__note">My day 1, and still my usual choice today. My dentist is glad.</span>
           </li>
           <li>
             1日分の野菜 (Veggie Juice)
+            <span class="dkh-library__note">Initially mother-mandated (one a day, every day in Japan), but then it grew on me.</span>
           </li>
           <li>
             Meiji Probio Yogurt LG21
@@ -838,9 +841,11 @@ nav_links:
           </li>
           <li>
             Grape Fanta
+            <span class="dkh-library__note">My soda phase… at least in Japan, where it tastes somewhat natural and is so accessible in the street vending machines.</span>
           </li>
           <li>
             Melon Fanta
+            <span class="dkh-library__note">My go-to at <a href="https://www.cocos-jpn.co.jp/" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Coco’s</a> in Japan, usually after a round of par-3 golf with my dad at (the now-closed) Hanezawa Golf Club.</span>
           </li>
           <li>
             Mitsuya Cider
@@ -849,13 +854,16 @@ nav_links:
             カルピスソーダ (Calpis Soda)
           </li>
           <li>
-            Ume juice + sparkling water
+            Hot chocolate
+            <span class="dkh-library__note">In the UK, a 43% (with sea salt and marshmallow) from <a href="https://knoops.com/" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Knoops</a> when I feel like I deserve it.</span>
           </li>
           <li>
-            Guaraná
+            Nanko-ume syrup + sparkling water
+            <span class="dkh-library__note">2:1 ratio; mix and serve on the rocks. I also used to do a similar thing with Welch's grape juice, part-frozen and shaken.</span>
           </li>
           <li>
-            Knoops 43% with sea salt and marshmallow
+            Guaraná Antarctica
+            <span class="dkh-library__note">Initially didn’t like it, but woke up a few months later suddenly craving it. Now my favorite “eccentric” soda—but only on ice.</span>
           </li>
           <li>
             밀키스 (Milkis)
@@ -894,7 +902,7 @@ nav_links:
           <li>
             <a href="https://fogodechao.com/location/washington-dc/" target="_blank" rel="noopener noreferrer">Fogo de Chão</a> <a href="https://fogodechao.com/location/washington-dc/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Brazilian Steakhouse (Washington, DC)</span>
-            <span class="dkh-library__note">Where I first discovered guaraná in January 2020!</span>
+            <span class="dkh-library__note">Where I first discovered guaraná, in January 2020.</span>
           </li>
           <li>
             <a href="https://www.thewolseley.com/" target="_blank" rel="noopener noreferrer">The Wolseley</a> <a href="https://www.thewolseley.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -903,10 +911,12 @@ nav_links:
           <li>
             <a href="https://www.bigmammagroup.com/italian-restaurants/circolo-popolare-london" target="_blank" rel="noopener noreferrer">Circolo Popolare</a> <a href="https://www.bigmammagroup.com/italian-restaurants/circolo-popolare-london" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Italian (London)</span>
+            <span class="dkh-library__note">First visited for my 18th birthday (in September 2022), then returned for my 20th!</span>
           </li>
           <li>
             <a href="https://www.edamame.co.uk/" target="_blank" rel="noopener noreferrer">Edamamé</a> <a href="https://www.edamame.co.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Japanese (Oxford)</span>
+            <span class="dkh-library__note">The best home-style Japanese food in Oxford.</span>
           </li>
           <li>
             <a href="https://www.bbuona.co.uk/" target="_blank" rel="noopener noreferrer">Bbuona</a> <a href="https://www.bbuona.co.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -919,6 +929,7 @@ nav_links:
           <li>
             <a href="https://fogonasado.com/" target="_blank" rel="noopener noreferrer">Fogón Asado (Gorriti)</a> <a href="https://fogonasado.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Argentine Steakhouse (Buenos Aires)</span>
+            <span class="dkh-library__note">Maybe the best “fancy meal” I’ve ever had, at least outside Japan.</span>
           </li>
           <li>
             <a href="https://kibou.co.uk/locations/kibou-oxford" target="_blank" rel="noopener noreferrer">KIBOU</a> <a href="https://kibou.co.uk/locations/kibou-oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -927,6 +938,7 @@ nav_links:
           <li>
             <a href="https://emiliaspasta.com/" target="_blank" rel="noopener noreferrer">Emilia’s Crafted Pasta</a> <a href="https://emiliaspasta.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Italian (London Victoria)</span>
+            <span class="dkh-library__note">Maybe I was exceptionally hungry, but on this June 2026 day, I could’ve sworn it was the best pasta I’d ever had.</span>
           </li>
           <li>
             <a href="https://sanpaolopizzeria.com/" target="_blank" rel="noopener noreferrer">San Paolo Pizzeria</a> <a href="https://sanpaolopizzeria.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -939,6 +951,7 @@ nav_links:
           <li>
             <a href="https://tokyodiner.com/" target="_blank" rel="noopener noreferrer">Tokyo Diner</a> <a href="https://tokyodiner.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Japanese (London)</span>
+            <span class="dkh-library__note">Reliable, (relatively) reasonably priced option in Chinatown.</span>
           </li>
         </ul>
       </details>
@@ -950,7 +963,7 @@ nav_links:
     <div class="dkh-library__body">
       <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
       <details class="dkh-library__subgroup">
-        <summary class="dkh-library__subsummary">Board Games</summary>
+        <summary class="dkh-library__subsummary">Board &amp; Card Games</summary>
         <ul class="dkh-library__list">
           <li>
             アイスクリームタワー (Ice Cream Tower)
@@ -959,16 +972,25 @@ nav_links:
             すしパニック！ (Sushi Panic!)
           </li>
           <li>
+            Jenga
+          </li>
+          <li>
             UNO
           </li>
           <li>
-            LIFE
+            The Game of Life
+            <span class="dkh-library__note">Timeless; I don’t remember if I often chose the “College” path back when I was little.</span>
           </li>
           <li>
             パンダだらけ (Panda Darake)
           </li>
           <li>
+            Texas hold ’em
+            <span class="dkh-library__note">I co-founded the poker club in high school. During the pandemic, we played online; as lockdowns were lifted, we moved to in-person poker nights at different friends’ houses.</span>
+          </li>
+          <li>
             Lost Cities
+            <span class="dkh-library__note">Discovered (along with Splendor) at a Seoul board game cafe in June 2024, with my then-partner.</span>
           </li>
           <li>
             Splendor
@@ -981,24 +1003,29 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             Angry Birds
+            <span class="dkh-library__note">The first mobile game I remember; I watched my dad play it on the train (on his iPhone) around the time it came out. Later, I’d get into Angry Birds Star Wars, including the physical “telepods” that accompanied the game.</span>
           </li>
           <li>
             Hero Academy
+            <span class="dkh-library__note">A long-time favorite to play against my dad, in parallel with Disc Drivin’.</span>
           </li>
           <li>
             Disc Drivin’
           </li>
           <li>
             Puzzle &amp; Dragons
+            <span class="dkh-library__note">A school bus #9 classic, back in Tokyo.</span>
           </li>
           <li>
             Head Soccer
+            <span class="dkh-library__note">I think I unlocked all the characters in elementary school, but I later lost my progress on a new device; in Hawai'i, my friend Sasha (who had strict screen time limits) gradually brought me back to my old prowess on my phone.</span>
           </li>
           <li>
             Hungry Shark
           </li>
           <li>
             Subway Surfers
+            <span class="dkh-library__note">Also Temple Run.</span>
           </li>
           <li>
             Fruit Ninja
@@ -1008,21 +1035,36 @@ nav_links:
           </li>
           <li>
             Clash of Clans
+            <span class="dkh-library__note">Another multi-year odyssey; after I got my dad playing, it wasn’t long before he surpassed me…</span>
           </li>
           <li>
-            Agar.io
-          </li>
-          <li>
-            Rider
+            Minecraft
+            <span class="dkh-library__note">Between singleplayer worlds and realms with friends, a multiplayer factions server called RexCraftia, and various game modes on Hypixel, I’ve probably spent the most time on Minecraft (among the games on this list).</span>
           </li>
           <li>
             Drive Ahead!
           </li>
           <li>
-            Minecraft
+            Agar.io
+            <span class="dkh-library__note">Many, many hours were spent secretly playing this in class in middle school.</span>
+          </li>
+          <li>
+            Shell Shockers
+          </li>
+          <li>
+            Rules of Survival
+          </li>
+          <li>
+            Fortnite
+            <span class="dkh-library__note">Only on mobile… if that even counts.</span>
+          </li>
+          <li>
+            Rider
+            <span class="dkh-library__note">My go-to on flights (before they brought WiFi to 40,000 feet…).</span>
           </li>
           <li>
             Among Us
+            <span class="dkh-library__note">Pandemic staple.</span>
           </li>
           <li>
             Bloons TD 6
@@ -1035,7 +1077,7 @@ nav_links:
   <details class="dkh-library__group dkh-library__group--plain">
     <summary class="dkh-library__summary">Travel</summary>
     <div class="dkh-library__body">
-      <p class="dkh-library__bodynote">In autobiographical order.</p>
+      <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
 
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Museums</summary>
@@ -1043,10 +1085,12 @@ nav_links:
           <li>
             <a href="https://www.kahaku.go.jp/english/" target="_blank" rel="noopener noreferrer">National Museum of Nature and Science</a> <a href="https://www.kahaku.go.jp/english/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Ueno Park, Japan</span>
+            <span class="dkh-library__note">A progenitor of my love of science. An excellent taxidermy collection and gift shop, at least in my reconstructed memory.</span>
           </li>
           <li>
             <a href="https://www.amnh.org/" target="_blank" rel="noopener noreferrer">American Museum of Natural History</a> <a href="https://www.amnh.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">New York, USA</span>
+            <span class="dkh-library__note">Also contains a really cool, extensive series of taxidermy dioramas. A highlight of my first (and only) NYC trip in July 2013.</span>
           </li>
           <li>
             <a href="https://www.metmuseum.org/" target="_blank" rel="noopener noreferrer">The Metropolitan Museum of Art</a> <a href="https://www.metmuseum.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1059,10 +1103,12 @@ nav_links:
           <li>
             <a href="https://www.ashmolean.org/" target="_blank" rel="noopener noreferrer">Ashmolean Museum</a> <a href="https://www.ashmolean.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
+            <span class="dkh-library__note">Surprisingly endless. For my last three years in Oxford, I could see this museum from my living room.</span>
           </li>
           <li>
             <a href="https://www.prm.ox.ac.uk/" target="_blank" rel="noopener noreferrer">Pitt Rivers Museum</a> <a href="https://www.prm.ox.ac.uk/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Oxfordshire, UK</span>
+            <span class="dkh-library__note">A shockingly (but admittedly impressively) dense collection of stolen stuff that sneaks up on you.</span>
           </li>
           <li>
             <a href="https://www.hakone-garasunomori.jp/" target="_blank" rel="noopener noreferrer">箱根ガラスの森美術館 (Hakone Venetian Glass Forest)</a> <a href="https://www.hakone-garasunomori.jp/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1071,10 +1117,12 @@ nav_links:
           <li>
             <a href="https://www.wallacecollection.org/" target="_blank" rel="noopener noreferrer">The Wallace Collection</a> <a href="https://www.wallacecollection.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
+            <span class="dkh-library__note">I was kindly shown this hidden gem (a sprawling private collection) in June 2026 by my then-partner.</span>
           </li>
           <li>
             <a href="https://hunterianmuseum.org/" target="_blank" rel="noopener noreferrer">Hunterian Museum</a> <a href="https://hunterianmuseum.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
+            <span class="dkh-library__note">Maybe not for the faint of heart, but fascinating; visited on the same day as the Wallace.</span>
           </li>
           <li>
             <a href="https://shangrilahawaii.org/" target="_blank" rel="noopener noreferrer">Shangri La Museum of Islamic Art, Culture &amp; Design</a> <a href="https://shangrilahawaii.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1087,8 +1135,12 @@ nav_links:
         <summary class="dkh-library__subsummary">Parks &amp; Zoos</summary>
         <ul class="dkh-library__list">
           <li>
-            <a href="https://bananawani.jp/" target="_blank" rel="noopener noreferrer">熱川バナナワニ園</a> <a href="https://bananawani.jp/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <a href="https://bananawani.jp/" target="_blank" rel="noopener noreferrer">熱川バナナワニ園 (Atagawa Tropical &amp; Alligator Garden)</a> <a href="https://bananawani.jp/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Shizuoka, Japan</span>
+          </li>
+          <li>
+            <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer">Dallas World Aquarium</a> <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Texas, USA</span>
           </li>
           <li>
             <a href="https://www.tokyo-zoo.net/zoo/ueno/" target="_blank" rel="noopener noreferrer">Ueno Zoo</a> <a href="https://www.tokyo-zoo.net/zoo/ueno/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1113,10 +1165,6 @@ nav_links:
           <li>
             <a href="https://taronga.org.au/sydney-zoo" target="_blank" rel="noopener noreferrer">Taronga Zoo Sydney</a> <a href="https://taronga.org.au/sydney-zoo" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">New South Wales, Australia</span>
-          </li>
-          <li>
-            <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer">Dallas World Aquarium</a> <a href="https://dwazoo.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Texas, USA</span>
           </li>
           <li>
             <a href="https://en.wikipedia.org/wiki/Port_Meadow,_Oxford" target="_blank" rel="noopener noreferrer">Port Meadow</a> <a href="https://en.wikipedia.org/wiki/Port_Meadow,_Oxford" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
