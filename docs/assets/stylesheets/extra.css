@@ -1817,8 +1817,20 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
    as part of the prose. */
 .dkh-library__svc {
   text-decoration: none !important;
+  /* Asymmetric margins read as a missing space when prose continues after a badge, which the
+     notes on some song entries do ("... Shrike [badges] and Would That I [badges]."). The right
+     margin is smaller than the left so two adjacent badges still group together, and so the
+     gap before a following comma stays tight. */
   margin-left: 0.32em;
+  margin-right: 0.12em;
   white-space: nowrap;
+}
+/* A badge following another badge needs no left margin of its own: the 0.32em above is there to
+   separate the pair from the preceding title, and applying it between them too left the Apple
+   Music and Spotify marks reading as two separate things rather than one pair. The literal space
+   in the markup still keeps them apart. */
+.dkh-library__svc + .dkh-library__svc {
+  margin-left: 0;
 }
 /* Also covers the same marks used on the homepage, where the service link reuses the existing
    .dkh-box__list-icon-link class that previously held a paperclip/note emoji. YouTube's mark is

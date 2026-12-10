@@ -245,6 +245,7 @@ nav_links:
           <li>
             <a href="https://open.spotify.com/track/1LmN9SSHISbtp9LoaR5ZVJ" target="_blank" rel="noopener noreferrer">Payphone</a> <a href="https://music.apple.com/us/album/payphone-feat-wiz-khalifa/1422675688?i=1422675690" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/1LmN9SSHISbtp9LoaR5ZVJ" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Maroon 5</span>
+            <span class="dkh-library__note">Defining song of my fourth grade class trip.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/5H0ajL4EHsrcAEGESo2Lzx" target="_blank" rel="noopener noreferrer">Love Somebody</a> <a href="https://music.apple.com/us/album/love-somebody/1422675688?i=1422675696" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/5H0ajL4EHsrcAEGESo2Lzx" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -261,6 +262,7 @@ nav_links:
           <li>
             <a href="https://open.spotify.com/track/2W04er97VxGmMkan7Md9R5" target="_blank" rel="noopener noreferrer">Run Run Run</a> <a href="https://music.apple.com/us/album/run-run-run-feat-john-legend/1090087707?i=1090088454" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2W04er97VxGmMkan7Md9R5" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Kelly Clarkson feat. John Legend</span>
+            <span class="dkh-library__note">This whole album, <a href="https://open.spotify.com/album/2puALR81qCmKmbOyuHAI94" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Piece By Piece</a> (2015) <a href="https://music.apple.com/us/album/piece-by-piece-deluxe-version/1090087707" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/2puALR81qCmKmbOyuHAI94" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>, was a frequent soundtrack of my middle school commute.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/7vGuf3Y35N4wmASOKLUVVU" target="_blank" rel="noopener noreferrer">Silence</a> <a href="https://music.apple.com/us/album/silence-feat-khalid/1268152497?i=1268152499" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/7vGuf3Y35N4wmASOKLUVVU" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -269,10 +271,12 @@ nav_links:
           <li>
             <a href="https://open.spotify.com/track/22TntnVO3lQNDR5nsvxGRs" target="_blank" rel="noopener noreferrer">Achilles Come Down</a> <a href="https://music.apple.com/us/album/achilles-come-down/1233719556?i=1233720950" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/22TntnVO3lQNDR5nsvxGRs" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Gang of Youths</span>
+            <span class="dkh-library__note">A structurally fascinating song; I love the whole piece, but the dialogue starting at 4:31 is probably my favorite.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/6eJBihAzTWRxvvjJWuRQXM" target="_blank" rel="noopener noreferrer">Go Ahead and Break My Heart</a> <a href="https://music.apple.com/us/album/go-ahead-and-break-my-heart-feat-gwen-stefani/1110959376?i=1110960681" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6eJBihAzTWRxvvjJWuRQXM" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Blake Shelton feat. Gwen Stefani</span>
+            <span class="dkh-library__note">An early staple in my country phase.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/57TEkZN3f84tFJFHFrD4pO" target="_blank" rel="noopener noreferrer">Whiskey Glasses</a> <a href="https://music.apple.com/us/album/whiskey-glasses/1752597785?i=1752598138" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/57TEkZN3f84tFJFHFrD4pO" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -283,8 +287,14 @@ nav_links:
             <span class="dkh-library__by">Gwen Stefani ft. Pharrell Williams for <i>Paddington</i></span>
           </li>
           <li>
+            <a href="https://open.spotify.com/track/6Nle9hKrkL1wQpwNfEkxjh" target="_blank" rel="noopener noreferrer">Chanel</a> <a href="https://music.apple.com/us/album/chanel/1214557444?i=1214557446" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6Nle9hKrkL1wQpwNfEkxjh" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">Frank Ocean</span>
+            <span class="dkh-library__note">I listened to this song a lot as I was starting college.</span>
+          </li>
+          <li>
             <a href="https://open.spotify.com/track/1EAZ0APxPiVuzDb7R5TfVI" target="_blank" rel="noopener noreferrer">Conversations with my Wife</a> <a href="https://music.apple.com/us/album/conversations-with-my-wife/1440100986?i=1440101092" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/1EAZ0APxPiVuzDb7R5TfVI" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Jon Bellion</span>
+            <span class="dkh-library__note">I reckon I played this song (as well as others from this album, but this one especially) almost every day in my first year at Oxford.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/2vjX1VkntJPIQkqwbJQvoa" target="_blank" rel="noopener noreferrer">do u really?</a> <a href="https://music.apple.com/us/album/do-u-really/1691928962?i=1691929134" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2vjX1VkntJPIQkqwbJQvoa" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -293,6 +303,7 @@ nav_links:
           <li>
             <a href="https://open.spotify.com/track/4ztdjZ2t7BVo5DLIFQBdJh" target="_blank" rel="noopener noreferrer">Jericho</a> <a href="https://music.apple.com/us/album/jericho/1682564934?i=1682564938" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/4ztdjZ2t7BVo5DLIFQBdJh" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Iniko</span>
+            <span class="dkh-library__note">The driving force behind my first-year exam revision.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/22VHOlVYBqytsrAqV8yXBK" target="_blank" rel="noopener noreferrer">Dial Drunk (with Post Malone)</a> <a href="https://music.apple.com/us/album/dial-drunk/1696597422?i=1696597425" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/22VHOlVYBqytsrAqV8yXBK" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -309,6 +320,7 @@ nav_links:
           <li>
             <a href="https://open.spotify.com/track/2prqm9sPLj10B4Wg0wE5x9" target="_blank" rel="noopener noreferrer">BLUE</a> <a href="https://music.apple.com/us/album/blue/1739659134?i=1739659278" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2prqm9sPLj10B4Wg0wE5x9" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Billie Eilish</span>
+            <span class="dkh-library__note">A fitting end to an album that accompanied me through a particularly rough patch in the summer of 2024; I’m grateful for it.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/7Mqj3NKGrlhMFc60g65xT4" target="_blank" rel="noopener noreferrer">young gun</a> <a href="https://music.apple.com/us/album/young-gun-feat-jon-bellion/1706536083?i=1706536339" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/7Mqj3NKGrlhMFc60g65xT4" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -317,30 +329,43 @@ nav_links:
           <li>
             <a href="https://open.spotify.com/track/5Apvsk0suoivI1H8CmBglv" target="_blank" rel="noopener noreferrer">Almost (Sweet Music)</a> <a href="https://music.apple.com/us/album/almost-sweet-music/1732773506?i=1732773508" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/5Apvsk0suoivI1H8CmBglv" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Hozier</span>
-          </li>
-          <li>
-            <a href="https://open.spotify.com/track/2lGZVgEWuiJ1cDQAH5fWZs" target="_blank" rel="noopener noreferrer">September</a> <a href="https://music.apple.com/us/album/september/1611040288?i=1611040294" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2lGZVgEWuiJ1cDQAH5fWZs" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
-            <span class="dkh-library__by">James Arthur</span>
-          </li>
-          <li>
-            <a href="https://open.spotify.com/track/6g8ISH2RGGW4blwJLV5qVN" target="_blank" rel="noopener noreferrer">Blindside</a> <a href="https://music.apple.com/us/album/blindside/1752519413?i=1752519610" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6g8ISH2RGGW4blwJLV5qVN" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
-            <span class="dkh-library__by">James Arthur</span>
+            <span class="dkh-library__note">The crown jewel of an excellent album, along with <a href="https://open.spotify.com/track/5DxrQpk8yckmczzZvlwCH3" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Shrike</a> <a href="https://music.apple.com/us/album/shrike/1732773506?i=1732773514" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/5DxrQpk8yckmczzZvlwCH3" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> and <a href="https://open.spotify.com/track/6ziTuT4249kohsx5d5haPr" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Would That I</a> <a href="https://music.apple.com/us/album/would-that-i/1732773506?i=1732773518" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6ziTuT4249kohsx5d5haPr" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/32bIjXtZWUk21aC7fooG8g" target="_blank" rel="noopener noreferrer">Witness Me</a> <a href="https://music.apple.com/us/album/witness-me-feat-shawn-mendes-stormzy-kirk-franklin/1725446442?i=1725446886" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/32bIjXtZWUk21aC7fooG8g" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Jacob Collier feat. Shawn Mendes, Stormzy &amp; Kirk Franklin</span>
           </li>
           <li>
+            <a href="https://open.spotify.com/track/2lGZVgEWuiJ1cDQAH5fWZs" target="_blank" rel="noopener noreferrer">September</a> <a href="https://music.apple.com/us/album/september/1611040288?i=1611040294" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2lGZVgEWuiJ1cDQAH5fWZs" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">James Arthur</span>
+            <span class="dkh-library__note">Another companion (with the below) around New Year’s 2025.</span>
+          </li>
+          <li>
+            <a href="https://open.spotify.com/track/6g8ISH2RGGW4blwJLV5qVN" target="_blank" rel="noopener noreferrer">Blindside</a> <a href="https://music.apple.com/us/album/blindside/1752519413?i=1752519610" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6g8ISH2RGGW4blwJLV5qVN" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">James Arthur</span>
+          </li>
+          <li>
+            <a href="https://open.spotify.com/track/2LMkwUfqC6S6s6qDVlEuzV" target="_blank" rel="noopener noreferrer">White Ferrari</a> <a href="https://music.apple.com/us/album/white-ferrari/1146195596?i=1146195725" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2LMkwUfqC6S6s6qDVlEuzV" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">Frank Ocean</span>
+          </li>
+          <li>
+            <a href="https://open.spotify.com/track/5aRZk9oWIYUB5alrTs8TTV" target="_blank" rel="noopener noreferrer">From Eden</a> <a href="https://music.apple.com/us/album/from-eden/923529751?i=923529799" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/5aRZk9oWIYUB5alrTs8TTV" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">Hozier</span>
+          </li>
+          <li>
             <a href="https://open.spotify.com/track/2ZtsPR8TYbwbUjh9L7GWrC" target="_blank" rel="noopener noreferrer">WASH</a> <a href="https://music.apple.com/us/album/wash/1806624367?i=1806624592" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/2ZtsPR8TYbwbUjh9L7GWrC" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Jon Bellion</span>
+            <span class="dkh-library__note">Close to musical perfection; addicting, especially after a few listens.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb" target="_blank" rel="noopener noreferrer">DAISIES</a> <a href="https://music.apple.com/us/album/daisies/1825994646?i=1825994649" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Justin Bieber</span>
+            <span class="dkh-library__note">A song that represented beautiful new beginnings for me, in late 2025.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/4IhQDdS75FROk5hse6zaap" target="_blank" rel="noopener noreferrer">RICH AND BROKE</a> <a href="https://music.apple.com/us/album/father-figure/1806624367?i=1806624619" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/4IhQDdS75FROk5hse6zaap" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Jon Bellion</span>
+            <span class="dkh-library__note">A summer 2026 favorite.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/35YsfwRJ3rC5atc0RZE8HV" target="_blank" rel="noopener noreferrer">one good thing</a> <a href="https://music.apple.com/us/album/one-good-thing/6803752253?i=6803752275" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/35YsfwRJ3rC5atc0RZE8HV" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -363,10 +388,6 @@ nav_links:
           <li>
             Sia
             <span class="dkh-library__note"><a href="https://open.spotify.com/album/3m9oqV2JHcDYT4AGISHFjO" target="_blank" rel="noopener noreferrer">1000 Forms Of Fear</a> (2014) <a href="https://music.apple.com/us/album/1000-forms-of-fear-deluxe-version/989874359" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/3m9oqV2JHcDYT4AGISHFjO" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
-          </li>
-          <li>
-            Kelly Clarkson
-            <span class="dkh-library__note"><a href="https://open.spotify.com/album/2puALR81qCmKmbOyuHAI94" target="_blank" rel="noopener noreferrer">Piece By Piece</a> (2015) <a href="https://music.apple.com/us/album/piece-by-piece-deluxe-version/1090087707" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/2puALR81qCmKmbOyuHAI94" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a></span>
           </li>
           <li>
             Pentatonix
@@ -529,6 +550,10 @@ nav_links:
           <li>
             Star Wars prequels
             <span class="dkh-library__by">1999, 2002, 2005</span>
+          </li>
+          <li>
+            Paddington
+            <span class="dkh-library__by">2014</span>
           </li>
           <li>
             Kingsman: The Secret Service
@@ -1225,34 +1250,85 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             Cephalopods
+            <span class="dkh-library__note">Most of the coleoids: all sorts of octopus, squid, and cuttlefish.</span>
           </li>
           <li>
-            Giant Panda &amp; Red Pandas
+            Giant panda &amp; red pandas
             <span class="dkh-library__note">They're not at all taxonomically related, but they're both adorable longtime favorites.</span>
           </li>
           <li>
             Marsupials
-            <span class="dkh-library__note">Particularly koalas, common (bare-nosed) wombats, and quokkas.</span>
+            <span class="dkh-library__note">Particularly koalas, common (bare-nosed) wombats, and quokkas. Maybe some wallabies, too.</span>
           </li>
           <li>
             Dogs
+            <span class="dkh-library__note">Despite my allergy, I’m afraid they are indeed man’s best friend.</span>
           </li>
           <li>
-            Great Apes
+            Great apes
+            <span class="dkh-library__note">The intellect and grace of the three non-human genera (Pongo, Gorilla, and Pan) are a privilege to watch.</span>
           </li>
           <li>
             Sloths
+            <span class="dkh-library__note">Weird but cute.</span>
           </li>
         </ul>
       </details>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Plants</summary>
         <ul class="dkh-library__list">
+          <li>
+            Dandelions
+          </li>
+          <li>
+            Green foxtail
+          </li>
+          <li>
+            Oak and pine trees
+            <span class="dkh-library__note">For their acorns and pinecones.</span>
+          </li>
+          <li>
+            Daffodils
+            <span class="dkh-library__note">Also the name of my kindergarten class!</span>
+          </li>
+          <li>
+            Japanese maple
+            <span class="dkh-library__note">From the vivid green in the summer to the autumnal gradients in the latter months.</span>
+          </li>
+          <li>
+            Bamboo
+          </li>
+          <li>
+            Hydrangea
+          </li>
+          <li>
+            <i>Theobroma cacao</i>
+            <span class="dkh-library__note">The fruits of which are processed into chocolate; I’m currently working on growing a few dozen of these at home.</span>
+          </li>
+          <li>
+            Sunflowers
+          </li>
+          <li>
+            Bluebells
+          </li>
         </ul>
       </details>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Minerals</summary>
         <ul class="dkh-library__list">
+          <li>
+            The Big Three colored gemstones
+            <span class="dkh-library__note">Ruby, sapphire, and emerald.</span>
+          </li>
+          <li>
+            Dom Pedro aquamarine
+          </li>
+          <li>
+            Gachalá emerald
+          </li>
+          <li>
+            Black opal
+          </li>
         </ul>
       </details>
       <details class="dkh-library__subgroup">
