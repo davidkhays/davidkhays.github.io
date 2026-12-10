@@ -1,0 +1,10 @@
+<!-- Substack icon. Public domain, via Wikimedia Commons:
+     https://commons.wikimedia.org/wiki/File:Substack_logo.svg
+     That file is the full wordmark (icon + "substack" lettering); this keeps only the three
+     orange marks that make up the icon, with the viewBox cropped to their bounds so the shape
+     sits flush in its box with no surrounding whitespace. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 114 248 282" role="img" aria-hidden="true">
+  <polygon fill="#fe6718" points="0 147.8 0 114 248 113.82 247.93 148 0 147.8"/>
+  <polygon fill="#fe6718" points="0 210.8 0 177 248 176.82 247.86 211 0 210.8"/>
+  <path fill="#fe6718" d="M247.42,396h-.35l-122.92-68.98L1.29,396H0v-155l248,.21.07,150.69c0,1.67-.3,3.01-.66,4.1Z"/>
+</svg>

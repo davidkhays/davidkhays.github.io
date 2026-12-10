@@ -1243,7 +1243,12 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   gap: 0.7em;
 }
 .dkh-box__writing {
-  display: block;
+  /* Flex row so the Substack mark sits at the left and both lines of text start to the right
+     of it, rather than the mark interrupting the first line. min-width:0 on the text column
+     keeps a long title wrapping inside the pill instead of forcing it wider. */
+  display: flex;
+  align-items: center;
+  gap: 0.85em;
   padding: 0.85em 1em;
   border: 1px solid var(--md-default-fg-color--lighter);
   border-radius: 10px;
@@ -1262,11 +1267,23 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   border-color: var(--md-default-fg-color--light);
   transform: translateY(-2px);
 }
+.dkh-box__writing-logo {
+  flex: none;
+  width: 1.45em;
+  height: auto;
+}
+.dkh-box__writing-text {
+  display: block;
+  min-width: 0;
+}
 .dkh-box__writing-meta {
   display: block;
   font-size: 0.82em;
   opacity: 0.8;
-  margin-bottom: 0.3em;
+  /* Margin is at zero, so the remaining gap is this line's own leading — tightened here rather
+     than pulled up with a negative margin, which would clip the descenders. */
+  line-height: 1.3;
+  margin-bottom: 0.05em;
 }
 .dkh-box__writing-title {
   display: block;
@@ -1849,6 +1866,12 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
 .dkh-box__list-icon-link img[src$="youtube.svg"] {
   height: 0.78em;
   vertical-align: -0.05em;
+}
+/* These two sit straight after a sentence in "Some Things I Believe" and read as cramped against
+   it. The paperclip on that same list is already spaced correctly, so it keeps its own spacing. */
+.dkh-box__list .dkh-box__list-icon-link img[src$="youtube.svg"],
+.dkh-box__list .dkh-box__list-icon-link img[src$="/x.svg"] {
+  margin-left: 0.2em;
 }
 /* X's mark is a bare glyph with no built-in padding, unlike the Apple Music and Spotify badges,
    so the same height would make it the heaviest of the set. */

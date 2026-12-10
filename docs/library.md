@@ -3,7 +3,7 @@ title: Library
 description: A collection of some of my favorite things.
 hide_nav: true
 nav_links:
-  - title: Blog
+  - title: Substack
     url: https://davidkhays.substack.com/
   - title: Library
     url: ../library/

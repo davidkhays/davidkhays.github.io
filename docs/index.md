@@ -2,7 +2,7 @@
 description: David K. Hays
 hide_nav: true
 nav_links:
-  - title: Blog
+  - title: Substack
     url: https://davidkhays.substack.com/
   - title: Library
     url: library/
@@ -14,7 +14,7 @@ nav_links:
   <h1 class="dkh-hero__heading">Hi! I'm David, a <span id="dkh-typed" class="dkh-hero__typed"></span></h1>
   <p class="dkh-hero__sub">
     I spent my formative years in Tokyo, navigated adolescence in Hawai'i, then moved to the UK to study the brain and behavior. I'm interested in all aspects of the human condition, but especially the neurobiology of reward and how it can be usurped—by disease and by design.<br><br>
-    I built this site so you can learn more about me and check out some of my work. Most recently, I've started a blog called <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-epilogue-wordmark">Epilogue</a>; I hope you'll consider <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">subscribing</a>.
+    I built this site so you can learn more about me and check out some of my work. Most recently, I've started a Substack called <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-epilogue-wordmark">Epilogue</a>; I hope you'll consider <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">subscribing</a>.
   </p>
 </section>
 
@@ -108,8 +108,11 @@ nav_links:
       <div class="dkh-box__subheading">From My Desk 🖊</div>
       <div class="dkh-box__writings">
         <a class="dkh-box__writing" href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer">
-          <span class="dkh-box__writing-meta">Nov 27, 2026 &middot; Substack</span>
-          <span class="dkh-box__writing-title">Welcome to the Epilogue</span>
+          <img class="dkh-box__writing-logo" src="assets/icons/substack.svg" alt="">
+          <span class="dkh-box__writing-text">
+            <span class="dkh-box__writing-meta">Nov 27, 2026 &middot; Substack</span>
+            <span class="dkh-box__writing-title">Welcome to the Epilogue</span>
+          </span>
         </a>
       </div>
     </div>
@@ -131,7 +134,7 @@ nav_links:
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 100%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Blog and YouTube launch</span><span>60%</span></div>
+          <div class="dkh-goal__label"><span>Substack and YouTube launch</span><span>60%</span></div>
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
         </div>
         <div class="dkh-goal">
@@ -177,8 +180,8 @@ nav_links:
   <div class="dkh-box">
     <h2 class="dkh-box__title" id="some-things-i-believe">Some Things I Believe</h2>
     <ul class="dkh-box__list">
-      <li>The human condition is unfathomably terrifying, but equally beautiful. <a href="https://music.apple.com/us/album/the-human-condition/1440846987" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="Apple Music"><img src="assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/album/2jJReDZqTuAxr4R0ItimZc" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="Spotify"><img src="assets/icons/spotify.svg" alt="Spotify"></a></li>
-      <li>We are all equal as impostors, living for the first time, making it up as we go. <a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a></li>
+      <li>The human condition is unfathomably terrifying, but equally beautiful.</li>
+      <li>We are all equal as impostors, here for the first time, making it up live. <a href="https://youtu.be/xOl7HTXuLvk&amp;t=1769" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a> <a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="YouTube"></a></li>
       <li>Gratitude, forgiveness, and radical acceptance are healthier than trying to reason with an unfair universe.</li>
       <li>Fear of the event is worse than the event. (–Ray D. Thrower <a href="https://www.aderholdfh.com/obituaries/ray-d-thrower" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>)</li>
       <li>Time, comedy, and company are the best medicines for the heart.</li>
