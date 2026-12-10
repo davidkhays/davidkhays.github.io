@@ -1,3 +1,9 @@
 venv/
 site/
 .DS_Store
+
+# Notes for Claude Code and for me — kept on disk so Claude still reads them (CLAUDE.md is
+# loaded automatically from the project root), but never committed to this public repo.
+CLAUDE.md
+SITEMAP.md
+CACAOFARM.md
