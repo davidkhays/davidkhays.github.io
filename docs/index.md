@@ -14,7 +14,7 @@ nav_links:
   <h1 class="dkh-hero__heading">Hi! I'm David, a <span id="dkh-typed" class="dkh-hero__typed"></span></h1>
   <p class="dkh-hero__sub">
     I spent my formative years in Tokyo, navigated adolescence in Hawai'i, then moved to the UK to study the brain and behavior. I'm interested in all aspects of the human condition, but especially the neurobiology of reward and how it can be usurped—by disease and by design.<br><br>
-    I built this site so you can learn more about me and check out some of my work. Most recently, I've started a Substack called <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-epilogue-wordmark">Epilogue</a>; I hope you'll consider <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">subscribing</a>.
+    Since graduating from my Oxford MSci in late 2026, I've been building a few different things. Most recently, I've started a Substack called <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-epilogue-wordmark">Epilogue</a>; I hope you'll consider <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">subscribing</a>.
   </p>
 </section>
 

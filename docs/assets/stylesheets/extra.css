@@ -868,14 +868,22 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
   0%, 49% { opacity: 1; }
   50%, 100% { opacity: 0; }
 }
+/* Dimmed by colour rather than opacity. Opacity applies to the whole subtree, so the Epilogue
+   wordmark below — which sets its own #A85D31 — was being composited down to 75% of it and read
+   as washed out. Colour only affects text that inherits it, so the wordmark keeps its real
+   colour while this paragraph stays muted. The plain link inside inherits explicitly, since
+   Material colours links outright and would otherwise jump to full strength. */
 .dkh-hero__sub {
   font-size: 1.05em;
   line-height: 1.7;
-  opacity: 0.75;
+  color: color-mix(in srgb, var(--md-default-fg-color) 75%, transparent);
   max-width: 42em;
 }
 body[data-md-color-scheme="slate"] .dkh-hero__sub {
-  opacity: 0.85;
+  color: color-mix(in srgb, var(--md-default-fg-color) 85%, transparent);
+}
+.dkh-hero .dkh-hero__sub a:not(.dkh-epilogue-wordmark) {
+  color: inherit;
 }
 /* Material's base reset strips underlines from all links (a{text-decoration:none}); since these
    links share the surrounding text's color (the site-wide monochrome override), an underline is
@@ -1271,6 +1279,10 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   flex: none;
   width: 1.45em;
   height: auto;
+  /* Nudged down off the flex row's centre: the mark's visual weight sits in its upper bars, so
+     true centring reads slightly high against the two lines of text. */
+  position: relative;
+  top: 1px;
 }
 .dkh-box__writing-text {
   display: block;
