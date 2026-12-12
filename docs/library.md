@@ -436,16 +436,20 @@ nav_links:
         <summary class="dkh-library__subsummary">Podcasts</summary>
         <ul class="dkh-library__list">
           <li>
-            <a href="https://open.spotify.com/show/1CRvLoVEgaEfkfRZ3qrhiE" target="_blank" rel="noopener noreferrer">The Yard</a> <a href="https://podcasts.apple.com/us/podcast/the-yard/id1575957255" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/1CRvLoVEgaEfkfRZ3qrhiE" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@TheYardPodcast" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
-          </li>
-          <li>
-            <a href="https://open.spotify.com/show/7Fj0XEuUQLUqoMZQdsLXqp" target="_blank" rel="noopener noreferrer">Acquired</a> <a href="https://podcasts.apple.com/us/podcast/acquired/id1050462261" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/7Fj0XEuUQLUqoMZQdsLXqp" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer">The Joe Rogan Experience</a> <a href="https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@joerogan" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
+            <span class="dkh-library__note">The vast majority of episodes aren’t for me, but I appreciate the insights into people’s thinking (and their candid personalities) that are only unlocked through long, unstructured conversations with a curious layperson—even if they’re biased.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/show/4fm93OGs4upQbKv8hngvmH" target="_blank" rel="noopener noreferrer">All There Is with Anderson Cooper</a> <a href="https://podcasts.apple.com/us/podcast/all-there-is-with-anderson-cooper/id1643163707" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4fm93OGs4upQbKv8hngvmH" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__note">Poignant conversations about grief. The <a href="https://open.spotify.com/episode/69LvKooR3j1gjsKqCGIUff" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Stephen Colbert episode</a> <a href="https://podcasts.apple.com/us/podcast/stephen-colbert-grateful-for-grief/id1643163707?i=1000580162304" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/episode/69LvKooR3j1gjsKqCGIUff" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> is particularly special.</span>
           </li>
           <li>
-            <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer">The Joe Rogan Experience</a> <a href="https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@joerogan" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
+            <a href="https://open.spotify.com/show/7Fj0XEuUQLUqoMZQdsLXqp" target="_blank" rel="noopener noreferrer">Acquired</a> <a href="https://podcasts.apple.com/us/podcast/acquired/id1050462261" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/7Fj0XEuUQLUqoMZQdsLXqp" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__note">Long deep dives on some of the world’s biggest institutions—excellently researched, and previously handy for my own research.</span>
+          </li>
+          <li>
+            <a href="https://open.spotify.com/show/1CRvLoVEgaEfkfRZ3qrhiE" target="_blank" rel="noopener noreferrer">The Yard</a> <a href="https://podcasts.apple.com/us/podcast/the-yard/id1575957255" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/1CRvLoVEgaEfkfRZ3qrhiE" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@TheYardPodcast" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
+            <span class="dkh-library__note">An unserious show by unserious people; largely satirical, and definitely not for everyone.</span>
           </li>
         </ul>
       </details>
@@ -462,10 +466,12 @@ nav_links:
           <li>
             アンパンマン (Anpanman)
             <span class="dkh-library__by">1988–</span>
+            <span class="dkh-library__note">Childhood favorite! A visit to Anpanman-land was the incentive used by my mom to try and end my (now thankfully long-extinct) nail-biting habit.</span>
           </li>
           <li>
             Bill Nye the Science Guy
             <span class="dkh-library__by">1993–1999</span>
+            <span class="dkh-library__note">Part of my life path origin story (along with The Blue Planet below), as detailed in my <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">first Substack post</a> <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Substack"><img src="../assets/icons/substack.svg" alt="Substack"></a>.</span>
           </li>
           <li>
             The Blue Planet
@@ -474,6 +480,7 @@ nav_links:
           <li>
             Phineas &amp; Ferb
             <span class="dkh-library__by">2007–2015</span>
+            <span class="dkh-library__note">As experienced through rare full episodes on YouTube (since I was in Japan), along with SpongeBob.</span>
           </li>
           <li>
             Trial &amp; Error S1
@@ -482,6 +489,7 @@ nav_links:
           <li>
             Modern Family
             <span class="dkh-library__by">2009–2020</span>
+            <span class="dkh-library__note">Timeless full episodes and clips, from middle school to college (looking over my friend Joanne’s shoulder).</span>
           </li>
           <li>
             Ted Lasso
@@ -490,7 +498,7 @@ nav_links:
           <li>
             Would I Lie to You?
             <span class="dkh-library__by">2009–</span>
-            <span class="dkh-library__note">Watching YouTube clips of this show (plus the below) during the pandemic was the impetus for me considering the UK for college.</span>
+            <span class="dkh-library__note">Watching YouTube clips of this show (and the below) during the pandemic was the impetus for me considering the UK for college.</span>
           </li>
           <li>
             8 Out of 10 Cats Does Countdown
@@ -499,10 +507,12 @@ nav_links:
           <li>
             Squid Game
             <span class="dkh-library__by">2021–2025</span>
+            <span class="dkh-library__note">The pandemic binge got me too.</span>
           </li>
           <li>
             Suits
             <span class="dkh-library__by">2011–2019</span>
+            <span class="dkh-library__note">Started with the first couple of seasons back in Hawai'i (with friends on Kauai), with on-and-off viewing since.</span>
           </li>
           <li>
             Severance
@@ -515,6 +525,7 @@ nav_links:
           <li>
             The Office (US)
             <span class="dkh-library__by">2005–2013</span>
+            <span class="dkh-library__note">Another highly disjointed viewing experience over the past decade—but always enjoyable.</span>
           </li>
           <li>
             Succession
@@ -529,6 +540,7 @@ nav_links:
           <li>
             千と千尋の神隠し (Spirited Away)
             <span class="dkh-library__by">2001</span>
+            <span class="dkh-library__note">Happy memories at grandma’s house, with a gradually milder response to the unsettling scenes as I got older. :)</span>
           </li>
           <li>
             The Kung Fu Panda trilogy
@@ -542,6 +554,7 @@ nav_links:
           <li>
             Charlie and the Chocolate Factory
             <span class="dkh-library__by">2005</span>
+            <span class="dkh-library__note">A prescient obsession?</span>
           </li>
           <li>
             Despicable Me 1 &amp; 2
@@ -566,10 +579,12 @@ nav_links:
           <li>
             The Gentlemen
             <span class="dkh-library__by">2019</span>
+            <span class="dkh-library__note">My first watch was with my family, in the two-week period that we were in Oxford before I started my degree.</span>
           </li>
           <li>
             Puss in Boots: The Last Wish
             <span class="dkh-library__by">2022</span>
+            <span class="dkh-library__note">Immaculate animation, experienced in theaters with my friends on the final night I was back home for Christmas break in 2022.</span>
           </li>
           <li>
             Spider-Man: Across the Spider-Verse
