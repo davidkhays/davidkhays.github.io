@@ -1,0 +1,9 @@
+<!-- X (formerly Twitter) logo, 2023. Public domain, via Wikimedia Commons:
+     https://commons.wikimedia.org/wiki/File:X_logo_2023.svg
+     Added the viewBox the source file lacked (it carried only width/height), so the mark
+     scales from the em-based height in extra.css. Filled with currentColor rather than a
+     fixed black: X's mark is monochrome and flips to white on dark backgrounds, so this is
+     also what keeps it visible under the site's dark/aurora scheme. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 271" role="img" aria-hidden="true">
+  <path fill="currentColor" d="m236 0h46l-101 115 118 156h-92.6l-72.5-94.8-83 94.8h-46l107-123-113-148h94.9l65.5 86.6zm-16.1 244h25.5l-165-218h-27.4z"/>
+</svg>
