@@ -1768,6 +1768,14 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
 .dkh-library .dkh-library__subgroup > .dkh-library__list {
   margin: 0.9em 0 0;
 }
+/* An aside introducing a whole sub-section, sitting between its summary and its list. The
+   list's own 0.9em top margin above already spaces it from this. */
+.dkh-library .dkh-library__subnote {
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--md-default-fg-color--light);
+  margin: 0.7em 0 0;
+}
 /* A section-level aside at the top of a .dkh-library__body, above the subsections. Reads like
    the per-entry .dkh-library__note, but it's a <p> so it needs its own margins (Material's
    .md-typeset p sets its own). */

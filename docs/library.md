@@ -132,6 +132,7 @@ nav_links:
           <li>
             <a href="https://www.poetryfoundation.org/poems/1626022/the-two-headed-calf" target="_blank" rel="noopener noreferrer">The Two-headed Calf</a> <a href="https://www.poetryfoundation.org/poems/1626022/the-two-headed-calf" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Laura Gilpin (1977)</span>
+            <span class="dkh-library__note">I don’t know if there’s a more perfect poem. It stays close to me and I cry and I smile.</span>
           </li>
           <li>
             <a href="https://en.wikipedia.org/wiki/Do_not_go_gentle_into_that_good_night" target="_blank" rel="noopener noreferrer">Do not go gentle into that good night</a> <a href="https://en.wikipedia.org/wiki/Do_not_go_gentle_into_that_good_night" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -140,6 +141,7 @@ nav_links:
           <li>
             <a href="https://en.wikipedia.org/wiki/Do_Not_Stand_at_My_Grave_and_Weep" target="_blank" rel="noopener noreferrer">Do Not Stand at My Grave and Weep</a> <a href="https://en.wikipedia.org/wiki/Do_Not_Stand_at_My_Grave_and_Weep" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Mary Elizabeth Frye (1932)</span>
+            <span class="dkh-library__note">What the poem says. :)</span>
           </li>
           <li>
             <a href="https://genius.com/Wisawa-szymborska-view-with-a-grain-of-sand-annotated" target="_blank" rel="noopener noreferrer">View With a Grain of Sand</a> <a href="https://genius.com/Wisawa-szymborska-view-with-a-grain-of-sand-annotated" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -154,14 +156,17 @@ nav_links:
           <li>
             <a href="https://blog.samaltman.com/how-to-be-successful" target="_blank" rel="noopener noreferrer">How to Be Successful</a> <a href="https://blog.samaltman.com/how-to-be-successful" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Sam Altman</span>
+            <span class="dkh-library__note">Some of the best career advice on the internet.</span>
           </li>
           <li>
             <a href="https://engineeringx.substack.com/p/engineering-serendipity" target="_blank" rel="noopener noreferrer">Engineering Serendipity</a> <a href="https://engineeringx.substack.com/p/engineering-serendipity" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Ed Boyden</span>
+            <span class="dkh-library__note">Great lessons from the scientist behind some of the most influential methods in modern neuroscience. Some overlap with another great work, Steve Jobs’ <a href="https://youtu.be/UF8uR6Z6KLc" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">2005 Stanford commencement speech</a> <a href="https://youtu.be/UF8uR6Z6KLc" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>.</span>
           </li>
           <li>
             <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer">Fancy Guinea Pig Wins Big Dog Show, Teaching You Anything Is Possible</a> <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Rebecca Alter for <i>Vulture</i></span>
+            <span class="dkh-library__by">Rebecca Alter</span>
+            <span class="dkh-library__note">Brilliantly hilarious.</span>
           </li>
         </ul>
       </details>
@@ -437,7 +442,7 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer">The Joe Rogan Experience</a> <a href="https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@joerogan" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
-            <span class="dkh-library__note">The vast majority of episodes aren’t for me, but I appreciate the insights into people’s thinking (and their candid personalities) that are only unlocked through long, unstructured conversations with a curious layperson—even if they’re biased.</span>
+            <span class="dkh-library__note">The vast majority of episodes aren’t for me, but I appreciate the insight into important guests' thinking (and more candid personalities) afforded by long, unstructured conversations with the ever-curious Rogan.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/show/4fm93OGs4upQbKv8hngvmH" target="_blank" rel="noopener noreferrer">All There Is with Anderson Cooper</a> <a href="https://podcasts.apple.com/us/podcast/all-there-is-with-anderson-cooper/id1643163707" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4fm93OGs4upQbKv8hngvmH" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -445,11 +450,11 @@ nav_links:
           </li>
           <li>
             <a href="https://open.spotify.com/show/7Fj0XEuUQLUqoMZQdsLXqp" target="_blank" rel="noopener noreferrer">Acquired</a> <a href="https://podcasts.apple.com/us/podcast/acquired/id1050462261" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/7Fj0XEuUQLUqoMZQdsLXqp" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
-            <span class="dkh-library__note">Long deep dives on some of the world’s biggest institutions—excellently researched, and previously handy for my own research.</span>
+            <span class="dkh-library__note">Deep dives into some of the world’s biggest institutions—excellently researched, and pretty handy for appearing informed!</span>
           </li>
           <li>
             <a href="https://open.spotify.com/show/1CRvLoVEgaEfkfRZ3qrhiE" target="_blank" rel="noopener noreferrer">The Yard</a> <a href="https://podcasts.apple.com/us/podcast/the-yard/id1575957255" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/1CRvLoVEgaEfkfRZ3qrhiE" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@TheYardPodcast" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
-            <span class="dkh-library__note">An unserious show by unserious people; largely satirical, and definitely not for everyone.</span>
+            <span class="dkh-library__note">Unserious banter between unserious friends; definitely not for everyone, but a familiar comfort over the past few years.</span>
           </li>
         </ul>
       </details>
@@ -636,6 +641,7 @@ nav_links:
       -->
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Artwork</summary>
+        <p class="dkh-library__subnote">Each of these works carries a special significance for me, which I’ll keep to myself for now. But I do encourage you to look into their stories and form your own interpretations and memories—they are all beautiful in their own way. :)</p>
         <ul class="dkh-library__list">
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/artwork/sunflowers.webp">Sunflowers</span>
@@ -696,21 +702,26 @@ nav_links:
           </li>
           <li>
             <a href="https://www.instagram.com/paulnicklen/?hl=en" target="_blank" rel="noopener noreferrer">Paul Nicklen</a> <a href="https://www.instagram.com/paulnicklen/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__note">One of the first people I followed on Instagram. His conservation work with fellow photographer (also his partner) Cristina Mittermeier is also inspiring.</span>
           </li>
           <li>
             <a href="https://www.instagram.com/paul_milinski/?hl=en" target="_blank" rel="noopener noreferrer">Paul Milinski</a> <a href="https://www.instagram.com/paul_milinski/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
           </li>
           <li>
             <a href="https://www.instagram.com/annalauraart/?hl=en" target="_blank" rel="noopener noreferrer">Anna-Laura Sullivan</a> <a href="https://www.instagram.com/annalauraart/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__note">Heart-warming comics that speak to a part of me I didn’t know could still be reached.</span>
           </li>
           <li>
             <a href="https://www.instagram.com/paulferney/?hl=en" target="_blank" rel="noopener noreferrer">Paul Ferney</a> <a href="https://www.instagram.com/paulferney/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__note">Unmatched vibes from uncanny mastery of color theory for nighttime water.</span>
           </li>
           <li>
             <a href="https://www.instagram.com/amaanjahangir/?hl=en" target="_blank" rel="noopener noreferrer">Amaan Jahangir</a> <a href="https://www.instagram.com/amaanjahangir/?hl=en" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__note">Ingenious mixed-media work playing off of modern life.</span>
           </li>
           <li>
             Claude Monet
+            <span class="dkh-library__note">Impressionist-in-chief; a personal inspiration for saving the ephemeral beauty of the world as something ever more slightly permanent.</span>
           </li>
         </ul>
       </details>
@@ -735,6 +746,7 @@ nav_links:
           <li>
             <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer">49 Encina Dr</a> <a href="https://timallenproperties.com/properties/carmel-valley-oasis-49-encina-drive" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">David Allen Smith / California, USA</span>
+            <span class="dkh-library__note">Close to a dream house.</span>
           </li>
           <li>
             <a href="https://timallenproperties.com/properties/2-la-pradera-lane" target="_blank" rel="noopener noreferrer">2 La Pradera Ln</a> <a href="https://timallenproperties.com/properties/2-la-pradera-lane" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1348,7 +1360,8 @@ nav_links:
       </details>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Skies</summary>
-        <ul class="dkh-library__list">
+        <p class="dkh-library__subnote">Finally, some of my most cherished skies over the last decade or so. I’ll withhold the specific stories for now, to keep the memories mine. These really are the days of our lives—thanks for being here and checking out some of my favorite things.</p>
+        <ul class="dkh-library__list dkh-library__list--plain">
         </ul>
       </details>
     </div>
