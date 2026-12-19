@@ -1947,6 +1947,17 @@ body[data-md-color-scheme="slate"] .dkh-box__mind {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
   text-decoration-color: var(--md-default-fg-color--lighter);
+  /* Tapping one of these on a phone opens the preview (see extra.js). Suppress iOS's grey flash,
+     and stop a tap that lands slightly long from selecting the title text or raising the
+     copy/look-up callout instead of opening the picture. */
+  -webkit-tap-highlight-color: transparent;
+}
+@media (hover: none) {
+  .dkh-artpreview {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
 }
 /* position: fixed and coordinates set from JS against the row's bounding rect. That keeps the
    panel clear of any ancestor's clipping and lets it be clamped to the viewport, which an

@@ -627,10 +627,10 @@ nav_links:
     <div class="dkh-library__body">
       <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
       <!-- Artwork hover previews: each title below carries data-img, pointing at a 480px WebP in
-           docs/assets/images/artwork/ (295 KB for all eleven). extra.js shows them on hover,
-           desktop only; extra.css styles the panel.
+           docs/assets/images/artwork/ (~520 KB for all fourteen). extra.js shows them on hover on
+           desktop and on tap on touch devices; extra.css styles the panel.
 
-           The nine paintings are public-domain scans from Wikimedia Commons (the painters are
+           The twelve paintings are public-domain scans from Wikimedia Commons (the painters are
            long out of copyright, and a faithful photograph of a 2D public-domain work carries no
            new copyright in the US), lifted slightly in brightness and saturation on import. The
            two sculptures are David's own photographs, so neither needs attribution; the boar
@@ -652,6 +652,22 @@ nav_links:
                                    ~24% saturation and looked visibly dull. See CLAUDE.md.
              wheatfield          Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg   PD
              impression-sunrise  Claude Monet, Impression, soleil levant.jpg                         PD
+                                 ^ NOT the standard import lift. Rebuilt 2026-12-19 at David's
+                                   request with a stronger lift and a pink/purple cast, to match
+                                   how the canvas reads at the Marmottan rather than the cool,
+                                   teal-leaning Commons scan:
+                                     eq=brightness=0.110:saturation=1.300
+                                     colorchannelmixer=rr=1.08:gg=0.96:bb=1.10
+             bras-de-seine       Monet - Wildenstein 1996, 1008.png                                  PD
+                                 ^ the only Commons image of this canvas is the Wildenstein
+                                   catalogue plate, 438x300 — too small to scale up to 480, so it
+                                   ships at native size. Still ~1.7x the 260px display size.
+                                   Also NOT the standard import lift: the plate is a flat scan of a
+                                   book page, so at David's request it gets a stronger, warmer one:
+                                     eq=brightness=0.105:saturation=1.400
+                                     colorchannelmixer=rr=1.05:gg=1.00:bb=0.955
+             jardin-giverny      Monet - Monets Garten in Giverny.jpg                                PD
+             parlement-brouillard  London, the Houses of Parliament, Sunlight Opening in Fog, by Claude Monet.jpg   PD
       -->
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Artwork</summary>
@@ -662,7 +678,7 @@ nav_links:
             <span class="dkh-library__by">Vincent van Gogh (1888) / The National Gallery (London)</span>
           </li>
           <li>
-            <span class="dkh-artpreview" data-img="../assets/images/artwork/starry-rhone.webp">Starry Night Over the Rhône</span>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/starry-rhone.webp">La Nuit étoilée</span>
             <span class="dkh-library__by">Vincent van Gogh (1888) / Musée d’Orsay (Paris)</span>
           </li>
           <li>
@@ -698,8 +714,20 @@ nav_links:
             <span class="dkh-library__by">Vincent van Gogh (1890) / Van Gogh Museum (Amsterdam)</span>
           </li>
           <li>
-            <span class="dkh-artpreview" data-img="../assets/images/artwork/impression-sunrise.webp">Impression, Sunrise</span>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/impression-sunrise.webp">Impression, soleil levant</span>
             <span class="dkh-library__by">Claude Monet (1872) / Musée Marmottan Monet (Paris)</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/bras-de-seine.webp">Bras de Seine à Giverny</span>
+            <span class="dkh-library__by">Claude Monet (1885) / Musée Marmottan Monet (Paris)</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/jardin-giverny.webp">Le Jardin de l’artiste à Giverny</span>
+            <span class="dkh-library__by">Claude Monet (1900) / Musée d’Orsay (Paris)</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/artwork/parlement-brouillard.webp">Londres, le Parlement. Trouée de soleil dans le brouillard</span>
+            <span class="dkh-library__by">Claude Monet (1904) / Musée d’Orsay (Paris)</span>
           </li>
         </ul>
       </details>
@@ -735,7 +763,7 @@ nav_links:
           </li>
           <li>
             Claude Monet
-            <span class="dkh-library__note">Impressionist-in-chief; a personal inspiration for saving the ephemeral beauty of the world as something ever more slightly permanent.</span>
+            <span class="dkh-library__note">Impressionist extraordinaire; a personal inspiration for preserving ephemeral beauty as something ever-more-slightly permanent.</span>
           </li>
         </ul>
       </details>
@@ -1374,7 +1402,7 @@ nav_links:
       </details>
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Skies</summary>
-        <p class="dkh-library__subnote">Finally, some of my most cherished skies over the last decade or so. I’ll withhold the specific stories for now, to keep the memories mine. These really are the days of our lives—thanks for being here and checking out some of my favorite things.</p>
+        <p class="dkh-library__subnote">Finally, some of my most cherished skies over the last decade or so. I’ll withhold their stories for now, to keep the memories mine. These really are the days of our lives—thanks for being here and checking out some of my favorite things. (:</p>
         <ul class="dkh-library__list dkh-library__list--plain">
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/1.webp">Spontaneous rainbows in Hawai'i</span>
@@ -1453,7 +1481,7 @@ nav_links:
             <span class="dkh-library__by">Jan 2026 / Yokohama, Japan</span>
           </li>
           <li>
-            <span class="dkh-artpreview" data-img="../assets/images/skies/20.webp">Port Meadow sunsets, reprise</span>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/20.webp">Port Meadow sunsets</span>
             <span class="dkh-library__by">Feb & May 2026 / Oxfordshire, UK</span>
           </li>
           <li>

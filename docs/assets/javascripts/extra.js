@@ -811,17 +811,20 @@
 // (see .dkh-artpreview-panel in extra.css) so no ancestor can clip it and so it can be clamped
 // to the viewport — neither of which an absolutely positioned panel inside the list could do.
 //
-// Desktop only, gated on the same (hover: hover) and (pointer: fine) test as the camera-roll
-// lightbox: a hover preview has nothing to trigger it on a touchscreen, and attaching one to tap
-// would fight the links in the surrounding list.
+// Two input models, one panel. On a mouse the panel follows hover. On a touchscreen there is no
+// hover to follow, so a tap opens it and it closes on a timer or on the next tap anywhere else,
+// whichever comes first. None of these titles is a link (checked: all 34 are bare spans), so a tap
+// handler has nothing to fight -- leaving touch unhandled just made the dotted underline a dead
+// affordance, which is what it was until 2026-12-19.
 (function () {
-  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-
   var targets = document.querySelectorAll(".dkh-artpreview[data-img]");
   if (!targets.length) return;
 
+  var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
   var GAP = 14; // between the row and the panel
   var MARGIN = 10; // smallest distance kept from any viewport edge
+  var TOUCH_MS = 2600; // how long a tapped preview stays up on its own
 
   var panel = document.createElement("div");
   panel.className = "dkh-artpreview-panel";
@@ -836,7 +839,30 @@
 
   var current = null;
 
-  function place(target) {
+  // Touch placement differs from mouse placement on purpose. A phone is far too narrow for the
+  // "space to the right of the row" the desktop rule aims at, and centring vertically on the row
+  // would drop the panel on top of the title the user just tapped. So: horizontally centred under
+  // the title, below it when there is room and flipped above it when there isn't.
+  function placeTouch(target) {
+    var rect = target.getBoundingClientRect();
+    var w = panel.offsetWidth;
+    var h = panel.offsetHeight;
+
+    var left = rect.left + rect.width / 2 - w / 2;
+    if (left + w + MARGIN > window.innerWidth) left = window.innerWidth - w - MARGIN;
+    if (left < MARGIN) left = MARGIN;
+
+    var top = rect.bottom + GAP;
+    if (top + h + MARGIN > window.innerHeight) {
+      var above = rect.top - GAP - h;
+      top = above >= MARGIN ? above : Math.max(MARGIN, window.innerHeight - h - MARGIN);
+    }
+
+    panel.style.left = Math.round(left) + "px";
+    panel.style.top = Math.round(top) + "px";
+  }
+
+  function placeHover(target) {
     var rect = target.getBoundingClientRect();
     var w = panel.offsetWidth;
     var h = panel.offsetHeight;
@@ -859,7 +885,9 @@
     panel.style.top = Math.round(top) + "px";
   }
 
-  function show(target) {
+  var place = canHover ? placeHover : placeTouch;
+
+  function show(target, afterReveal) {
     current = target;
     var src = target.getAttribute("data-img");
     var cap = target.getAttribute("data-caption") || "";
@@ -872,6 +900,7 @@
       if (current !== target) return;
       panel.classList.add("dkh-artpreview-panel--visible");
       place(target);
+      if (afterReveal) afterReveal();
     };
     if (img.getAttribute("src") === src && img.complete && img.naturalWidth) {
       reveal();
@@ -890,22 +919,76 @@
     panel.classList.remove("dkh-artpreview-panel--visible");
   }
 
-  for (var i = 0; i < targets.length; i++) {
-    targets[i].addEventListener("mouseenter", function () {
-      show(this);
-    });
-    targets[i].addEventListener("mouseleave", hide);
+  var timer = null;
+
+  function dismiss() {
+    if (timer) {
+      clearTimeout(timer);
+      timer = null;
+    }
+    hide();
   }
 
-  // The panel is fixed to coordinates derived from a rect that scrolling invalidates, so it
-  // follows the row rather than hanging in place.
-  window.addEventListener(
-    "scroll",
-    function () {
-      if (current) place(current);
-    },
-    { passive: true }
-  );
+  var i;
+  if (canHover) {
+    for (i = 0; i < targets.length; i++) {
+      targets[i].addEventListener("mouseenter", function () {
+        show(this);
+      });
+      targets[i].addEventListener("mouseleave", hide);
+    }
+
+    // The panel is fixed to coordinates derived from a rect that scrolling invalidates, so it
+    // follows the row rather than hanging in place.
+    window.addEventListener(
+      "scroll",
+      function () {
+        if (current) place(current);
+      },
+      { passive: true }
+    );
+  } else {
+    for (i = 0; i < targets.length; i++) {
+      targets[i].addEventListener("click", function () {
+        var target = this;
+        if (current === target) {
+          dismiss();
+          return;
+        }
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
+        show(target, function () {
+          // Started here rather than on tap so a slow first load doesn't eat the display time.
+          timer = setTimeout(dismiss, TOUCH_MS);
+        });
+      });
+    }
+
+    // "or when the user taps elsewhere, whichever comes first" -- the panel itself is
+    // pointer-events:none, so a tap on the picture counts as elsewhere and closes it too.
+    //
+    // Asking whether the tap landed inside a title, rather than stopping propagation on the
+    // title's own handler, because iOS Safari does not reliably deliver click to document for
+    // taps on non-interactive elements -- and every one of these titles is a bare <span>.
+    // touchstart is what actually fires there; click is kept for hybrid and desktop-touch devices.
+    var dismissElsewhere = function (event) {
+      if (!current) return;
+      var t = event.target;
+      if (t && t.closest && t.closest(".dkh-artpreview[data-img]")) return;
+      dismiss();
+    };
+    document.addEventListener("touchstart", dismissElsewhere, { passive: true });
+    document.addEventListener("click", dismissElsewhere);
+
+    // A fixed panel left hanging over scrolling content reads as broken; close instead of
+    // chasing the row the way the mouse version does.
+    window.addEventListener("scroll", function () {
+      if (current) dismiss();
+    }, { passive: true });
+  }
+
   window.addEventListener("resize", function () {
     if (current) place(current);
   });
