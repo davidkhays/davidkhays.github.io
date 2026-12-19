@@ -48,7 +48,12 @@
     <link rel="alternate" type="application/rss+xml" title="{{ lang.t('rss.created') }}" href="{{ 'feed_rss_created.xml' | url }}">
     <link rel="alternate" type="application/rss+xml" title="{{ lang.t('rss.updated') }}" href="{{ 'feed_rss_updated.xml' | url }}">
   {% endif %}
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%8F%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  {#- Googlebot-Image must be able to CRAWL the favicon, and Google's supported formats are BMP,
+      GIF, ICO, PNG, JPEG, PPM and TIFF — SVG is not on that list. A `data:` URI satisfies neither,
+      which is why search results showed the default grey globe while this was an inline SVG emoji.
+      This is the same ✏️ glyph rendered to a real transparent PNG; see CLAUDE.md for how to
+      regenerate it if the emoji ever changes. -#}
+  <link rel="icon" href="{{ 'assets/images/favicon.png' | url }}">
   <meta name="generator" content="mkdocs-{{ mkdocs_version }}, mkdocs-material-9.7.7">
 {% endblock %}
 

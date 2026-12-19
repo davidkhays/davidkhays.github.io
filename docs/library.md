@@ -154,6 +154,11 @@ nav_links:
         <summary class="dkh-library__subsummary">Articles</summary>
         <ul class="dkh-library__list dkh-library__list--plain">
           <li>
+            <a href="https://hbr.org/2005/01/managing-oneself" target="_blank" rel="noopener noreferrer">Managing Oneself</a> <a href="https://hbr.org/2005/01/managing-oneself" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Peter F. Drucker</span>
+            <span class="dkh-library__note">I first read this article in summer 2024 with the intention to implement it at once; I even wrote a summary and an accompanying worksheet. Alas, two years later and I’m only getting started…</span>
+          </li>
+          <li>
             <a href="https://blog.samaltman.com/how-to-be-successful" target="_blank" rel="noopener noreferrer">How to Be Successful</a> <a href="https://blog.samaltman.com/how-to-be-successful" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Sam Altman</span>
             <span class="dkh-library__note">Some of the best career advice on the internet.</span>
@@ -167,6 +172,11 @@ nav_links:
             <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer">Fancy Guinea Pig Wins Big Dog Show, Teaching You Anything Is Possible</a> <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Rebecca Alter</span>
             <span class="dkh-library__note">Brilliantly hilarious.</span>
+          </li>
+          <li>
+            <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/" target="_blank" rel="noopener noreferrer">Leverage Points: Places to Intervene in a System</a> <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Donella Meadows</span>
+            <span class="dkh-library__note">Shared with me by my friend Juliana Rhee in December 2026; a useful, accessible read.</span>
           </li>
         </ul>
       </details>
@@ -636,6 +646,10 @@ nav_links:
              wandering-shadows   Peter Graham - Wandering Shadows - Google Art Project.jpg           PD
              thames              Claude Monet - The Thames below Westminster.jpg                     PD
              the-swing           Fragonard, The Swing.jpg                                            PD
+                                 ^ the ONLY wide-gamut source here: Adobe RGB (1998), not sRGB.
+                                   Rebuilt 2026-12-19 with `sips --matchTo sRGB` BEFORE the lift;
+                                   previously its Adobe RGB numbers were read as sRGB, which cost
+                                   ~24% saturation and looked visibly dull. See CLAUDE.md.
              wheatfield          Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg   PD
              impression-sunrise  Claude Monet, Impression, soleil levant.jpg                         PD
       -->
@@ -1362,6 +1376,98 @@ nav_links:
         <summary class="dkh-library__subsummary">Skies</summary>
         <p class="dkh-library__subnote">Finally, some of my most cherished skies over the last decade or so. I’ll withhold the specific stories for now, to keep the memories mine. These really are the days of our lives—thanks for being here and checking out some of my favorite things.</p>
         <ul class="dkh-library__list dkh-library__list--plain">
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/1.webp">Spontaneous rainbows in Hawai'i</span>
+            <span class="dkh-library__by">~2008– / Hawai'i, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/2.webp">Knight Inlet 10:00 PM sunset</span>
+            <span class="dkh-library__by">Jul 2018 / British Columbia, Canada</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/3.webp">YVR window seat sunrise</span>
+            <span class="dkh-library__by">Oct 2019 / British Columbia, Canada</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/4.webp">Maunawili sunrises</span>
+            <span class="dkh-library__by">Fall 2019– / Hawai'i, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/5.webp">Kauai sunset</span>
+            <span class="dkh-library__by">Dec 2021 / Hawai'i, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/6.webp">Anchorage aurora borealis</span>
+            <span class="dkh-library__by">Mar 2022 / Alaska, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/7.webp">Totsuka scarlet sunset</span>
+            <span class="dkh-library__by">Jun 2022 / Yokohama, Japan</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/8.webp">Christ Church sunset</span>
+            <span class="dkh-library__by">Oct 2022 / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/9.webp">South Park lie-down sunset</span>
+            <span class="dkh-library__by">Feb 2023 / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/10.webp">Jesus College staircase 18 sunrise</span>
+            <span class="dkh-library__by">May 2023 / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/11.webp">Kauai Milky Way</span>
+            <span class="dkh-library__by">Aug 2023 / Hawai'i, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/12.webp">Waimea Canyon hike sunset</span>
+            <span class="dkh-library__by">Aug 2023 / Hawai'i, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/13.webp">LAX T4 lounge sunset</span>
+            <span class="dkh-library__by">Jan 2024 / California, USA</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/14.webp">Tromsø skyline</span>
+            <span class="dkh-library__by">Mar 2024 / Troms, Norway</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/15.webp">Oxford X8.7 and X9.0 aurora</span>
+            <span class="dkh-library__by">May & Oct 2024 / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/16.webp">Hangang Park picnic sunset</span>
+            <span class="dkh-library__by">Jun 2024 / Seoul, ROK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/17.webp">Piazzale Michelangelo sunset</span>
+            <span class="dkh-library__by">Nov 2024 / Tuscany, Italy</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/18.webp">Antarctica midnight sunset</span>
+            <span class="dkh-library__by">Dec 2025 / Neumayer Channel, Antarctica</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/19.webp">Totsuka Fuji sunset</span>
+            <span class="dkh-library__by">Jan 2026 / Yokohama, Japan</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/20.webp">Port Meadow sunsets, reprise</span>
+            <span class="dkh-library__by">Feb & May 2026 / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/21.webp">Broad Street rainbow</span>
+            <span class="dkh-library__by">Feb 2026 / Oxfordshire, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/22.webp">Edinburgh sunset</span>
+            <span class="dkh-library__by">Mar 2026 / Edinburgh, UK</span>
+          </li>
+          <li>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/23.webp">Bath Priory post-grad sunset</span>
+            <span class="dkh-library__by">Sep 2026 / Somerset, UK</span>
+          </li>
         </ul>
       </details>
     </div>
