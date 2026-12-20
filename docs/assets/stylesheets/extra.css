@@ -756,8 +756,9 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
    conic-gradient traced as a thin RING around the pill's outline rather than a filled halo behind
    it — the mask (two layers, one inset by `padding`, XORed via mask-composite:exclude) is what
    keeps only that ring-width band visible instead of the whole gradient disc. Reads as a shifting
-   rainbow catching the edge of frosted glass, in the spirit of iOS's "Liquid Glass" specular
-   highlights, without the heavier filled-glow version's visual weight.
+   light catching the edge of frosted glass, in the spirit of iOS's "Liquid Glass" specular
+   highlights, without the heavier filled-glow version's visual weight. Colours come from
+   --dkh-prism-stops; see the "Prism palette" block below.
    @property registers the angle as an animatable <angle> — plain custom properties don't
    interpolate, so without it the gradient would just jump between keyframes instead of sweeping
    smoothly. */
@@ -766,6 +767,39 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
   inherits: false;
   initial-value: 0deg;
 }
+
+/* --- Prism palette --------------------------------------------------------------------------
+   The ring's colours live in one custom property, kept separate from the spin, ring width, mask
+   and blur below, so a future change of look only touches this one line. Custom properties are
+   substituted as raw token streams, so a comma-separated stop list expands correctly inside
+   conic-gradient().
+
+   Currently "sunset": hot pink through coral and gold, closing on a dusk violet. That violet is
+   load-bearing, not decoration — an all-warm list reads as a static orange ring, because
+   neighbouring stops barely differ and the rotation stops being legible.
+
+   First and last colour are the same ON PURPOSE: the gradient wraps at 360deg, so a mismatched
+   pair shows a hard seam rotating around the pill.
+
+   Other palettes built on 2026-12-19, kept in case of a change of mind — drop any one of these
+   into --dkh-prism-stops to switch:
+     rainbow (the original)
+       #ff5f6d, #ffc371, #a8ff78, #47e0a0, #4facfe, #a78bfa, #ff5f6d
+     ember (deep red to gold and back, no cool stop — more monochrome, so it shimmers less but
+       reads as fire rather than as a generic prism)
+       #8e1b3a, #d7263d, #ff6b35, #ffb627, #ff6b35, #d7263d, #8e1b3a
+     dusk (navy and violet lifting to pink)
+       #1b2a6b, #4b3f9e, #8e5ad6, #d957a8, #ff8fab, #5b4b9e, #1b2a6b
+     aurora (cool counterpart, closest to the dark-mode background)
+       #00c9a7, #3edbf0, #4facfe, #845ec2, #b39cd0, #00f5d4, #00c9a7 */
+:root {
+  --dkh-prism-stops: #ff4d6d, #ff7b54, #ffb26b, #ffd56b, #ff9a8b, #c56cd6, #ff4d6d;
+}
+
+/* Ring only — the pill interior stays transparent. Tried matching the 8% interior shading of a
+   direct :hover here (so hovering the hero "here" link would look exactly like hovering the nav
+   item) and reverted it on 2026-12-19: the fill competed with the ring rather than supporting it.
+   `opacity: 1` still lifts the label out of the nav's resting 0.7. */
 .dkh-nav__link.dkh-prism {
   opacity: 1;
 }
@@ -776,16 +810,7 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
   z-index: -1;
   padding: 3px;
   border-radius: inherit;
-  background: conic-gradient(
-    from var(--dkh-prism-angle),
-    #ff5f6d,
-    #ffc371,
-    #a8ff78,
-    #47e0a0,
-    #4facfe,
-    #a78bfa,
-    #ff5f6d
-  );
+  background: conic-gradient(from var(--dkh-prism-angle), var(--dkh-prism-stops));
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);

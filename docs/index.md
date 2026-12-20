@@ -2,10 +2,10 @@
 description: David K. Hays
 hide_nav: true
 nav_links:
-  - title: Substack
-    url: https://davidkhays.substack.com/
   - title: Library
     url: library/
+  - title: Substack
+    url: https://davidkhays.substack.com/
   - title: Contact
     url: mailto:hello@davidkhays.com
 ---
@@ -150,8 +150,8 @@ nav_links:
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Packing and moving</span><span>20%</span></div>
-          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 20%;"></div></div>
+          <div class="dkh-goal__label"><span>Packing and moving</span><span>30%</span></div>
+          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 30%;"></div></div>
         </div>
         <div class="dkh-goal">
           <div class="dkh-goal__label"><span>davidkhays.com</span><span>50%</span></div>

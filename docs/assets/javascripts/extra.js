@@ -352,7 +352,7 @@
   var el = document.getElementById("dkh-typed");
   if (!el) return;
 
-  var words = ["scientist.", "storyteller.", "strategist.", "human."];
+  var words = ["neuroscientist.", "storyteller.", "strategist.", "human."];
   var wordIndex = 0;
   var charIndex = 0;
   var deleting = false;

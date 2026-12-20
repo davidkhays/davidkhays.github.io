@@ -32,8 +32,9 @@
 
     Paired with `nav_links` (title + url pairs, also front matter), the page instead shows that
     hand-picked short list in place of the site's full nav — which is how docs/index.md and
-    docs/library.md surface only Substack/Library/Contact while mkdocs.yml's nav still carries entries
-    for pages that don't exist yet (about.md, gallery.md, store.md). It behaves exactly like the
+    docs/library.md surface only Library/Substack/Contact. (They now match mkdocs.yml's own nav,
+    which is no longer a superset — the planned-but-unwritten pages were removed from it, since the
+    fallback below was putting them in the 404 page's nav.) It behaves exactly like the
     normal nav: the condensed pill on desktop, the hamburger/drawer below 960px —
     overrides/partials/nav.html reads the same `nav_links` so the drawer lists those entries too. -#}
 {% set hide_nav = page.meta and page.meta.hide_nav %}

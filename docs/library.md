@@ -3,10 +3,10 @@ title: Library
 description: A collection of some of my favorite things.
 hide_nav: true
 nav_links:
-  - title: Substack
-    url: https://davidkhays.substack.com/
   - title: Library
     url: ../library/
+  - title: Substack
+    url: https://davidkhays.substack.com/
   - title: Contact
     url: mailto:hello@davidkhays.com
 ---
@@ -32,10 +32,10 @@ nav_links:
 
 <article class="dkh-post dkh-library">
   <h1 class="dkh-post__title">Library</h1>
-  <p class="dkh-post__subtitle">A collection of some things I've enjoyed, from my early years to now. Inclusion &ne; blanket endorsement.</p>
+  <p class="dkh-post__subtitle">A collection of some of my favorite things, from my early years to now. Inclusion &ne; blanket endorsement.</p>
 
   <details class="dkh-library__group">
-    <summary class="dkh-library__summary">Written</summary>
+    <summary class="dkh-library__summary">Written Media</summary>
     <div class="dkh-library__body">
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Quotes &amp; Phrases</summary>

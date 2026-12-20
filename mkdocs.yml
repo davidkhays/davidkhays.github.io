@@ -22,11 +22,13 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: FIAT LUX
+# Only pages that actually exist. About, Gallery and Store are still planned (see SITEMAP.md) but
+# listing them here before they're written made every build emit a "not found in the documentation
+# files" warning, and put dead entries in the nav of any page without its own `nav_links` front
+# matter — in practice the 404 page, which was advertising three pages that don't exist. Add each
+# one back here when its .md lands. Order matches the nav_links in index.md and library.md.
 nav:
   - Home: index.md
-  - About: about.md
-  - Gallery: gallery.md
-  - Substack: https://davidkhays.substack.com/
   - Library: library.md
-  - Store: store.md
+  - Substack: https://davidkhays.substack.com/
   - Contact: mailto:hello@davidkhays.com
