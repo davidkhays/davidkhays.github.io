@@ -51,8 +51,11 @@
   {#- Googlebot-Image must be able to CRAWL the favicon, and Google's supported formats are BMP,
       GIF, ICO, PNG, JPEG, PPM and TIFF — SVG is not on that list. A `data:` URI satisfies neither,
       which is why search results showed the default grey globe while this was an inline SVG emoji.
-      This is the same ✏️ glyph rendered to a real transparent PNG; see CLAUDE.md for how to
-      regenerate it if the emoji ever changes. -#}
+      This is the 🌌 glyph rendered to a real transparent PNG. It needs no coloured tile behind
+      it — the glyph is 66% dark with its own light frame, so it holds an edge at 16px on both a
+      light and a dark tab strip. (A pale emoji would not; see CLAUDE.md, which has the tone check
+      and the tile recipe for that case.) Keep this URL stable — Google wants one favicon per
+      hostname at an unchanging address, so replace the file in place rather than renaming it. -#}
   <link rel="icon" href="{{ 'assets/images/favicon.png' | url }}">
   <meta name="generator" content="mkdocs-{{ mkdocs_version }}, mkdocs-material-9.7.7">
 {% endblock %}
