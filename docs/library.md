@@ -626,48 +626,31 @@ nav_links:
     <summary class="dkh-library__summary">Visual Art &amp; Architecture</summary>
     <div class="dkh-library__body">
       <p class="dkh-library__bodynote">In approximate autobiographical order.</p>
-      <!-- Artwork hover previews: each title below carries data-img, pointing at a 480px WebP in
+      <!-- Artwork hover previews: each title carries data-img pointing at a 480px WebP in
            docs/assets/images/artwork/ (~520 KB for all fourteen). extra.js shows them on hover on
            desktop and on tap on touch devices; extra.css styles the panel.
 
            The twelve paintings are public-domain scans from Wikimedia Commons (the painters are
-           long out of copyright, and a faithful photograph of a 2D public-domain work carries no
-           new copyright in the US), lifted slightly in brightness and saturation on import. The
-           two sculptures are David's own photographs, so neither needs attribution; the boar
-           carries data-caption to say which casting it shows, since the entry's grey text
-           describes Tacca's original rather than the Ashmolean replica in the picture.
+           long out of copyright, and a faithful photograph of a flat public-domain work carries no
+           new copyright in the US). The two sculptures are my own photographs. The boar carries
+           data-caption to name the casting shown, since the entry's grey text describes Tacca's
+           original rather than the Ashmolean replica in the picture. Per-image colour grading and
+           the one wide-gamut source are covered in my notes.
 
-             sunflowers          Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg   PD
-             starry-rhone        Starry Night Over the Rhone.jpg                                     PD
-             school-of-athens    "The School of Athens" by Raffaello Sanzio da Urbino.jpg            PD
-             callum              Callum - John Emms - National Galleries of Scotland.jpg             PD
-             david               David's own photograph, Galleria dell'Accademia              no attribution needed
-             porcellino          David's own photograph of the Ashmolean's cast             no attribution needed
-             wandering-shadows   Peter Graham - Wandering Shadows - Google Art Project.jpg           PD
-             thames              Claude Monet - The Thames below Westminster.jpg                     PD
-             the-swing           Fragonard, The Swing.jpg                                            PD
-                                 ^ the ONLY wide-gamut source here: Adobe RGB (1998), not sRGB.
-                                   Rebuilt 2026-12-19 with `sips --matchTo sRGB` BEFORE the lift;
-                                   previously its Adobe RGB numbers were read as sRGB, which cost
-                                   ~24% saturation and looked visibly dull. See my notes.
-             wheatfield          Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg   PD
-             impression-sunrise  Claude Monet, Impression, soleil levant.jpg                         PD
-                                 ^ NOT the standard import lift. Rebuilt 2026-12-19 at David's
-                                   request with a stronger lift and a pink/purple cast, to match
-                                   how the canvas reads at the Marmottan rather than the cool,
-                                   teal-leaning Commons scan:
-                                     eq=brightness=0.110:saturation=1.300
-                                     colorchannelmixer=rr=1.08:gg=0.96:bb=1.10
-             bras-de-seine       Monet - Wildenstein 1996, 1008.png                                  PD
-                                 ^ the only Commons image of this canvas is the Wildenstein
-                                   catalogue plate, 438x300 — too small to scale up to 480, so it
-                                   ships at native size. Still ~1.7x the 260px display size.
-                                   Also NOT the standard import lift: the plate is a flat scan of a
-                                   book page, so at David's request it gets a stronger, warmer one:
-                                     eq=brightness=0.105:saturation=1.400
-                                     colorchannelmixer=rr=1.05:gg=1.00:bb=0.955
-             jardin-giverny      Monet - Monets Garten in Giverny.jpg                                PD
-             parlement-brouillard  London, the Houses of Parliament, Sunlight Opening in Fog, by Claude Monet.jpg   PD
+             sunflowers            Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg
+             starry-rhone          Starry Night Over the Rhone.jpg
+             school-of-athens      "The School of Athens" by Raffaello Sanzio da Urbino.jpg
+             callum                Callum - John Emms - National Galleries of Scotland.jpg
+             david                 my own photograph, Galleria dell'Accademia
+             porcellino            my own photograph of the Ashmolean's cast
+             wandering-shadows     Peter Graham - Wandering Shadows - Google Art Project.jpg
+             thames                Claude Monet - The Thames below Westminster.jpg
+             the-swing             Fragonard, The Swing.jpg
+             wheatfield            Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg
+             impression-sunrise    Claude Monet, Impression, soleil levant.jpg
+             bras-de-seine         Monet - Wildenstein 1996, 1008.png  (catalogue plate, 438x300 native)
+             jardin-giverny        Monet - Monets Garten in Giverny.jpg
+             parlement-brouillard  London, the Houses of Parliament, Sunlight Opening in Fog, by Claude Monet.jpg
       -->
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Artwork</summary>
