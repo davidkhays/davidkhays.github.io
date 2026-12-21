@@ -357,6 +357,15 @@
   var charIndex = 0;
   var deleting = false;
 
+  // The first word ships in the HTML itself, so search engines, link previews and visitors
+  // without JavaScript read a complete sentence instead of "I'm David, a I spent...". When it's
+  // already there, start as if it had just finished typing: hold it, then delete and cycle.
+  var startsTyped = el.textContent === words[0];
+  if (startsTyped) {
+    charIndex = words[0].length;
+    deleting = true;
+  }
+
   var TYPE_SPEED = 60;
   var BACK_SPEED = 60;
   var BACK_DELAY = 2000;
@@ -385,7 +394,7 @@
     }
   }
 
-  setTimeout(tick, START_DELAY);
+  setTimeout(tick, startsTyped ? BACK_DELAY : START_DELAY);
 })();
 
 // Hero "here" links -> matching nav pill item: hovering a "here" link in the hero paragraph glows

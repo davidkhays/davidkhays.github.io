@@ -651,11 +651,17 @@ body[data-md-color-scheme="slate"] .dkh-aurora-bg {
 .dkh-logo-swap__hover {
   opacity: 0;
 }
-.md-header__button.md-logo:hover .dkh-logo-swap__base {
-  opacity: 0;
-}
-.md-header__button.md-logo:hover .dkh-logo-swap__hover {
-  opacity: 1;
+/* Hover swap on real-hover devices only. On a phone, iOS Safari treats a tap on a link whose
+   :hover changes what's visible as "show the hover state" and holds the click back, so the face
+   blinked on the first tap and only went home on the second. Touch devices still get the
+   automatic blink below; they just don't get a hover state they can't use. */
+@media (hover: hover) {
+  .md-header__button.md-logo:hover .dkh-logo-swap__base {
+    opacity: 0;
+  }
+  .md-header__button.md-logo:hover .dkh-logo-swap__hover {
+    opacity: 1;
+  }
 }
 /* Periodic auto-blink (extra.js toggles .dkh-blink on a timer). Unlike hover, this does NOT reuse
    the crossfade transition above — eyes-open.svg and eyes-closed.svg aren't pixel-registered with
