@@ -258,6 +258,14 @@ nav_links:
         <summary class="dkh-library__subsummary">Songs</summary>
         <ul class="dkh-library__list">
           <li>
+            <a href="https://open.spotify.com/track/1xugsCboIm1yILqpLvH9aD" target="_blank" rel="noopener noreferrer">You Raise Me Up</a> <a href="https://music.apple.com/us/album/you-raise-me-up/988096948?i=988100220" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/1xugsCboIm1yILqpLvH9aD" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">Josh Groban</span>
+          </li>
+          <li>
+            <a href="https://open.spotify.com/track/4b8BOOFTS7SGOmCeqCnX1M" target="_blank" rel="noopener noreferrer">Colors / Dance</a> <a href="https://music.apple.com/us/album/colors-dance/1491066660?i=1491066661" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/4b8BOOFTS7SGOmCeqCnX1M" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">George Winston</span>
+          </li>
+          <li>
             <a href="https://open.spotify.com/track/1LmN9SSHISbtp9LoaR5ZVJ" target="_blank" rel="noopener noreferrer">Payphone</a> <a href="https://music.apple.com/us/album/payphone-feat-wiz-khalifa/1422675688?i=1422675690" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/1LmN9SSHISbtp9LoaR5ZVJ" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Maroon 5</span>
             <span class="dkh-library__note">Defining song of my fourth grade class trip.</span>
@@ -305,6 +313,10 @@ nav_links:
             <a href="https://open.spotify.com/track/6Nle9hKrkL1wQpwNfEkxjh" target="_blank" rel="noopener noreferrer">Chanel</a> <a href="https://music.apple.com/us/album/chanel/1214557444?i=1214557446" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6Nle9hKrkL1wQpwNfEkxjh" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
             <span class="dkh-library__by">Frank Ocean</span>
             <span class="dkh-library__note">I listened to this song a lot as I was starting college.</span>
+          </li>
+          <li>
+            <a href="https://open.spotify.com/track/6Y2ID5LrizFmT8FL0BQEgG" target="_blank" rel="noopener noreferrer">Un Sospiro</a> <a href="https://music.apple.com/us/album/3-%C3%A9tudes-de-concert-s-144-no-3-un-sospiro-allegro-affettuoso/1440779332?i=1440781137" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/6Y2ID5LrizFmT8FL0BQEgG" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
+            <span class="dkh-library__by">Franz Liszt, performed by Daniil Trifonov</span>
           </li>
           <li>
             <a href="https://open.spotify.com/track/1EAZ0APxPiVuzDb7R5TfVI" target="_blank" rel="noopener noreferrer">Conversations with my Wife</a> <a href="https://music.apple.com/us/album/conversations-with-my-wife/1440100986?i=1440101092" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Music"><img src="../assets/icons/apple-music.svg" alt="Apple Music"></a> <a href="https://open.spotify.com/track/1EAZ0APxPiVuzDb7R5TfVI" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
