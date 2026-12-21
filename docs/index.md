@@ -171,6 +171,10 @@ nav_links:
           <div class="dkh-countdown__label">Home(coming/lessness) ✈️</div>
           <div class="dkh-countdown__value">—</div>
         </div>
+        <div class="dkh-countdown" data-target="2027-12-08T00:00:00-03:00">
+          <div class="dkh-countdown__label">Encore? ❄️</div>
+          <div class="dkh-countdown__value">—</div>
+        </div>
       </div>
     </div>
 
