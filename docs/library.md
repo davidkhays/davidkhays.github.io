@@ -649,7 +649,7 @@ nav_links:
                                  ^ the ONLY wide-gamut source here: Adobe RGB (1998), not sRGB.
                                    Rebuilt 2026-12-19 with `sips --matchTo sRGB` BEFORE the lift;
                                    previously its Adobe RGB numbers were read as sRGB, which cost
-                                   ~24% saturation and looked visibly dull. See CLAUDE.md.
+                                   ~24% saturation and looked visibly dull. See my notes.
              wheatfield          Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg   PD
              impression-sunrise  Claude Monet, Impression, soleil levant.jpg                         PD
                                  ^ NOT the standard import lift. Rebuilt 2026-12-19 at David's

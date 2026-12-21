@@ -2,8 +2,12 @@ venv/
 site/
 .DS_Store
 
-# Notes for Claude Code and for me — kept on disk so Claude still reads them (CLAUDE.md is
-# loaded automatically from the project root), but never committed to this public repo.
+# Working notes and tooling config. These live on disk but are deliberately never committed to
+# this public repo — they're my own notes, not part of the site.
+# Note the lowercase filenames: these patterns are case-sensitive, and an earlier uppercase
+# pattern silently failed to match cacaofarm.md, which is how that file ended up committed.
 CLAUDE.md
 SITEMAP.md
 CACAOFARM.md
+cacaofarm.md
+.claude/
