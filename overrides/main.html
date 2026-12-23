@@ -60,6 +60,18 @@
   <meta name="generator" content="mkdocs-{{ mkdocs_version }}, mkdocs-material-9.7.7">
 {% endblock %}
 
+{#- Same logic as base.html's htmltitle block, with " | " as the separator instead of " - ".
+    The homepage stays as just the site name. -#}
+{% block htmltitle %}
+  {% if page.meta and page.meta.title %}
+    <title>{{ page.meta.title }} | {{ config.site_name }}</title>
+  {% elif page.title and not page.is_homepage %}
+    <title>{{ page.title | striptags }} | {{ config.site_name }}</title>
+  {% else %}
+    <title>{{ config.site_name }}</title>
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
