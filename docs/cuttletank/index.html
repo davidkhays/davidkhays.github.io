@@ -113,8 +113,8 @@ p{margin:0}.s{color:var(--soft)}#note:empty{display:none}
 .cue{display:flex;align-items:center;gap:.5rem}.cue select{flex:none;width:4.4rem;padding-left:.9rem;font:1.5rem/1 Menlo,"DejaVu Sans Mono","Segoe UI Symbol","Apple Symbols",sans-serif}
 .cue button{flex:1;padding:0}.cue label.c{margin-left:.5rem}label.c:has(input:disabled){color:var(--off);cursor:default}input:disabled{opacity:.45}
 #phone{display:none}
-/* Phones only (touch, portrait or landscape): a short hint instead of the View and Clip controls. Requiring a coarse pointer keeps narrow desktop windows unchanged. */
-@media(pointer:coarse) and (max-width:600px),(pointer:coarse) and (max-height:500px){#under{display:none}#phone{display:block;grid-column:1/-1}}
+/* Phones only (touch, portrait or landscape): a short hint instead of the live caption and the View and Clip controls. Requiring a coarse pointer keeps narrow desktop windows unchanged. */
+@media(pointer:coarse) and (max-width:600px),(pointer:coarse) and (max-height:500px){#under,#status{display:none}#phone{display:block}#panel>h2{margin-bottom:-14px}}
 </style>
 </head>
 <body>
@@ -123,6 +123,7 @@ p{margin:0}.s{color:var(--soft)}#note:empty{display:none}
 <h1>Classical conditioning and visual discrimination in <i>Sepia officinalis</i></h1>
 <div id="stage"><canvas id="view" width="1280" height="720" aria-label="3D view of the tank. Drag to look around, scroll to zoom."></canvas><p id="load" role="status">Loading the cuttlefish</p></div>
 <p id="status" role="status">Resting, fins rippling.</p>
+<p class="s" id="phone">Drag to look around, pinch to zoom. Best on a laptop or desktop, with more controls.</p>
 <div id="under">
 <div id="cams"><h2>View</h2>
 <div class="row" id="views" role="group" aria-label="Camera"></div>
@@ -150,7 +151,6 @@ q.addEventListener('change',show);new MutationObserver(show).observe(r,{attribut
 <fieldset class="in" id="setLights"><legend>Room lights</legend><button type="button" id="lightsOn">On</button><button type="button" id="lightsOff">Off</button></fieldset>
 <fieldset class="in" id="setSkin"><legend>Cuttlefish</legend><button type="button" id="light">Light</button><button type="button" id="dark">Dark</button></fieldset></div>
 </div>
-<p class="s" id="phone">Drag to look around, pinch to zoom. Best on a laptop or desktop, with more viewing and clipping options.</p>
 </main>
 <script>
 {const f=t=>{if(document.body.classList.contains('ready'))return;const l=document.getElementById('load');l.hidden=false;l.textContent=t};
