@@ -18,12 +18,12 @@ nav_links:
     <li>
       <a href="https://example.com">Title</a>
       <span class="dkh-library__by">Creator</span>
-      <span class="dkh-library__note">One sentence on why it's here.</span>
+      <span class="dkh-library__note">One sentence on why it’s here.</span>
     </li>
 
   - No link yet? Drop the <a> and just write the title as plain text.
   - No creator or no note? Delete that whole <span> line.
-  - Keep notes to one sentence — they're styled as a quiet aside under the title, not a review.
+  - Keep notes to one sentence — they’re styled as a quiet aside under the title, not a review.
   - Write & as &amp; in any text or URL, otherwise the HTML is invalid.
   - To add a new sub-list, copy an <h3> + <ul> pair. To add a whole new collapsible section,
     copy a <details> block. Sections are closed by default; add the word `open` inside the
@@ -203,7 +203,7 @@ nav_links:
           <li>
             <a href="https://youtu.be/x34en59iSWc" target="_blank" rel="noopener noreferrer">Live @ Cove City (Full Concert)</a> <a href="https://youtu.be/x34en59iSWc" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
             <span class="dkh-library__by">Jon Bellion</span>
-            <span class="dkh-library__note">I've watched this video probably over a dozen times...</span>
+            <span class="dkh-library__note">I’ve watched this video probably over a dozen times...</span>
           </li>
           <li>
             <a href="https://youtu.be/yzInC0lHIMM" target="_blank" rel="noopener noreferrer">One Night in Rome, Italy (Full Concert)</a> <a href="https://youtu.be/yzInC0lHIMM" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
@@ -464,7 +464,7 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer">The Joe Rogan Experience</a> <a href="https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a> <a href="https://www.youtube.com/@joerogan" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>
-            <span class="dkh-library__note">The vast majority of episodes aren’t for me, but I appreciate the insight into important guests' thinking (and more candid personalities) afforded by long, unstructured conversations with the ever-curious Rogan.</span>
+            <span class="dkh-library__note">The vast majority of episodes aren’t for me, but I appreciate the insight into important guests’ thinking (and more candid personalities) afforded by long, unstructured conversations with the ever-curious Rogan.</span>
           </li>
           <li>
             <a href="https://open.spotify.com/show/4fm93OGs4upQbKv8hngvmH" target="_blank" rel="noopener noreferrer">All There Is with Anderson Cooper</a> <a href="https://podcasts.apple.com/us/podcast/all-there-is-with-anderson-cooper/id1643163707" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Apple Podcasts"><img src="../assets/icons/apple-podcasts.svg" alt="Apple Podcasts"></a> <a href="https://open.spotify.com/show/4fm93OGs4upQbKv8hngvmH" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="Spotify"><img src="../assets/icons/spotify.svg" alt="Spotify"></a>
@@ -539,7 +539,7 @@ nav_links:
           <li>
             Suits
             <span class="dkh-library__by">2011–2019</span>
-            <span class="dkh-library__note">Started with the first couple of seasons back in Hawai'i (with friends on Kauai), with on-and-off viewing since.</span>
+            <span class="dkh-library__note">Started with the first couple of seasons back in Hawaiʻi (with friends on Kauai), with on-and-off viewing since.</span>
           </li>
           <li>
             Severance
@@ -645,7 +645,7 @@ nav_links:
            The twelve paintings are public-domain scans from Wikimedia Commons (the painters are
            long out of copyright, and a faithful photograph of a flat public-domain work carries no
            new copyright in the US). The two sculptures are my own photographs. The boar carries
-           data-caption to name the casting shown, since the entry's grey text describes Tacca's
+           data-caption to name the casting shown, since the entry’s grey text describes Tacca’s
            original rather than the Ashmolean replica in the picture. Per-image colour grading and
            the one wide-gamut source are covered in my notes.
 
@@ -653,8 +653,8 @@ nav_links:
              starry-rhone          Starry Night Over the Rhone.jpg
              school-of-athens      "The School of Athens" by Raffaello Sanzio da Urbino.jpg
              callum                Callum - John Emms - National Galleries of Scotland.jpg
-             david                 my own photograph, Galleria dell'Accademia
-             porcellino            my own photograph of the Ashmolean's cast
+             david                 my own photograph, Galleria dell’Accademia
+             porcellino            my own photograph of the Ashmolean’s cast
              wandering-shadows     Peter Graham - Wandering Shadows - Google Art Project.jpg
              thames                Claude Monet - The Thames below Westminster.jpg
              the-swing             Fragonard, The Swing.jpg
@@ -768,7 +768,7 @@ nav_links:
         <ul class="dkh-library__list">
           <li>
             <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer">The Liljestrand House</a> <a href="https://www.liljestrandhouse.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Vladimir Ossipoff / Hawai'i, USA</span>
+            <span class="dkh-library__by">Vladimir Ossipoff / Hawaiʻi, USA</span>
             <span class="dkh-library__note">The Liljestrand Foundation kindly allowed me to film my valedictorian speech at this property.</span>
           </li>
           <li>
@@ -856,7 +856,7 @@ nav_links:
           </li>
           <li>
             Rice
-            <span class="dkh-library__note">With every meal (plain, or topped with furikake or umeboshi) and in almost every form, including onigiri. Also, rice products like mochi and dango (although my favorite, warabi mochi, isn't rice-based).</span>
+            <span class="dkh-library__note">With every meal (plain, or topped with furikake or umeboshi) and in almost every form, including onigiri. Also, rice products like mochi and dango (although my favorite, warabi mochi, isn’t rice-based).</span>
           </li>
           <li>
             Canelé
@@ -872,7 +872,7 @@ nav_links:
           </li>
           <li>
             Sushi and poké
-            <span class="dkh-library__note">Poké in Hawai'i, not the slop they call poké in the UK…</span>
+            <span class="dkh-library__note">Poké in Hawaiʻi, not the slop they call poké in the UK…</span>
           </li>
           <li>
             Pizza
@@ -880,7 +880,7 @@ nav_links:
           </li>
           <li>
             Hot cinnamon roll
-            <span class="dkh-library__note">My original favorite was from <a href="https://cinnamons808.com/" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Cinnamon's Restaurant</a> in Kailua, but I’ve since found that microwaving Whole Foods’ cinnamon rolls—or even baking my own (with some help)—can be as good or better.</span>
+            <span class="dkh-library__note">My original favorite was from <a href="https://cinnamons808.com/" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">Cinnamon’s Restaurant</a> in Kailua, but I’ve since found that microwaving Whole Foods’ cinnamon rolls—or even baking my own (with some help)—can be as good or better.</span>
           </li>
           <li>
             Baked mac and cheese
@@ -949,7 +949,7 @@ nav_links:
           </li>
           <li>
             Nanko-ume syrup + sparkling water
-            <span class="dkh-library__note">2:1 ratio; mix and serve on the rocks. I also used to do a similar thing with Welch's grape juice, part-frozen and shaken.</span>
+            <span class="dkh-library__note">2:1 ratio; mix and serve on the rocks. I also used to do a similar thing with Welch’s grape juice, part-frozen and shaken.</span>
           </li>
           <li>
             Guaraná Antarctica
@@ -1110,7 +1110,7 @@ nav_links:
           </li>
           <li>
             Head Soccer
-            <span class="dkh-library__note">I think I unlocked all the characters in elementary school, but I later lost my progress on a new device; in Hawai'i, my friend Sasha (who had strict screen time limits) gradually brought me back to my old prowess on my phone.</span>
+            <span class="dkh-library__note">I think I unlocked all the characters in elementary school, but I later lost my progress on a new device; in Hawaiʻi, my friend Sasha (who had strict screen time limits) gradually brought me back to my old prowess on my phone.</span>
           </li>
           <li>
             Hungry Shark
@@ -1190,7 +1190,7 @@ nav_links:
           </li>
           <li>
             <a href="https://www.bishopmuseum.org/" target="_blank" rel="noopener noreferrer">Bishop Museum</a> <a href="https://www.bishopmuseum.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Hawai'i, USA</span>
+            <span class="dkh-library__by">Hawaiʻi, USA</span>
           </li>
           <li>
             <a href="https://www.ashmolean.org/" target="_blank" rel="noopener noreferrer">Ashmolean Museum</a> <a href="https://www.ashmolean.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1218,7 +1218,7 @@ nav_links:
           </li>
           <li>
             <a href="https://shangrilahawaii.org/" target="_blank" rel="noopener noreferrer">Shangri La Museum of Islamic Art, Culture &amp; Design</a> <a href="https://shangrilahawaii.org/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Hawai'i, USA</span>
+            <span class="dkh-library__by">Hawaiʻi, USA</span>
           </li>
         </ul>
       </details>
@@ -1246,8 +1246,8 @@ nav_links:
             <span class="dkh-library__note">Our first trip here (I think in 2014?) became some of the best days of my life. Now without pandas, I’m not sure if it’ll survive—but I really loved this place.</span>
           </li>
           <li>
-            <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer">Ho'omaluhia Botanical Gardens</a> <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Hawai'i, USA</span>
+            <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer">Hoʻomaluhia Botanical Gardens</a> <a href="https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hoomaluhia-botanical-garden/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Hawaiʻi, USA</span>
             <span class="dkh-library__note">I’ve enjoyed many a family walkabout, catch-and-release fish, hike, and Boy Scout camping trip here.</span>
           </li>
           <li>
@@ -1276,7 +1276,7 @@ nav_links:
           <li>
             <a href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener noreferrer">St. James’s Park</a> <a href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">London, UK</span>
-            <span class="dkh-library__note">Great for birding, including sightings of the (Hawaiian) <a href="https://www.wwt.org.uk/wetland-centres/slimbridge/news/scott-house-spotlight-the-first-slimbridge-nenes" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">nēnē geese</a>. When my dad and I first saw one here in July 2023, we thought our eyes were deceiving us. My latest visit in November 2026 confirmed they're still around!</span>
+            <span class="dkh-library__note">Great for birding, including sightings of the (Hawaiian) <a href="https://www.wwt.org.uk/wetland-centres/slimbridge/news/scott-house-spotlight-the-first-slimbridge-nenes" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">nēnē geese</a>. When my dad and I first saw one here in July 2023, we thought our eyes were deceiving us. My latest visit in November 2026 confirmed they’re still around!</span>
           </li>
           <li>
             <a href="https://en.wikipedia.org/wiki/Headington_Hill_Park" target="_blank" rel="noopener noreferrer">Headington Hill Park</a> <a href="https://en.wikipedia.org/wiki/Headington_Hill_Park" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
@@ -1318,7 +1318,7 @@ nav_links:
           </li>
           <li>
             Giant panda &amp; red pandas
-            <span class="dkh-library__note">They're not at all taxonomically related, but they're both adorable longtime favorites.</span>
+            <span class="dkh-library__note">They’re not at all taxonomically related, but they’re both adorable longtime favorites.</span>
           </li>
           <li>
             Marsupials
@@ -1400,8 +1400,8 @@ nav_links:
         <p class="dkh-library__subnote">Finally, some of my most cherished skies over the last decade or so. I’ll withhold their stories for now, to keep the memories mine. These really are the days of our lives—thanks for being here and checking out some of my favorite things. (:</p>
         <ul class="dkh-library__list dkh-library__list--plain">
           <li>
-            <span class="dkh-artpreview" data-img="../assets/images/skies/1.webp">Spontaneous rainbows in Hawai'i</span>
-            <span class="dkh-library__by">~2008– / Hawai'i, USA</span>
+            <span class="dkh-artpreview" data-img="../assets/images/skies/1.webp">Spontaneous rainbows in Hawaiʻi</span>
+            <span class="dkh-library__by">~2008– / Hawaiʻi, USA</span>
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/2.webp">Knight Inlet 10:00 PM sunset</span>
@@ -1413,11 +1413,11 @@ nav_links:
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/4.webp">Maunawili sunrises</span>
-            <span class="dkh-library__by">Fall 2019– / Hawai'i, USA</span>
+            <span class="dkh-library__by">Fall 2019– / Hawaiʻi, USA</span>
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/5.webp">Kauai sunset</span>
-            <span class="dkh-library__by">Dec 2021 / Hawai'i, USA</span>
+            <span class="dkh-library__by">Dec 2021 / Hawaiʻi, USA</span>
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/6.webp">Anchorage aurora borealis</span>
@@ -1441,11 +1441,11 @@ nav_links:
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/11.webp">Kauai Milky Way</span>
-            <span class="dkh-library__by">Aug 2023 / Hawai'i, USA</span>
+            <span class="dkh-library__by">Aug 2023 / Hawaiʻi, USA</span>
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/12.webp">Waimea Canyon hike sunset</span>
-            <span class="dkh-library__by">Aug 2023 / Hawai'i, USA</span>
+            <span class="dkh-library__by">Aug 2023 / Hawaiʻi, USA</span>
           </li>
           <li>
             <span class="dkh-artpreview" data-img="../assets/images/skies/13.webp">LAX T4 lounge sunset</span>

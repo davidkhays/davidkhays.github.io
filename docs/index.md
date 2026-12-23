@@ -11,10 +11,10 @@ nav_links:
 ---
 
 <section class="dkh-hero">
-  <h1 class="dkh-hero__heading">Hi! I'm David, a <span id="dkh-typed" class="dkh-hero__typed">neuroscientist.</span></h1>
+  <h1 class="dkh-hero__heading">Hi! I’m David, a <span id="dkh-typed" class="dkh-hero__typed">neuroscientist.</span></h1>
   <p class="dkh-hero__sub">
-    I spent my formative years in Tokyo, navigated adolescence in Hawai'i, then moved to the UK to study the brain and behavior. I'm interested in all aspects of the human condition, but especially the neurobiology of reward and how it can be usurped—by disease and by design.<br><br>
-    Since completing my Oxford MSci, I've started a Substack called <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-epilogue-wordmark">Epilogue</a>; I hope you'll consider <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">subscribing</a> for updates. Or, reach out directly <a href="mailto:hello@davidkhays.com" target="_blank" rel="noopener noreferrer">here</a>! :)
+    I spent my formative years in Tokyo, navigated adolescence in Hawaiʻi, then moved to the UK to study the brain and behavior. I’m interested in all aspects of the human condition, but especially the neurobiology of reward and how it can be usurped—by disease and by design.<br><br>
+    Since completing my Oxford MSci, I’ve started a Substack called <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-epilogue-wordmark">Epilogue</a>; I hope you’ll consider <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer">subscribing</a> for updates. Or, reach out directly <a href="mailto:hello@davidkhays.com" target="_blank" rel="noopener noreferrer">here</a>! :)
   </p>
 </section>
 
@@ -32,85 +32,85 @@ nav_links:
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/14.webp" alt="">
             </div>
-            <figcaption><strong>Mid Dec '26:</strong> Solo speedrunning La Ville-Lumière at long last.</figcaption>
+            <figcaption><strong>Mid Dec ’26:</strong> Solo speedrunning La Ville-Lumière at long last.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/13.webp" alt="">
             </div>
-            <figcaption><strong>Early Dec '26:</strong> Encoding some final Oxford memories (for now?).</figcaption>
+            <figcaption><strong>Early Dec ’26:</strong> Encoding some final Oxford memories (for now?).</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/12.webp" alt="">
             </div>
-            <figcaption><strong>Late Nov '26:</strong> Moonwalking toward the final approach. <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></figcaption>
+            <figcaption><strong>Late Nov ’26:</strong> Moonwalking toward the final approach. <a href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a></figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/11.webp" alt="">
             </div>
-            <figcaption><strong>Late Nov '26:</strong> Rare focus through a quiet, chilly Thanksgiving.</figcaption>
+            <figcaption><strong>Late Nov ’26:</strong> Rare focus through a quiet, chilly Thanksgiving.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/10.webp" alt="">
             </div>
-            <figcaption><strong>Mid Nov '26:</strong> Transformative serendipity and rainy days.</figcaption>
+            <figcaption><strong>Mid Nov ’26:</strong> Transformative serendipity and rainy days.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/9.webp" alt="">
             </div>
-            <figcaption><strong>Early Nov '26:</strong> Late, frigid nights, steady progress, and decisions.</figcaption>
+            <figcaption><strong>Early Nov ’26:</strong> Late, frigid nights, steady progress, and decisions.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <video src="assets/images/cameraroll/8.mp4" muted loop autoplay playsinline></video>
             </div>
-            <figcaption><strong>Late Oct '26:</strong> More walkabouts for my <a href="https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link">SCN</a> and my mind.</figcaption>
+            <figcaption><strong>Late Oct ’26:</strong> More walkabouts for my <a href="https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link">SCN</a> and my mind.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/7.webp" alt="">
             </div>
-            <figcaption><strong>Late Oct '26:</strong> A fruitful first fossil hunt despite the conditions...</figcaption>
+            <figcaption><strong>Late Oct ’26:</strong> A fruitful first fossil hunt despite the conditions...</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/6.webp" alt="">
             </div>
-            <figcaption><strong>Mid Oct '26:</strong> Rejuvenating walks and talks for the heart and soul.</figcaption>
+            <figcaption><strong>Mid Oct ’26:</strong> Rejuvenating walks and talks for the heart and soul.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/5.webp" alt="">
             </div>
-            <figcaption><strong>Early Oct '26:</strong> Figuring it out, one day and one step at a time.</figcaption>
+            <figcaption><strong>Early Oct ’26:</strong> Figuring it out, one day and one step at a time.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/4.webp" alt="">
             </div>
-            <figcaption><strong>Late Sep '26:</strong> Back to Albion for 22, graduation, and more...</figcaption>
+            <figcaption><strong>Late Sep ’26:</strong> Back to Albion for 22, graduation, and more...</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/3.webp" alt="">
             </div>
-            <figcaption><strong>Mid Sep '26:</strong> Promising (and inspiring?) growth in the nursery.</figcaption>
+            <figcaption><strong>Mid Sep ’26:</strong> Promising (and inspiring?) growth in the nursery.</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/2.webp" alt="">
             </div>
-            <figcaption><strong>Mid Aug '26:</strong> Family time at Winston's beck and <del>ball</del> call...</figcaption>
+            <figcaption><strong>Mid Aug ’26:</strong> Family time at Winston’s beck and <del>ball</del> call...</figcaption>
           </figure>
           <figure class="dkh-box__photo">
             <div class="dkh-box__photo-frame">
               <img src="assets/images/cameraroll/1.webp" alt="">
             </div>
-            <figcaption><strong>Early Aug '26:</strong> <a class="dkh-box__plain-link" href="https://manoachocolate.com/pages/farm-tours" target="_blank" rel="noopener noreferrer">Toured</a> a cacao farm, then started one. <a href="cacaofarm/" class="dkh-box__list-icon-link">📎</a></figcaption>
+            <figcaption><strong>Early Aug ’26:</strong> <a class="dkh-box__plain-link" href="https://manoachocolate.com/pages/farm-tours" target="_blank" rel="noopener noreferrer">Toured</a> a cacao farm, then started one. <a href="cacaofarm/" class="dkh-box__list-icon-link">📎</a></figcaption>
           </figure>
         </div>
       </div>
@@ -131,7 +131,7 @@ nav_links:
 
     <div class="dkh-box__section">
       <div class="dkh-box__subheading">On My Mind</div>
-      <p class="dkh-box__mind">Spending some much-needed time <i>in</i> my mind to regroup and reorient. Re-reading <a href="https://blog.samaltman.com/how-to-be-successful" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link">the best career advice on the internet</a> and reflecting on the pleasure in potential, the shame of being a beginner, and the weirdness and ineffability of nostalgia and regret. I think I'm almost ready.</p>
+      <p class="dkh-box__mind">Gratitude that I can take this time to explore, experiment with, and share the frontier with people I care about. After falling off for a short while, I’m back on the learning horse and in build mode. I’m revitalized, and despite red herrings and regressive generalizations, I’m optimistic about the future. Let’s go.</p>
     </div>
   </div>
 
