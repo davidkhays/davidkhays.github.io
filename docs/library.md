@@ -154,6 +154,11 @@ nav_links:
         <summary class="dkh-library__subsummary">Articles</summary>
         <ul class="dkh-library__list dkh-library__list--plain">
           <li>
+            <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer">Fancy Guinea Pig Wins Big Dog Show, Teaching You Anything Is Possible</a> <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Rebecca Alter</span>
+            <span class="dkh-library__note">Brilliantly hilarious.</span>
+          </li>
+          <li>
             <a href="https://hbr.org/2005/01/managing-oneself" target="_blank" rel="noopener noreferrer">Managing Oneself</a> <a href="https://hbr.org/2005/01/managing-oneself" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
             <span class="dkh-library__by">Peter F. Drucker</span>
             <span class="dkh-library__note">I first read this article in summer 2024 with the intention to implement it at once; I even wrote a summary and an accompanying worksheet. Alas, two years later and I’m only getting started…</span>
@@ -169,9 +174,9 @@ nav_links:
             <span class="dkh-library__note">Great lessons from the scientist behind some of the most influential methods in modern neuroscience. Some overlap with another great work, Steve Jobs’ <a href="https://youtu.be/UF8uR6Z6KLc" target="_blank" rel="noopener noreferrer" class="dkh-library__note-link">2005 Stanford commencement speech</a> <a href="https://youtu.be/UF8uR6Z6KLc" target="_blank" rel="noopener noreferrer" class="dkh-library__svc" aria-label="YouTube"><img src="../assets/icons/youtube.svg" alt="YouTube"></a>.</span>
           </li>
           <li>
-            <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer">Fancy Guinea Pig Wins Big Dog Show, Teaching You Anything Is Possible</a> <a href="https://www.vulture.com/2021/06/winner-of-westminster-dog-show-2021-wasabi-pekingese.html" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
-            <span class="dkh-library__by">Rebecca Alter</span>
-            <span class="dkh-library__note">Brilliantly hilarious.</span>
+            <a href="https://docs.google.com/document/d/19-ajYTp2hwOW9WcirY9OIoSvMdfyivup8LMI92PkS20/edit?tab=t.0" target="_blank" rel="noopener noreferrer">The Personal Panopticon</a> <a href="https://docs.google.com/document/d/19-ajYTp2hwOW9WcirY9OIoSvMdfyivup8LMI92PkS20/edit?tab=t.0" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
+            <span class="dkh-library__by">Molly Cantillon</span>
+            <span class="dkh-library__note">“Govern yourself accordingly.”</span>
           </li>
           <li>
             <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/" target="_blank" rel="noopener noreferrer">Leverage Points: Places to Intervene in a System</a> <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/" target="_blank" rel="noopener noreferrer" class="dkh-box__list-icon-link">📎</a>
