@@ -462,8 +462,9 @@
         valueEl.textContent = "—";
         return;
       }
-      if (diff <= 0) {
-        valueEl.textContent = diff > -MS_PER_MINUTE ? "now" : "passed";
+      // diff carries the extra minute added above, so the real target moment is at MS_PER_MINUTE.
+      if (diff <= MS_PER_MINUTE) {
+        valueEl.textContent = "Arrived!";
         return;
       }
 

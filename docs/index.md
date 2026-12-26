@@ -163,8 +163,8 @@ nav_links:
     <div class="dkh-box__section">
       <div class="dkh-box__subheading">Milestones</div>
       <div class="dkh-countdowns">
-        <div class="dkh-countdown" data-target="2026-12-25T00:00:00+00:00">
-          <div class="dkh-countdown__label">Christmas day :) 🎄</div>
+        <div class="dkh-countdown" data-target="2027-01-01T00:00:00+00:00">
+          <div class="dkh-countdown__label">2027 🎇</div>
           <div class="dkh-countdown__value">—</div>
         </div>
         <div class="dkh-countdown" data-target="2027-01-11T00:00:00+00:00">
