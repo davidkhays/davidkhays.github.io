@@ -647,12 +647,13 @@ nav_links:
            docs/assets/images/artwork/ (~520 KB for all fourteen). extra.js shows them on hover on
            desktop and on tap on touch devices; extra.css styles the panel.
 
-           The twelve paintings are public-domain scans from Wikimedia Commons (the painters are
-           long out of copyright, and a faithful photograph of a flat public-domain work carries no
-           new copyright in the US). The two sculptures are my own photographs. The boar carries
+           Seven of the twelve paintings are public-domain scans from Wikimedia Commons (the painters
+           are long out of copyright, and a faithful photograph of a flat public-domain work carries no
+           new copyright in the US). The other five and the two sculptures are my own
+           photographs, marked below. The boar carries
            data-caption to name the casting shown, since the entry’s grey text describes Tacca’s
            original rather than the Ashmolean replica in the picture. Per-image colour grading and
-           the one wide-gamut source are covered in my notes.
+           wide-gamut sources are covered in my notes.
 
              sunflowers            Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg
              starry-rhone          Starry Night Over the Rhone.jpg
@@ -662,12 +663,12 @@ nav_links:
              porcellino            my own photograph of the Ashmolean’s cast
              wandering-shadows     Peter Graham - Wandering Shadows - Google Art Project.jpg
              thames                Claude Monet - The Thames below Westminster.jpg
-             the-swing             Fragonard, The Swing.jpg
+             the-swing             my own photograph, The Wallace Collection
              wheatfield            Vincent van Gogh - Wheatfield with crows - Google Art Project.jpg
-             impression-sunrise    Claude Monet, Impression, soleil levant.jpg
-             bras-de-seine         Monet - Wildenstein 1996, 1008.png  (catalogue plate, 438x300 native)
-             jardin-giverny        Monet - Monets Garten in Giverny.jpg
-             parlement-brouillard  London, the Houses of Parliament, Sunlight Opening in Fog, by Claude Monet.jpg
+             impression-sunrise    my own photograph, Musée Marmottan Monet
+             bras-de-seine         my own photograph, Musée Marmottan Monet
+             jardin-giverny        my own photograph, Musée d’Orsay
+             parlement-brouillard  my own photograph, Musée d’Orsay
       -->
       <details class="dkh-library__subgroup">
         <summary class="dkh-library__subsummary">Artwork</summary>
