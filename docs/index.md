@@ -119,6 +119,13 @@ nav_links:
     <div class="dkh-box__section">
       <div class="dkh-box__subheading">From My Desk 🖊</div>
       <div class="dkh-box__writings">
+        <a class="dkh-box__writing" href="https://davidkhays.substack.com/p/sidequestmaxxing" target="_blank" rel="noopener noreferrer">
+          <img class="dkh-box__writing-logo" src="assets/icons/substack.svg" alt="">
+          <span class="dkh-box__writing-text">
+            <span class="dkh-box__writing-meta">Dec 30, 2026 &middot; Substack</span>
+            <span class="dkh-box__writing-title">The Side Quests Are the Main Quest</span>
+          </span>
+        </a>
         <a class="dkh-box__writing" href="https://davidkhays.substack.com/p/welcome" target="_blank" rel="noopener noreferrer">
           <img class="dkh-box__writing-logo" src="assets/icons/substack.svg" alt="">
           <span class="dkh-box__writing-text">

@@ -541,7 +541,8 @@
 
       if (isNaN(percent)) return;
 
-      valueEl.textContent = Math.round(percent);
+      // Rounded down, so it only reads 100 once the year is actually over.
+      valueEl.textContent = Math.floor(percent);
     });
   }
 
