@@ -399,14 +399,15 @@
 
 // Hero "here" links -> matching nav pill item: hovering a "here" link in the hero paragraph glows
 // the nav item it points to (see .dkh-prism in extra.css), so the connection between the inline
-// mention and the actual nav destination is visually obvious. Matched by slug rather than exact
+// mention and the actual nav destination is visually obvious. Links elsewhere on the page opt in
+// with class="dkh-prism-link" (e.g. "Substack" in Goals). Matched by slug rather than exact
 // resolved URL: the target pages (about.md, gallery.md, etc.) don't exist yet, so mkdocs can't
 // compute a real URL for those nav entries and falls back to the raw declared path from
 // mkdocs.yml's nav: list ("about.md", "epilogue/index.md") instead of the eventual "about/",
 // "epilogue/" — slug-matching (strip .md / trailing "index" / slashes) works against both that
 // placeholder form and the real one once those pages exist, so this doesn't need revisiting later.
 (function () {
-  var sourceLinks = document.querySelectorAll(".dkh-hero__sub a[href]");
+  var sourceLinks = document.querySelectorAll(".dkh-hero__sub a[href], a.dkh-prism-link[href]");
   var navLinks = document.querySelectorAll(".dkh-nav__link[href]");
   if (!sourceLinks.length || !navLinks.length) return;
 
@@ -512,18 +513,18 @@
   setInterval(render, 30000);
 })();
 
-// "On Deck" box, Goals section: "2026 is __% over" — always measured against UK time (the
-// intro text says the site's author is UK-based), not the visitor's own local time. There's no
-// timezone-aware Date constructor, so this uses the standard trick: re-parse the UK wall-clock
-// time (from toLocaleString with an explicit Europe/London timeZone) as if it were the browser's
-// own local time. Every subsequent local getter/constructor call then lines up with UK time
-// without needing UTC math anywhere.
+// "On Deck" box, Goals section: "Q1 2027 is __% over" — measures the quarter in data-year +
+// data-quarter (1-4), or the whole year if data-quarter is left off. Always measured against
+// Hawaiʻi time, not the visitor's own local time. There's no timezone-aware Date constructor, so
+// this uses the standard trick: re-parse the Hawaiʻi wall-clock time (from toLocaleString with an
+// explicit Pacific/Honolulu timeZone) as if it were the browser's own local time. Every subsequent
+// local getter/constructor call then lines up with Hawaiʻi time without needing UTC math anywhere.
 (function () {
   var els = document.querySelectorAll("[data-dkh-year-progress]");
   if (!els.length) return;
 
-  function ukNow() {
-    return new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/London" }));
+  function hawaiiNow() {
+    return new Date(new Date().toLocaleString("en-US", { timeZone: "Pacific/Honolulu" }));
   }
 
   function render() {
@@ -532,16 +533,18 @@
       if (!valueEl) return;
 
       var year = parseInt(el.getAttribute("data-year"), 10);
-      var now = ukNow();
-      var start = new Date(year, 0, 1, 0, 0, 0);
-      var end = new Date(year + 1, 0, 1, 0, 0, 0);
+      var now = hawaiiNow();
+      var quarter = parseInt(el.getAttribute("data-quarter"), 10);
+      var firstMonth = quarter ? (quarter - 1) * 3 : 0;
+      var start = new Date(year, firstMonth, 1, 0, 0, 0);
+      var end = new Date(year, firstMonth + (quarter ? 3 : 12), 1, 0, 0, 0);
 
       var percent = ((now - start) / (end - start)) * 100;
       percent = Math.max(0, Math.min(100, percent));
 
       if (isNaN(percent)) return;
 
-      // Rounded down, so it only reads 100 once the year is actually over.
+      // Rounded down, so it only reads 100 once the period is actually over.
       valueEl.textContent = Math.floor(percent);
     });
   }

@@ -153,8 +153,8 @@ nav_links:
           <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 100%;"></div></div>
         </div>
         <div class="dkh-goal">
-          <div class="dkh-goal__label"><span>Substack and YouTube launch</span><span>60%</span></div>
-          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 60%;"></div></div>
+          <div class="dkh-goal__label"><span>Substack and YouTube launch</span><span>90%</span></div>
+          <div class="dkh-progress"><div class="dkh-progress__fill" style="width: 90%;"></div></div>
         </div>
         <div class="dkh-goal">
           <div class="dkh-goal__label"><span>Packing and moving</span><span>30%</span></div>
@@ -170,10 +170,6 @@ nav_links:
     <div class="dkh-box__section">
       <div class="dkh-box__subheading">Milestones</div>
       <div class="dkh-countdowns">
-        <div class="dkh-countdown" data-target="2027-01-01T00:00:00+00:00">
-          <div class="dkh-countdown__label">2027 🎇</div>
-          <div class="dkh-countdown__value">—</div>
-        </div>
         <div class="dkh-countdown" data-target="2027-01-11T00:00:00+00:00">
           <div class="dkh-countdown__label">Home(coming/lessness) ✈️</div>
           <div class="dkh-countdown__value">—</div>
@@ -187,11 +183,12 @@ nav_links:
 
     <div class="dkh-box__section">
       <div class="dkh-box__subheading">Goals</div>
-      <p class="dkh-box__mind" data-dkh-year-progress data-year="2026">2026 is <strong><span class="dkh-box__year-progress-value">—</span>%</strong> over. By 2027, I will:</p>
+      <p class="dkh-box__mind" data-dkh-year-progress data-year="2027" data-quarter="1">Q1 2027 is <strong><span class="dkh-box__year-progress-value">—</span>%</strong> over. By Q2, I will:</p>
       <ol class="dkh-box__list">
-        <li>Submit a beautiful, competitive DPhil package with ≥1 pre-print.</li>
-        <li>Launch <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-box__plain-link--medium">Epilogue</a> on two platforms.</li>
-        <li>Visit and document ≥1 new country!</li>
+        <li>Have a consistent cardiometabolic routine.</li>
+        <li>Have 5 <a href="https://davidkhays.substack.com/" target="_blank" rel="noopener noreferrer" class="dkh-box__plain-link dkh-prism-link">Substack</a> entries and 5 YouTube videos posted.</li>
+        <li>Be actively working on a long-form media project.</li>
+        <li>Have my photo gallery up and running.</li>
       </ol>
     </div>
   </div>
